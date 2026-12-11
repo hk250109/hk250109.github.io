@@ -24,7 +24,29 @@ layout: default
   </div>
 
   <div class="post-content">
+    
     {{ content }}
+    
+    <nav style="display: flex; justify-content: space-between; gap: 12px; margin-top: 40px; padding-top: 20px; border-top: 1px solid #d0d7de; font-size: 0.9em;">
+  <div style="flex: 1; text-align: left;">
+    {% if page.previous.url %}
+      <span style="display: block; font-size: 0.8em; color: #666;">← 前の記事</span>
+      <a href="{{ page.previous.url | relative_url }}" style="color: #1565c0; font-weight: bold; text-decoration: none;">
+        {{ page.previous.title }}
+      </a>
+    {% endif %}
+  </div>
+
+  <div style="flex: 1; text-align: right;">
+    {% if page.next.url %}
+      <span style="display: block; font-size: 0.8em; color: #666;">次の記事 →</span>
+      <a href="{{ page.next.url | relative_url }}" style="color: #1565c0; font-weight: bold; text-decoration: none;">
+        {{ page.next.title }}
+      </a>
+    {% endif %}
+  </div>
+</nav>
+    
   </div>
 
 </article>
