@@ -27,6 +27,63 @@
       }
     </style>
 
+    <style>
+.term-tip {
+  position: relative;
+  color: #1e8e3e;
+  font-weight: bold;
+  border-bottom: 1px dashed #1e8e3e;
+  cursor: pointer;
+}
+
+.term-tip .tip-text {
+  display: none;
+  width: 240px;
+  max-width: 80vw;
+  background-color: #222;
+  color: #fff;
+  font-weight: normal;
+  font-size: 0.85em;
+  line-height: 1.5;
+  text-align: left;
+  border-radius: 6px;
+  padding: 8px 12px;
+  position: absolute;
+  z-index: 20;
+  bottom: 130%;
+  left: 50%;
+  transform: translateX(-50%);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.term-tip:hover .tip-text,
+.term-tip.is-open .tip-text {
+  display: block;
+}
+</style>
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  document.querySelectorAll(".term-tip").forEach(function(el) {
+    el.addEventListener("click", function(e) {
+      e.stopPropagation();
+      var isOpen = el.classList.contains("is-open");
+      document.querySelectorAll(".term-tip.is-open").forEach(function(other) {
+        other.classList.remove("is-open");
+      });
+      if (!isOpen) {
+        el.classList.add("is-open");
+      }
+    });
+  });
+  document.addEventListener("click", function() {
+    document.querySelectorAll(".term-tip.is-open").forEach(function(el) {
+      el.classList.remove("is-open");
+    });
+  });
+});
+</script>
+
   </head>
   <body>
     <div class="wrapper">
