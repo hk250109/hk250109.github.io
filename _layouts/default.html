@@ -162,7 +162,9 @@ document.addEventListener("DOMContentLoaded", function() {
         <p class="header">{{ site.description | default: site.github.project_tagline }}</p>
 
         <div style="text-align: center; margin: 12px 0;">
-           <img src="{{ '/images/icon.jpg' | relative_url }}" alt="Profile" style="border-radius: 50%; width: 100px; height: 100px; object-fit: cover; border: 3px solid rgba(255,255,255,0.5);">
+          <a href="{{ '/' | relative_url }}" style="display: inline-block; line-height: 0;">
+            <img src="{{ '/images/icon.jpg' | relative_url }}" alt="Profile" style="border-radius: 50%; width: 100px; height: 100px; object-fit: cover; border: 3px solid rgba(255,255,255,0.5);">
+          </a>
         </div>
 
         <p style="font-size: 0.9em; margin-bottom: 12px;">
