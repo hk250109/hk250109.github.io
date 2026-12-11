@@ -27,19 +27,19 @@
       }
     </style>
 
-    <style>
+  <style>
 .term-tip {
   position: relative;
-  color: #1e8e3e;
+  color: #1a73e8;
   font-weight: bold;
-  border-bottom: 1px dashed #1e8e3e;
+  border-bottom: 1px dashed #1a73e8;
   cursor: pointer;
 }
 
 .term-tip .tip-text {
   display: none;
   width: 240px;
-  max-width: 80vw;
+  max-width: calc(100vw - 32px); /* 画面幅から左右16pxずつ余白を確保 */
   background-color: #222;
   color: #fff;
   font-weight: normal;
@@ -64,6 +64,27 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", function() {
+  function adjustTipPosition(el) {
+    var tip = el.querySelector(".tip-text");
+    if (!tip) return;
+    // 一旦中央基準にリセット
+    tip.style.left = "50%";
+    tip.style.transform = "translateX(-50%)";
+
+    var rect = tip.getBoundingClientRect();
+    var margin = 12; // 画面端から最低12px空ける
+
+    if (rect.left < margin) {
+      // 左にはみ出た分だけ右へずらす
+      var shiftRight = margin - rect.left;
+      tip.style.transform = "translateX(calc(-50% + " + shiftRight + "px))";
+    } else if (rect.right > window.innerWidth - margin) {
+      // 右にはみ出た分だけ左へずらす
+      var shiftLeft = rect.right - (window.innerWidth - margin);
+      tip.style.transform = "translateX(calc(-50% - " + shiftLeft + "px))";
+    }
+  }
+
   document.querySelectorAll(".term-tip").forEach(function(el) {
     el.addEventListener("click", function(e) {
       e.stopPropagation();
@@ -73,9 +94,14 @@ document.addEventListener("DOMContentLoaded", function() {
       });
       if (!isOpen) {
         el.classList.add("is-open");
+        adjustTipPosition(el);
       }
     });
+    el.addEventListener("mouseenter", function() {
+      adjustTipPosition(el);
+    });
   });
+
   document.addEventListener("click", function() {
     document.querySelectorAll(".term-tip.is-open").forEach(function(el) {
       el.classList.remove("is-open");
