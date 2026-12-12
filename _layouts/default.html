@@ -232,8 +232,12 @@
       </header>
 
       <section>
-        {{ content }}
-      </section>
+  {{ content }}
+
+  {% if page.series == "magic-flute" %}
+    {% include magic-flute-footer.html %}
+  {% endif %}
+</section>
 
     </div>
   </body>
