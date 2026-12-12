@@ -12,14 +12,23 @@
   {% endif %}
 {% endfor %}
 
-<div style="margin-top: 30px; padding-top: 15px; border-top: 1px solid #ddd;">
-  <p>
-    読んでいただきありがとうございました！是非
-    {% if next_article %}
-      <a href="{{ next_article.url | relative_url }}">次の記事</a>
-    {% else %}
-      次の記事
-    {% endif %}
-    も読んでください！
-  </p>
+<div style="margin-top: 30px; padding-top: 15px; border-top: 1px solid #ddd; text-align: center;">
+
+  {% if next_article %}
+    <p>
+      読んでいただきありがとうございました！<br>
+      是非<a href="{{ next_article.url | relative_url }}">次の記事</a>も読んでください！
+    </p>
+
+  {% else %}
+    <p>
+      読んでいただきありがとうございました！<br>
+      他の記事も是非読んでください！
+    </p>
+
+    <a href="{{ '/archive/' | relative_url }}" style="display: inline-block; margin-top: 8px; padding: 9px 20px; border: 1px solid #1a73e8; border-radius: 5px; color: #1a73e8; text-decoration: none;">
+      📚 記事一覧を見る
+    </a>
+  {% endif %}
+
 </div>
