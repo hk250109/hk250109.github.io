@@ -1,0 +1,25 @@
+{% assign next_article = nil %}
+
+{% for article in site.posts %}
+  {% if article.series == page.series %}
+    {% if article.series_order > page.series_order %}
+      {% if next_article == nil %}
+        {% assign next_article = article %}
+      {% elsif article.series_order < next_article.series_order %}
+        {% assign next_article = article %}
+      {% endif %}
+    {% endif %}
+  {% endif %}
+{% endfor %}
+
+<div style="margin-top: 30px; padding-top: 15px; border-top: 1px solid #ddd;">
+  <p>
+    読んでいただきありがとうございました！是非
+    {% if next_article %}
+      <a href="{{ next_article.url | relative_url }}">次の記事</a>
+    {% else %}
+      次の記事
+    {% endif %}
+    も読んでください！
+  </p>
+</div>
