@@ -1,1 +1,4 @@
-<span class="term-tip" tabindex="0">{{ include.word }}<span class="tip-text">{{ include.desc }}</span></span>
+{% assign tip_color = include.color | default: "#1e8e3e" %}
+<span class="term-tip" tabindex="0" style="color: {{ tip_color }}; border-bottom-color: {{ tip_color }};">
+  {{ include.word }}<span class="tip-text">{{ include.desc }}</span>
+</span>
