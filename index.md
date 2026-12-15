@@ -1,82 +1,454 @@
 ---
 layout: default
-title: ブログトップ
+title: ネーベンブッフ
 ---
 
-<div style="background-color: #f6f8fa; padding: 22px 24px; border-radius: 8px; margin-bottom: 36px;">
-  <h2 style="margin-top: 0; margin-bottom: 12px; font-weight: normal;">
-    音楽とビールから、文化や社会へ。
-  </h2>
-  <p style="margin-bottom: 14px; line-height: 1.9;">
-    クラシック音楽やビール、旅や日々の出来事。<br>
-    そこから広がる歴史・文化・思想・社会への関心を、自分なりに調べて書き残しています。
-  </p>
-  <p style="margin-bottom: 0;">
-    <a href="{{ '/about.html' | relative_url }}">→ 書き手について</a>
-  </p>
-</div>
+<style>
+  .home-page {
+    max-width: 780px;
+    margin: 0 auto;
+    color: #333;
+  }
 
-{% assign pinned_title = "ドイツで『第九』を聴いて、人生の解像度が少し上がった話" %}
-{% assign pinned_post = site.posts | where:"title", pinned_title | first %}
-{% if pinned_post %}
-<div style="margin-bottom: 50px;">
-  <p style="color: #d32f2f; font-weight: bold; margin-bottom: 10px; font-size: 1.1em;">Pick Up</p>
+  /* プロフィール */
+  .home-profile {
+    display: flex;
+    align-items: center;
+    gap: 23px;
+    padding: 24px 0 30px;
+    border-bottom: 1px solid #e8e8e8;
+  }
 
-  <div style="border: 2px solid #d32f2f; border-radius: 8px; padding: 20px; background-color: white;">
-    <div style="display: flex; align-items: flex-start; flex-wrap: wrap; gap: 16px;">
-      {% assign pinned_thumb = pinned_post.image | default: '/images/icon.jpg' %}
-      <a href="{{ pinned_post.url }}" style="flex-shrink: 0;">
-        <img src="{{ pinned_thumb | relative_url }}" alt="cover" style="width: 100px; height: 100px; object-fit: cover; border-radius: 50%; border: 2px solid #d32f2f;">
-      </a>
-      <div style="flex: 1; min-width: 180px;">
-        <h3 style="margin-top: 0; margin-bottom: 10px;">
-          <a href="{{ pinned_post.url }}" style="text-decoration: none; color: #333; font-size: 1.2em;">
-            {{ pinned_post.title }}
-          </a>
-        </h3>
-        <p style="color: #555; margin: 0; line-height: 1.6;">
-          {{ pinned_post.excerpt | strip_html | truncate: 100 }}
-        </p>
-        <a href="{{ pinned_post.url }}" style="color: #d32f2f; font-weight: bold; display: inline-block; margin-top: 10px;">記事を読む →</a>
+  .home-avatar {
+    flex: 0 0 82px;
+    width: 82px;
+    height: 82px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 1px solid #e5e5e5;
+  }
+
+  .home-profile-content {
+    min-width: 0;
+    flex: 1;
+  }
+
+  .home-author {
+    margin: 0 0 7px;
+    font-size: 1.3em;
+    font-weight: normal;
+  }
+
+  .home-description {
+    margin: 0;
+    color: #666;
+    font-size: 0.88em;
+    line-height: 1.9;
+  }
+
+  .home-profile-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 10px;
+  }
+
+  .home-profile-links a {
+    color: #777;
+    font-size: 0.8em;
+    text-decoration: none;
+  }
+
+  .home-profile-links a:hover {
+    color: #222;
+  }
+
+  /* 共通セクション */
+  .home-section {
+    margin-top: 43px;
+  }
+
+  .home-section-heading {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #e5e5e5;
+  }
+
+  .home-section-heading h2 {
+    margin: 0;
+    font-size: 1.3em;
+    font-weight: normal;
+    letter-spacing: 0.04em;
+  }
+
+  .home-section-heading span {
+    color: #999;
+    font-size: 0.72em;
+    letter-spacing: 0.12em;
+  }
+
+  /* おすすめ記事 */
+  .featured-article {
+    padding: 20px 22px;
+    background: #f7f7f5;
+    border-radius: 7px;
+  }
+
+  .featured-label {
+    margin: 0 0 9px;
+    color: #888;
+    font-size: 0.72em;
+    letter-spacing: 0.13em;
+  }
+
+  .featured-article h3 {
+    margin: 0 0 10px;
+    font-size: 1.13em;
+    font-weight: normal;
+    line-height: 1.7;
+  }
+
+  .featured-article h3 a {
+    color: #333;
+    text-decoration: none;
+  }
+
+  .featured-article h3 a:hover,
+  .article-title a:hover {
+    text-decoration: underline;
+  }
+
+  .featured-excerpt {
+    margin: 0;
+    color: #777;
+    font-size: 0.85em;
+    line-height: 1.8;
+  }
+
+  .featured-more {
+    display: inline-block;
+    margin-top: 12px;
+    color: #555;
+    font-size: 0.82em;
+  }
+
+  /* 最新記事 */
+  .article-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .article-item {
+    padding: 17px 0;
+    border-bottom: 1px solid #eeeeee;
+  }
+
+  .article-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 13px;
+    margin-bottom: 6px;
+    color: #999;
+    font-size: 0.73em;
+  }
+
+  .article-title {
+    margin: 0;
+    font-size: 1em;
+    font-weight: normal;
+    line-height: 1.7;
+  }
+
+  .article-title a {
+    color: #333;
+    text-decoration: none;
+  }
+
+  .article-excerpt {
+    margin: 6px 0 0;
+    color: #777;
+    font-size: 0.82em;
+    line-height: 1.7;
+  }
+
+  .home-more {
+    display: block;
+    width: fit-content;
+    margin: 18px auto 0;
+    color: #555;
+    font-size: 0.85em;
+    text-decoration: none;
+  }
+
+  .home-more:hover {
+    text-decoration: underline;
+  }
+
+  /* マガジン */
+  .magazine-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 13px;
+  }
+
+  .magazine-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding: 18px 15px;
+    border: 1px solid #e5e5e5;
+    border-radius: 7px;
+    color: inherit;
+    text-decoration: none;
+    transition: background 0.2s, border-color 0.2s;
+  }
+
+  .magazine-card:hover {
+    background: #f8f8f6;
+    border-color: #c9c9c3;
+  }
+
+  .magazine-label {
+    margin: 0 0 10px;
+    color: #999;
+    font-size: 0.68em;
+    letter-spacing: 0.12em;
+  }
+
+  .magazine-title {
+    margin: 0 0 8px;
+    color: #333;
+    font-size: 1em;
+    font-weight: normal;
+    line-height: 1.6;
+  }
+
+  .magazine-description {
+    margin: 0;
+    color: #777;
+    font-size: 0.78em;
+    line-height: 1.7;
+  }
+
+  .magazine-count {
+    margin-top: auto;
+    padding-top: 15px;
+    color: #999;
+    font-size: 0.73em;
+  }
+
+  .magazine-empty {
+    margin: 12px 0 0;
+    color: #999;
+    font-size: 0.75em;
+    line-height: 1.6;
+  }
+
+  /* スマートフォン */
+  @media screen and (max-width: 600px) {
+    .home-profile {
+      gap: 15px;
+      padding: 18px 0 24px;
+    }
+
+    .home-avatar {
+      flex-basis: 65px;
+      width: 65px;
+      height: 65px;
+    }
+
+    .home-author {
+      font-size: 1.15em;
+    }
+
+    .home-description {
+      font-size: 0.8em;
+      line-height: 1.75;
+    }
+
+    .home-section {
+      margin-top: 34px;
+    }
+
+    .featured-article {
+      padding: 16px;
+    }
+
+    .magazine-grid {
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    .magazine-card {
+      padding: 15px 16px;
+    }
+
+    .magazine-count {
+      padding-top: 10px;
+    }
+  }
+</style>
+
+<div class="home-page">
+
+  <!-- プロフィール -->
+  <section class="home-profile">
+
+    <img
+      class="home-avatar"
+      src="{{ '/images/profile.webp' | relative_url }}"
+      alt="さかたのプロフィール画像"
+    >
+
+    <div class="home-profile-content">
+      <h2 class="home-author">さかた</h2>
+
+      <p class="home-description">
+        クラシック音楽とビールを中心に、文化・歴史・思想・社会など、
+        気になったことを調べて書いています。
+      </p>
+
+      <div class="home-profile-links">
+        <a href="{{ '/about.html' | relative_url }}">プロフィール</a>
+        <a href="https://note.com/classicalstudent" target="_blank" rel="noopener noreferrer">Note</a>
+        <a href="https://x.com/berlin_log" target="_blank" rel="noopener noreferrer">X</a>
       </div>
     </div>
-  </div>
-</div>
-{% endif %}
 
-<h2>最新の記事</h2>
+  </section>
 
-<div class="posts">
-  {% for post in site.posts %}
-    {% if post.title == pinned_title %}{% continue %}{% endif %}
+  <!-- おすすめ記事 -->
+  {% assign pinned_title = "ドイツで『第九』を聴いて、人生の解像度が少し上がった話" %}
+  {% assign pinned_post = site.posts | where: "title", pinned_title | first %}
 
-    <div style="display: flex; align-items: flex-start; gap: 15px; margin-bottom: 25px; border-bottom: 1px solid #eee; padding-bottom: 20px;">
-      {% assign thumbnail = post.image | default: '/images/icon.jpg' %}
+  {% if pinned_post %}
+  <section class="home-section">
 
-      <a href="{{ post.url }}" style="flex-shrink: 0;">
-        <img src="{{ thumbnail | relative_url }}" alt="cover" style="width: 80px; height: 80px; object-fit: cover; border-radius: 50%; border: 1px solid #ddd;">
+    <div class="home-section-heading">
+      <h2>おすすめの記事</h2>
+      <span>FEATURED</span>
+    </div>
+
+    <div class="featured-article">
+      <p class="featured-label">PICK UP</p>
+
+      <h3>
+        <a href="{{ pinned_post.url | relative_url }}">
+          {{ pinned_post.title }}
+        </a>
+      </h3>
+
+      <p class="featured-excerpt">
+        {{ pinned_post.excerpt | strip_html | strip_newlines | truncate: 130 }}
+      </p>
+
+      <a class="featured-more" href="{{ pinned_post.url | relative_url }}">
+        記事を読む →
       </a>
+    </div>
 
-      <div style="flex: 1; min-width: 0;">
-        <h3 style="margin-top: 0; margin-bottom: 5px;">
-          <a href="{{ post.url }}" style="text-decoration: none; color: #333;">
-            {{ post.title }}
-          </a>
-        </h3>
+  </section>
+  {% endif %}
 
-        <small style="color: #888; display: block; margin-bottom: 8px;">
-          {{ post.date | date: "%Y-%m-%d" }}
-          {% if post.tags.size > 0 %}
-            | {{ post.tags | join: ", " }}
+  <!-- 最新記事 -->
+  <section class="home-section">
+
+    <div class="home-section-heading">
+      <h2>記事一覧</h2>
+      <span>ARTICLES</span>
+    </div>
+
+    <ul class="article-list">
+
+      {% assign latest_count = 0 %}
+
+      {% for post in site.posts %}
+
+        {% if post.title != pinned_title and latest_count < 7 %}
+
+        <li class="article-item">
+
+          <div class="article-meta">
+            <time>{{ post.date | date: "%Y.%m.%d" }}</time>
+
+            {% if post.tags.size > 0 %}
+              <span>{{ post.tags | join: " / " }}</span>
+            {% endif %}
+          </div>
+
+          <h3 class="article-title">
+            <a href="{{ post.url | relative_url }}">
+              {{ post.title }}
+            </a>
+          </h3>
+
+          <p class="article-excerpt">
+            {{ post.excerpt | strip_html | strip_newlines | truncate: 100 }}
+          </p>
+
+        </li>
+
+        {% assign latest_count = latest_count | plus: 1 %}
+
+        {% endif %}
+
+      {% endfor %}
+
+    </ul>
+
+    <a class="home-more" href="{{ '/archive/' | relative_url }}">
+      すべての記事を見る →
+    </a>
+
+  </section>
+
+  <!-- マガジン -->
+  <section class="home-section">
+
+    <div class="home-section-heading">
+      <h2>マガジン</h2>
+      <span>MAGAZINES</span>
+    </div>
+
+    <div class="magazine-grid">
+
+      {% for magazine in site.data.magazines %}
+
+        {% assign magazine_count = 0 %}
+
+        {% for post in site.posts %}
+          {% if post.magazines contains magazine.id %}
+            {% assign magazine_count = magazine_count | plus: 1 %}
           {% endif %}
-        </small>
+        {% endfor %}
 
-        <p style="color: #555; margin: 0; line-height: 1.5; font-size: 0.95em;">
-          {{ post.excerpt | strip_html | truncate: 80 }}
-        </p>
+        <a class="magazine-card" href="{{ magazine.url | relative_url }}">
 
-        <a href="{{ post.url }}" style="font-size: 0.9em; display: inline-block; margin-top: 5px;">続きを読む →</a>
-      </div>
+          <p class="magazine-label">MAGAZINE</p>
+
+          <h3 class="magazine-title">
+            {{ magazine.title }}
+          </h3>
+
+          <p class="magazine-description">
+            {{ magazine.description }}
+          </p>
+
+          <span class="magazine-count">
+            {{ magazine_count }} 件の記事
+          </span>
+
+        </a>
+
+      {% endfor %}
+
     </div>
-  {% endfor %}
+
+  </section>
+
 </div>
