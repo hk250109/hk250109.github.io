@@ -1,14 +1,15 @@
+
 <!doctype html>
-<html lang="{{ site.lang | default: "en-US" }}">
+<html lang="{{ site.lang | default: 'ja' }}">
   <head>
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-ES29SR5VKE"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
-
       gtag('config', 'G-ES29SR5VKE');
     </script>
+
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -18,24 +19,174 @@
     <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
     <script src="{{ '/assets/js/scale.fix.js' | relative_url }}"></script>
     <link rel="icon" type="image/jpeg" href="{{ '/images/icon.jpg' | relative_url }}">
+
     <title>{{ site.title | default: site.github.repository_name }}</title>
     <meta name="description" content="ネーベンブッフ。日々の記録、クラシック音楽、日常の雑記。">
+
     <meta property="og:type" content="website">
     <meta property="og:title" content="ネーベンブッフ">
     <meta property="og:site_name" content="ネーベンブッフ">
     <meta property="og:description" content="日々の記録、クラシック音楽、日常の雑記。">
     <meta property="og:url" content="https://hk250109.github.io/">
     <meta property="og:image" content="https://hk250109.github.io/images/icon.jpg">
+
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="ネーベンブッフ">
     <meta name="twitter:description" content="日々の記録、クラシック音楽、日常の雑記。">
     <meta name="twitter:image" content="https://hk250109.github.io/images/icon.jpg">
 
     <style>
+      * {
+        box-sizing: border-box;
+      }
+
       body, h1, h2, h3, h4, h5, h6, p, a, li, span, div, time, small {
         font-family: "Times New Roman", "YuMincho", "Hiragino Mincho ProN", "Yu Mincho", "MS PMincho", serif !important;
       }
 
+      body {
+        margin: 0;
+        padding: 0;
+      }
+
+      /* メインのレイアウト */
+      .wrapper {
+        width: 100%;
+        max-width: 960px;
+        margin: 0 auto;
+        padding: 0 24px;
+      }
+
+      /* 上部：ブログ名とアイコン */
+      header.site-header {
+        position: static;
+        float: none;
+        width: 100%;
+        margin: 0;
+        padding: 42px 0 32px;
+        text-align: center;
+        background: transparent;
+        border: none;
+      }
+
+      .site-title {
+        margin: 0;
+        padding: 0;
+        font-size: 2em;
+        font-weight: normal;
+        letter-spacing: 0.08em;
+      }
+
+      .site-title a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      .site-title a:hover {
+        opacity: 0.7;
+      }
+
+      .site-icon {
+        display: block;
+        width: 84px;
+        height: 84px;
+        margin: 20px auto 0;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 1px solid rgba(0,0,0,0.12);
+      }
+
+      /* 記事本文 */
+      .site-main {
+        width: 100%;
+        min-width: 0;
+        margin: 0;
+        padding: 0 0 48px;
+        float: none;
+      }
+
+      .site-main section {
+        width: 100%;
+        float: none;
+        margin: 0;
+        padding: 0;
+        border: none;
+      }
+
+      /* フッター */
+      .site-footer {
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        background: #171717;
+        color: #f2f2f2;
+      }
+
+      .footer-inner {
+        width: 100%;
+        max-width: 960px;
+        margin: 0 auto;
+        padding: 42px 24px 24px;
+        text-align: center;
+      }
+
+      .footer-description {
+        margin: 0 0 14px;
+        color: #eeeeee;
+        font-size: 1.05em;
+        letter-spacing: 0.04em;
+      }
+
+      .footer-profile {
+        margin: 0;
+        color: #aaaaaa;
+        font-size: 0.88em;
+        line-height: 1.9;
+      }
+
+      .footer-nav {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 28px;
+        margin: 28px 0 22px;
+      }
+
+      .footer-nav a,
+      .footer-social a {
+        color: #eeeeee;
+        font-size: 0.9em;
+        text-decoration: none;
+        transition: color 0.2s ease;
+      }
+
+      .footer-nav a:hover,
+      .footer-social a:hover {
+        color: #aaaaaa;
+      }
+
+      .footer-social {
+        display: flex;
+        justify-content: center;
+        gap: 24px;
+        margin: 0 0 28px;
+      }
+
+      .footer-bottom {
+        margin-top: 0;
+        padding-top: 18px;
+        border-top: 1px solid #444444;
+      }
+
+      .footer-copyright {
+        margin: 0;
+        color: #888888;
+        font-size: 0.75em;
+        line-height: 1.7;
+        letter-spacing: 0.04em;
+      }
+
+      /* テーブル */
       table {
         width: 100%;
         border-collapse: collapse;
@@ -57,23 +208,7 @@
         font-weight: bold;
       }
 
-      /* スマホ向けの調整 */
-      @media screen and (max-width: 600px) {
-        table {
-          display: block;
-          overflow-x: auto;
-          -webkit-overflow-scrolling: touch;
-          white-space: nowrap;
-          font-size: 14px;
-          -webkit-text-size-adjust: 100%;
-        }
-
-        th, td {
-          padding: 6px 8px;
-          font-size: 14px;
-        }
-      }
-
+      /* 用語ツールチップ */
       .term-tip {
         position: relative;
         color: #1e8e3e;
@@ -85,7 +220,7 @@
       .term-tip .tip-text {
         display: none;
         width: 240px;
-        max-width: calc(100vw - 32px); /* 画面幅から左右16pxずつ余白を確保 */
+        max-width: calc(100vw - 32px);
         background-color: #222;
         color: #fff;
         font-weight: normal;
@@ -107,27 +242,72 @@
         display: block;
       }
 
+      /* 動画 */
       iframe {
         max-width: 100% !important;
         height: auto;
         aspect-ratio: 16 / 9;
       }
 
+      /* 装飾文字 */
       .hazard-stripe {
-  display: inline-block;
-  background: repeating-linear-gradient(
-    135deg,
-    #bd8500 0px,
-    #bd8500 6px,
-    #4b0054 6px,
-    #4b0054 12px
-  );
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-  -webkit-text-fill-color: transparent;
-  font-weight: bold;
-}
+        display: inline-block;
+        background: repeating-linear-gradient(
+          135deg,
+          #bd8500 0px,
+          #bd8500 6px,
+          #4b0054 6px,
+          #4b0054 12px
+        );
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+        -webkit-text-fill-color: transparent;
+        font-weight: bold;
+      }
+
+      /* スマートフォン */
+      @media screen and (max-width: 600px) {
+        .wrapper {
+          padding: 0 16px;
+        }
+
+        header.site-header {
+          padding: 30px 0 24px;
+        }
+
+        .site-title {
+          font-size: 1.7em;
+        }
+
+        .site-icon {
+          width: 72px;
+          height: 72px;
+          margin-top: 16px;
+        }
+
+        .footer-inner {
+          padding: 34px 18px 20px;
+        }
+
+        .footer-nav {
+          gap: 14px 20px;
+        }
+
+        table {
+          display: block;
+          overflow-x: auto;
+          -webkit-overflow-scrolling: touch;
+          white-space: nowrap;
+          font-size: 14px;
+          -webkit-text-size-adjust: 100%;
+        }
+
+        th, td {
+          padding: 6px 8px;
+          font-size: 14px;
+        }
+      }
     </style>
 
     <script>
@@ -135,19 +315,17 @@
         function adjustTipPosition(el) {
           var tip = el.querySelector(".tip-text");
           if (!tip) return;
-          // 一旦中央基準にリセット
+
           tip.style.left = "50%";
           tip.style.transform = "translateX(-50%)";
 
           var rect = tip.getBoundingClientRect();
-          var margin = 12; // 画面端から最低12px空ける
+          var margin = 12;
 
           if (rect.left < margin) {
-            // 左にはみ出た分だけ右へずらす
             var shiftRight = margin - rect.left;
             tip.style.transform = "translateX(calc(-50% + " + shiftRight + "px))";
           } else if (rect.right > window.innerWidth - margin) {
-            // 右にはみ出た分だけ左へずらす
             var shiftLeft = rect.right - (window.innerWidth - margin);
             tip.style.transform = "translateX(calc(-50% - " + shiftLeft + "px))";
           }
@@ -156,15 +334,19 @@
         document.querySelectorAll(".term-tip").forEach(function(el) {
           el.addEventListener("click", function(e) {
             e.stopPropagation();
+
             var isOpen = el.classList.contains("is-open");
+
             document.querySelectorAll(".term-tip.is-open").forEach(function(other) {
               other.classList.remove("is-open");
             });
+
             if (!isOpen) {
               el.classList.add("is-open");
               adjustTipPosition(el);
             }
           });
+
           el.addEventListener("mouseenter", function() {
             adjustTipPosition(el);
           });
@@ -178,63 +360,69 @@
       });
     </script>
   </head>
+
   <body>
+    <!-- 上部ヘッダー -->
     <div class="wrapper">
-
-      <header>
-        <h1 class="header"><a href="{{ "/" | relative_url }}">{{ site.title | default: site.github.repository_name }}</a></h1>
-
-        <p class="header">{{ site.description | default: site.github.project_tagline }}</p>
-
-        <div style="text-align: center; margin: 12px 0;">
-          <a href="{{ '/' | relative_url }}" style="display: inline-block; line-height: 0;">
-            <img src="{{ '/images/icon.jpg' | relative_url }}" alt="Profile" style="border-radius: 50%; width: 100px; height: 100px; object-fit: cover; border: 3px solid rgba(255,255,255,0.5);">
+      <header class="site-header">
+        <h1 class="site-title">
+          <a href="{{ '/' | relative_url }}">
+            {{ site.title | default: site.github.repository_name }}
           </a>
-        </div>
+        </h1>
 
-        <p style="font-size: 0.9em; margin-bottom: 12px;">
+        <a href="{{ '/' | relative_url }}">
+          <img
+            class="site-icon"
+            src="{{ '/images/icon.jpg' | relative_url }}"
+            alt="ネーベンブッフのアイコン"
+          >
+        </a>
+      </header>
+
+      <!-- 記事本文 -->
+      <main class="site-main">
+        <section>
+          {{ content }}
+        </section>
+      </main>
+    </div>
+
+    <!-- 下部フッター -->
+    <footer class="site-footer">
+      <div class="footer-inner">
+
+        <p class="footer-description">
+          {{ site.description | default: site.github.project_tagline }}
+        </p>
+
+        <p class="footer-profile">
           ベルリンで生活中。<br>
           クラシック音楽のファン。<br>
           アイコンはドイツにて第九を聴いた際のもの。
         </p>
 
-        <ul style="list-style: none; padding: 0; font-weight: bold;">
-          <li style="margin-bottom: 8px;">
-            <a href="{{ "/" | relative_url }}" style="text-decoration: none;">🏠 Home</a>
-          </li>
-          <li style="margin-bottom: 8px;">
-            <a href="{{ '/about.html' | relative_url }}" style="text-decoration: none;">👤 About Me</a>
-          </li>
-          <li style="margin-bottom: 8px;">
-            <a href="{{ '/archive/' | relative_url }}" style="text-decoration: none;">📚 Archives</a>
-          </li>
-          <li style="margin-bottom: 8px;">
-            <a href="{{ '/projects/' | relative_url }}" style="text-decoration: none;">🎻 Interests</a>
-          </li>
-          <li style="margin-bottom: 8px;">
-            <a href="{{ '/feed.xml' | relative_url }}" target="_blank" style="text-decoration: none;">📡 RSS Feed</a>
-          </li>
-        </ul>
+        <nav class="footer-nav">
+          <a href="{{ '/' | relative_url }}">Home</a>
+          <a href="{{ '/about.html' | relative_url }}">About Me</a>
+          <a href="{{ '/archive/' | relative_url }}">Archives</a>
+          <a href="{{ '/projects/' | relative_url }}">Interests</a>
+          <a href="{{ '/feed.xml' | relative_url }}" target="_blank" rel="noopener noreferrer">RSS Feed</a>
+        </nav>
 
-        <div style="margin-top: 8px; display: flex; gap: 10px;">
-          <a href="https://note.com/classicalstudent" target="_blank" style="flex: 1; display: block; background: rgba(255,255,255,0.2); padding: 8px; text-align: center; border-radius: 5px; text-decoration: none;">
-            ✍️ Note
-          </a>
-          <a href="https://x.com/berlin_log" target="_blank" style="flex: 1; display: block; background: rgba(255,255,255,0.2); padding: 8px; text-align: center; border-radius: 5px; text-decoration: none;">
-            💬 X
-          </a>
+        <div class="footer-social">
+          <a href="https://note.com/classicalstudent" target="_blank" rel="noopener noreferrer">Note</a>
+          <a href="https://x.com/berlin_log" target="_blank" rel="noopener noreferrer">X</a>
         </div>
-        <div style="margin-top: 8px; padding-top: 10px; border-top: 1px solid rgba(255,255,255,0.1);">
-          <p style="font-size: 0.7em; opacity: 0.6; margin: 0;">
-            &copy; 2026 hk250109.<br>All rights reserved.
+
+        <div class="footer-bottom">
+          <p class="footer-copyright">
+            &copy; {{ 'now' | date: "%Y" }} hk250109.<br>
+            All rights reserved.
           </p>
         </div>
-      </header>
 
-      <section>
-        {{ content }}
-      </section>
-
-    </div>
+      </div>
+    </footer>
   </body>
 </html>
