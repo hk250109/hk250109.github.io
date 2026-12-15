@@ -1,5 +1,10 @@
 theme: jekyll-theme-minimal
+
 title: ネーベンブッフ
+
+description: "クラシック音楽やビールを入り口に、文化や社会、日々の関心を綴る個人ブログ。"
+
 author: さかた
+
 plugins:
   - jekyll-sitemap
