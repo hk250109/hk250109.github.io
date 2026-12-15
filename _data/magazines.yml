@@ -1,0 +1,14 @@
+- id: germany-diary
+  title: ドイツ留学日記
+  description: ドイツでの生活、旅行、街や文化との出会い。
+  url: /magazines/germany-diary/
+
+- id: classical
+  title: クラシック音楽小噺
+  description: 作曲家、作品、オペラ、演奏会。音楽をさまざまな角度から考える。
+  url: /magazines/classical/
+
+- id: beer
+  title: ビール備忘録
+  description: ビールの味わい、醸造、酵母、そして地域ごとのビール文化。
+  url: /magazines/beer/
