@@ -7,7 +7,7 @@ title: ネーベンブッフ
   .home-page {
     max-width: 780px;
     margin: 0 auto;
-    color: #333;
+    color: #242424;
   }
 
   /* プロフィール */
@@ -36,12 +36,12 @@ title: ネーベンブッフ
   .home-author {
     margin: 0 0 7px;
     font-size: 1.3em;
-    font-weight: normal;
+    font-weight: 600;
   }
 
   .home-description {
     margin: 0;
-    color: #666;
+    color: #454545;
     font-size: 0.88em;
     line-height: 1.9;
   }
@@ -54,7 +54,7 @@ title: ネーベンブッフ
   }
 
   .home-profile-links a {
-    color: #777;
+    color: #505050;
     font-size: 0.8em;
     text-decoration: none;
   }
@@ -82,12 +82,12 @@ title: ネーベンブッフ
   .home-section-heading h2 {
     margin: 0;
     font-size: 1.3em;
-    font-weight: normal;
+    font-weight: 600;
     letter-spacing: 0.04em;
   }
 
   .home-section-heading span {
-    color: #999;
+    color: #606060;
     font-size: 0.72em;
     letter-spacing: 0.12em;
   }
@@ -101,7 +101,7 @@ title: ネーベンブッフ
 
   .featured-label {
     margin: 0 0 9px;
-    color: #888;
+    color: #595959;
     font-size: 0.72em;
     letter-spacing: 0.13em;
   }
@@ -109,12 +109,12 @@ title: ネーベンブッフ
   .featured-article h3 {
     margin: 0 0 10px;
     font-size: 1.13em;
-    font-weight: normal;
+    font-weight: 600;
     line-height: 1.7;
   }
 
   .featured-article h3 a {
-    color: #333;
+    color: #242424;
     text-decoration: none;
   }
 
@@ -125,7 +125,7 @@ title: ネーベンブッフ
 
   .featured-excerpt {
     margin: 0;
-    color: #777;
+    color: #505050;
     font-size: 0.85em;
     line-height: 1.8;
   }
@@ -133,7 +133,7 @@ title: ネーベンブッフ
   .featured-more {
     display: inline-block;
     margin-top: 12px;
-    color: #555;
+    color: #383838;
     font-size: 0.82em;
   }
 
@@ -154,25 +154,25 @@ title: ネーベンブッフ
     flex-wrap: wrap;
     gap: 8px 13px;
     margin-bottom: 6px;
-    color: #999;
+    color: #606060;
     font-size: 0.73em;
   }
 
   .article-title {
     margin: 0;
     font-size: 1em;
-    font-weight: normal;
+    font-weight: 600;
     line-height: 1.7;
   }
 
   .article-title a {
-    color: #333;
+    color: #242424;
     text-decoration: none;
   }
 
   .article-excerpt {
     margin: 6px 0 0;
-    color: #777;
+    color: #505050;
     font-size: 0.82em;
     line-height: 1.7;
   }
@@ -181,7 +181,7 @@ title: ネーベンブッフ
     display: block;
     width: fit-content;
     margin: 18px auto 0;
-    color: #555;
+    color: #383838;
     font-size: 0.85em;
     text-decoration: none;
   }
@@ -216,22 +216,22 @@ title: ネーベンブッフ
 
   .magazine-label {
     margin: 0 0 10px;
-    color: #999;
+    color: #606060;
     font-size: 0.68em;
     letter-spacing: 0.12em;
   }
 
   .magazine-title {
     margin: 0 0 8px;
-    color: #333;
+    color: #242424;
     font-size: 1em;
-    font-weight: normal;
+    font-weight: 600;
     line-height: 1.6;
   }
 
   .magazine-description {
     margin: 0;
-    color: #777;
+    color: #505050;
     font-size: 0.78em;
     line-height: 1.7;
   }
@@ -239,13 +239,13 @@ title: ネーベンブッフ
   .magazine-count {
     margin-top: auto;
     padding-top: 15px;
-    color: #999;
+    color: #606060;
     font-size: 0.73em;
   }
 
   .magazine-empty {
     margin: 12px 0 0;
-    color: #999;
+    color: #606060;
     font-size: 0.75em;
     line-height: 1.6;
   }
