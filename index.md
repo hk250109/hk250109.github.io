@@ -65,7 +65,7 @@ title: ネーベンブッフ
 
   /* 共通セクション */
   .home-section {
-    margin-top: 55px;
+    margin-top: 80px;
   }
 
   .home-section-heading {
@@ -272,7 +272,7 @@ title: ネーベンブッフ
     }
 
     .home-section {
-      margin-top: 44px;
+      margin-top: 64px;
     }
 
     .featured-article {
