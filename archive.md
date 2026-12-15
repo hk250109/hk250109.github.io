@@ -11,7 +11,7 @@ permalink: /archive/
   <ul>
     {% for post in category[1] %}
       <li>
-        <span style="color: #888; font-size: 0.8em;">{{ post.date | date: "%Y-%m-%d" }}</span>
+        <span style="color: #606060; font-size: 0.8em;">{{ post.date | date: "%Y-%m-%d" }}</span>
         <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
       </li>
     {% endfor %}
