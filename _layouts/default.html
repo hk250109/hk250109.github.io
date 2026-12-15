@@ -39,6 +39,13 @@
       box-sizing: border-box;
     }
 
+    html, body {
+      width: 100% !important;
+      margin: 0 !important;
+      padding: 0 !important;
+      overflow-x: hidden;
+    }
+
     body, h1, h2, h3, h4, h5, h6,
     p, a, li, span, div, time, small {
       font-family: "Times New Roman", "YuMincho",
@@ -46,39 +53,27 @@
         "MS PMincho", serif !important;
     }
 
-    body {
-      margin: 0 !important;
-      padding: 0 !important;
-      background: #fff;
-    }
-
-    /* 全体 */
-    .site-shell {
-      width: 100%;
-      margin: 0 auto;
-    }
-
-    /* ヘッダー */
+    /* 上部ヘッダー：ブログ名のみ */
     header.site-header {
       position: static !important;
+      display: block !important;
       float: none !important;
-      display: block;
       width: 100% !important;
       height: auto !important;
       min-height: 0 !important;
       margin: 0 !important;
-      padding: 38px 20px 30px;
+      padding: 34px 20px 28px !important;
       background: transparent !important;
       border: none !important;
-      text-align: center;
+      text-align: center !important;
     }
 
     .site-title {
-      margin: 0;
-      padding: 0;
-      font-size: 2em;
+      margin: 0 !important;
+      padding: 0 !important;
+      font-size: 1.85em;
       font-weight: normal;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.09em;
     }
 
     .site-title a {
@@ -90,39 +85,30 @@
       opacity: 0.7;
     }
 
-    .header-icon {
-      display: block;
-      width: 54px;
-      height: 54px;
-      object-fit: cover;
-      border-radius: 50%;
-      margin: 16px auto 0;
-      border: 1px solid rgba(0,0,0,0.12);
-    }
-
-    /* メインコンテンツ */
-    main.site-main {
+    /* 記事本文 */
+    main.article-main {
       position: static !important;
-      display: block;
+      display: block !important;
       float: none !important;
       width: 100% !important;
-      max-width: 900px;
+      max-width: 850px;
       height: auto !important;
       min-height: 0 !important;
       margin: 0 auto !important;
-      padding: 0 24px 55px;
+      padding: 0 24px 48px !important;
       border: none !important;
     }
 
-    .main-content {
-      width: 100%;
+    .article-main section {
+      display: block;
       float: none !important;
+      width: 100% !important;
       margin: 0;
       padding: 0;
       border: none !important;
     }
 
-    /* フッター */
+    /* フッター全体 */
     footer.site-footer {
       position: static !important;
       inset: auto !important;
@@ -131,38 +117,42 @@
       clear: both !important;
       display: block !important;
       width: 100% !important;
+      max-width: none !important;
       height: auto !important;
       min-height: 0 !important;
       margin: 0 !important;
       padding: 0 !important;
-      background: #171717 !important;
-      color: #f2f2f2 !important;
+      background: #191919 !important;
+      color: #eeeeee !important;
       border: none !important;
-      overflow: visible !important;
     }
 
     .footer-inner {
       width: 100%;
-      max-width: 900px;
+      max-width: 850px;
       margin: 0 auto;
-      padding: 48px 28px 24px;
+      padding: 32px 24px 18px;
     }
 
-    /* プロフィール */
+    /* プロフィール欄 */
     .footer-profile {
       display: flex;
       align-items: center;
-      gap: 28px;
-      padding: 0 0 36px;
+      gap: 20px;
+      max-width: 620px;
+      margin: 0 auto 26px;
     }
 
     .profile-image {
-      flex: 0 0 112px;
-      width: 112px;
-      height: 112px;
+      display: block;
+      flex: 0 0 88px;
+      width: 88px !important;
+      height: 88px !important;
+      max-width: 88px !important;
       object-fit: cover;
       border-radius: 50%;
-      border: 2px solid rgba(255,255,255,0.55);
+      border: 1px solid #777777;
+      margin: 0 !important;
     }
 
     .profile-content {
@@ -171,45 +161,49 @@
     }
 
     .profile-label {
-      margin: 0 0 9px;
-      color: #aaaaaa;
-      font-size: 0.73em;
-      letter-spacing: 0.2em;
+      margin: 0 0 5px !important;
+      color: #999999;
+      font-size: 0.7em;
+      letter-spacing: 0.18em;
     }
 
     .profile-heading {
-      margin: 0 0 10px;
+      margin: 0 0 6px !important;
       color: #ffffff;
-      font-size: 1.25em;
+      font-size: 1.15em;
       font-weight: normal;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.05em;
     }
 
     .profile-description {
+      margin: 0 !important;
+      color: #bbbbbb;
+      font-size: 0.84em;
+      line-height: 1.8;
+    }
+
+    /* フッター内の区切り線 */
+    .footer-divider {
+      height: 0;
       margin: 0;
-      color: #cccccc;
-      font-size: 0.9em;
-      line-height: 1.9;
+      border: none;
+      border-top: 1px solid #3b3b3b;
     }
 
     /* ナビゲーション */
-    .footer-divider {
-      border: none;
-      border-top: 1px solid #444444;
-      margin: 0;
-    }
-
     .footer-nav {
       display: flex;
-      flex-wrap: wrap;
       justify-content: center;
-      gap: 14px 32px;
-      padding: 28px 0;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px 28px;
+      padding: 21px 0 17px;
+      margin: 0;
     }
 
     .footer-nav a {
       color: #eeeeee;
-      font-size: 0.88em;
+      font-size: 0.85em;
       text-decoration: none;
       transition: color 0.2s ease;
     }
@@ -223,30 +217,29 @@
     .footer-social {
       display: flex;
       justify-content: center;
-      gap: 26px;
-      padding: 0 0 27px;
+      gap: 24px;
+      padding: 0 0 19px;
     }
 
     .footer-social a {
-      color: #bbbbbb;
-      font-size: 0.85em;
+      color: #aaaaaa;
+      font-size: 0.8em;
       text-decoration: none;
       transition: color 0.2s ease;
     }
 
     /* コピーライト */
     .footer-bottom {
-      border-top: 1px solid #444444;
-      padding-top: 18px;
+      border-top: 1px solid #3b3b3b;
+      padding-top: 14px;
       text-align: center;
     }
 
     .footer-copyright {
-      margin: 0;
-      color: #888888;
-      font-size: 0.73em;
-      line-height: 1.8;
-      letter-spacing: 0.04em;
+      margin: 0 !important;
+      color: #777777;
+      font-size: 0.7em;
+      line-height: 1.7;
     }
 
     /* テーブル */
@@ -332,51 +325,53 @@
     /* スマートフォン */
     @media screen and (max-width: 600px) {
       header.site-header {
-        padding: 28px 16px 22px;
+        padding: 27px 16px 22px !important;
       }
 
       .site-title {
-        font-size: 1.7em;
+        font-size: 1.55em;
       }
 
-      .header-icon {
-        width: 46px;
-        height: 46px;
-        margin-top: 13px;
-      }
-
-      main.site-main {
-        padding: 0 16px 38px;
+      main.article-main {
+        padding: 0 16px 36px !important;
       }
 
       .footer-inner {
-        padding: 36px 22px 20px;
+        padding: 26px 18px 16px;
       }
 
       .footer-profile {
-        flex-direction: column;
-        text-align: center;
-        gap: 17px;
-        padding-bottom: 30px;
+        gap: 14px;
+        margin-bottom: 22px;
       }
 
       .profile-image {
-        width: 100px;
-        height: 100px;
-        flex-basis: 100px;
+        flex-basis: 64px;
+        width: 64px !important;
+        height: 64px !important;
+        max-width: 64px !important;
       }
 
-      .profile-content {
-        width: 100%;
+      .profile-label {
+        font-size: 0.65em;
+      }
+
+      .profile-heading {
+        font-size: 1em;
       }
 
       .profile-description {
-        font-size: 0.87em;
+        font-size: 0.78em;
+        line-height: 1.7;
       }
 
       .footer-nav {
-        gap: 15px 22px;
-        padding: 24px 0;
+        gap: 12px 19px;
+        padding: 18px 0 15px;
+      }
+
+      .footer-nav a {
+        font-size: 0.79em;
       }
 
       table {
@@ -391,6 +386,23 @@
       th, td {
         padding: 6px 8px;
         font-size: 14px;
+      }
+    }
+
+    @media screen and (max-width: 350px) {
+      .footer-profile {
+        gap: 10px;
+      }
+
+      .profile-image {
+        flex-basis: 56px;
+        width: 56px !important;
+        height: 56px !important;
+        max-width: 56px !important;
+      }
+
+      .profile-description {
+        font-size: 0.74em;
       }
     }
   </style>
@@ -450,41 +462,28 @@
 
 <body>
 
-  <!-- ヘッダー -->
-  <div class="site-shell">
-
-    <header class="site-header">
-      <h1 class="site-title">
-        <a href="{{ '/' | relative_url }}">
-          {{ site.title | default: site.github.repository_name }}
-        </a>
-      </h1>
-
+  <!-- ヘッダー：ブログ名のみ -->
+  <header class="site-header">
+    <h1 class="site-title">
       <a href="{{ '/' | relative_url }}">
-        <img
-          class="header-icon"
-          src="{{ '/images/profile.webp' | relative_url }}"
-          alt="プロフィール画像"
-        >
+        {{ site.title | default: site.github.repository_name }}
       </a>
-    </header>
+    </h1>
+  </header>
 
-    <!-- メインコンテンツ -->
-    <main class="site-main">
-      <section class="main-content">
-        {{ content }}
-      </section>
-    </main>
-
-  </div>
+  <!-- 記事本文 -->
+  <main class="article-main">
+    <section>
+      {{ content }}
+    </section>
+  </main>
 
   <!-- フッター -->
   <footer class="site-footer">
     <div class="footer-inner">
 
       <!-- プロフィール -->
-      <section class="footer-profile">
-
+      <div class="footer-profile">
         <img
           class="profile-image"
           src="{{ '/images/profile.webp' | relative_url }}"
@@ -493,22 +492,17 @@
 
         <div class="profile-content">
           <p class="profile-label">PROFILE</p>
-
-          <h2 class="profile-heading">
-            About Me
-          </h2>
-
+          <h2 class="profile-heading">About Me</h2>
           <p class="profile-description">
-            ベルリンで生活中。クラシック音楽を中心に、
-            日々の記録や興味を持ったことを綴っています。
+            ベルリンで生活中。クラシック音楽が好きです。
+            日々の記録や、興味を持ったことを綴っています。
           </p>
         </div>
-
-      </section>
+      </div>
 
       <hr class="footer-divider">
 
-      <!-- ページへのリンク -->
+      <!-- ページリンク -->
       <nav class="footer-nav">
         <a href="{{ '/' | relative_url }}">Home</a>
         <a href="{{ '/about.html' | relative_url }}">About Me</a>
@@ -526,8 +520,7 @@
       <!-- コピーライト -->
       <div class="footer-bottom">
         <p class="footer-copyright">
-          &copy; {{ 'now' | date: "%Y" }} hk250109.<br>
-          All rights reserved.
+          &copy; {{ 'now' | date: "%Y" }} hk250109. All rights reserved.
         </p>
       </div>
 
