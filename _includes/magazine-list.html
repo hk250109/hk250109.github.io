@@ -1,0 +1,168 @@
+{% assign selected_magazine = site.data.magazines | where: "id", page.magazine_id | first %}
+
+<style>
+  .magazine-page {
+    max-width: 760px;
+    margin: 0 auto;
+  }
+
+  .magazine-page-header {
+    padding: 22px 0 24px;
+    border-bottom: 1px solid #e5e5e5;
+    margin-bottom: 24px;
+  }
+
+  .magazine-page-label {
+    margin: 0 0 9px;
+    color: #999;
+    font-size: 0.72em;
+    letter-spacing: 0.15em;
+  }
+
+  .magazine-page-title {
+    margin: 0 0 10px;
+    font-size: 1.6em;
+    font-weight: normal;
+  }
+
+  .magazine-page-description {
+    margin: 0;
+    color: #777;
+    font-size: 0.88em;
+    line-height: 1.8;
+  }
+
+  .magazine-article-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .magazine-article {
+    padding: 17px 0;
+    border-bottom: 1px solid #eee;
+  }
+
+  .magazine-article-date {
+    display: block;
+    color: #999;
+    font-size: 0.75em;
+    margin-bottom: 6px;
+  }
+
+  .magazine-article-title {
+    margin: 0;
+    font-size: 1em;
+    font-weight: normal;
+    line-height: 1.7;
+  }
+
+  .magazine-article-title a {
+    color: #333;
+    text-decoration: none;
+  }
+
+  .magazine-article-title a:hover {
+    text-decoration: underline;
+  }
+
+  .magazine-article-excerpt {
+    margin: 6px 0 0;
+    color: #777;
+    font-size: 0.84em;
+    line-height: 1.7;
+  }
+
+  .magazine-empty {
+    padding: 25px 0;
+    color: #888;
+    font-size: 0.9em;
+  }
+
+  .magazine-back {
+    display: inline-block;
+    margin-top: 28px;
+    color: #666;
+    font-size: 0.85em;
+  }
+</style>
+
+<div class="magazine-page">
+
+  {% if selected_magazine %}
+
+    <div class="magazine-page-header">
+      <p class="magazine-page-label">MAGAZINE</p>
+
+      <h1 class="magazine-page-title">
+        {{ selected_magazine.title }}
+      </h1>
+
+      <p class="magazine-page-description">
+        {{ selected_magazine.description }}
+      </p>
+    </div>
+
+    {% assign article_count = 0 %}
+
+    {% for post in site.posts %}
+      {% if post.magazines contains page.magazine_id %}
+        {% assign article_count = article_count | plus: 1 %}
+      {% endif %}
+    {% endfor %}
+
+    <p style="color: #999; font-size: 0.78em;">
+      {{ article_count }} 件の記事
+    </p>
+
+    {% if article_count > 0 %}
+
+      <ul class="magazine-article-list">
+
+        {% for post in site.posts %}
+
+          {% if post.magazines contains page.magazine_id %}
+
+            <li class="magazine-article">
+
+              <time class="magazine-article-date">
+                {{ post.date | date: "%Y.%m.%d" }}
+              </time>
+
+              <h2 class="magazine-article-title">
+                <a href="{{ post.url | relative_url }}">
+                  {{ post.title }}
+                </a>
+              </h2>
+
+              <p class="magazine-article-excerpt">
+                {{ post.excerpt | strip_html | strip_newlines | truncate: 120 }}
+              </p>
+
+            </li>
+
+          {% endif %}
+
+        {% endfor %}
+
+      </ul>
+
+    {% else %}
+
+      <p class="magazine-empty">
+        このマガジンには、まだ記事がありません。
+      </p>
+
+    {% endif %}
+
+  {% else %}
+
+    <p>指定されたマガジンが見つかりません。</p>
+
+  {% endif %}
+
+  <a class="magazine-back" href="{{ '/' | relative_url }}">
+    ← トップページに戻る
+  </a>
+
+</div>
