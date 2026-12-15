@@ -64,8 +64,9 @@ title: ネーベンブッフ
   }
 
   /* 共通セクション */
-  .home-section {
-    margin-top: 80px;
+  .home-page > section.home-section {
+    margin-top: 0;
+    padding-top: 56px;
   }
 
   .home-section-heading {
@@ -271,8 +272,8 @@ title: ネーベンブッフ
       line-height: 1.75;
     }
 
-    .home-section {
-      margin-top: 64px;
+    .home-page > section.home-section {
+      padding-top: 36px;
     }
 
     .featured-article {
