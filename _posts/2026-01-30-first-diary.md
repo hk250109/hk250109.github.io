@@ -7,7 +7,7 @@ categories: 日記
 
 # 日記始めました！
 
-Github Pagesを使って日記を作り始めました。
+GitHub Pagesを使って日記を作り始めました。
 
 ## やりたいこと
 * 日々のメモ
