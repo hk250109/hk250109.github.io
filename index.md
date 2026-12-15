@@ -3,32 +3,32 @@ layout: default
 title: ブログトップ
 ---
 
-<div style="background-color: #f6f8fa; padding: 20px; border-radius: 8px; margin-bottom: 30px;">
-  <h2 style="margin-top: 0;">🇩🇪 Hello from Berlin!</h2>
-  <p>
-    クラシック音楽が好きです。<br>
-    音楽のことや日頃考えたことなどを書き残します。<br>
-    気ままな日記を公開しています。
+<div style="background-color: #f6f8fa; padding: 22px 24px; border-radius: 8px; margin-bottom: 36px;">
+  <h2 style="margin-top: 0; margin-bottom: 12px; font-weight: normal;">
+    音楽とビールから、文化や社会へ。
+  </h2>
+  <p style="margin-bottom: 14px; line-height: 1.9;">
+    クラシック音楽やビール、旅や日々の出来事。<br>
+    そこから広がる歴史・文化・思想・社会への関心を、自分なりに調べて書き残しています。
   </p>
-  <p>
-    <a href="./about">→ 詳しいプロフィールを見る</a>
+  <p style="margin-bottom: 0;">
+    <a href="{{ '/about.html' | relative_url }}">→ 書き手について</a>
   </p>
 </div>
 
 {% assign pinned_title = "ドイツで『第九』を聴いて、人生の解像度が少し上がった話" %}
 {% assign pinned_post = site.posts | where:"title", pinned_title | first %}
-
 {% if pinned_post %}
 <div style="margin-bottom: 50px;">
-  <p style="color: #d32f2f; font-weight: bold; margin-bottom: 10px; font-size: 1.1em;">📌 Pick Up</p>
-  
+  <p style="color: #d32f2f; font-weight: bold; margin-bottom: 10px; font-size: 1.1em;">Pick Up</p>
+
   <div style="border: 2px solid #d32f2f; border-radius: 8px; padding: 20px; background-color: white;">
-    <div style="display: flex; align-items: flex-start;">
+    <div style="display: flex; align-items: flex-start; flex-wrap: wrap; gap: 16px;">
       {% assign pinned_thumb = pinned_post.image | default: '/images/icon.jpg' %}
-      <a href="{{ pinned_post.url }}" style="margin-right: 20px; flex-shrink: 0;">
+      <a href="{{ pinned_post.url }}" style="flex-shrink: 0;">
         <img src="{{ pinned_thumb | relative_url }}" alt="cover" style="width: 100px; height: 100px; object-fit: cover; border-radius: 50%; border: 2px solid #d32f2f;">
       </a>
-      <div>
+      <div style="flex: 1; min-width: 180px;">
         <h3 style="margin-top: 0; margin-bottom: 10px;">
           <a href="{{ pinned_post.url }}" style="text-decoration: none; color: #333; font-size: 1.2em;">
             {{ pinned_post.title }}
@@ -50,35 +50,33 @@ title: ブログトップ
   {% for post in site.posts %}
     {% if post.title == pinned_title %}{% continue %}{% endif %}
 
-    <div style="display: flex; align-items: flex-start; margin-bottom: 25px; border-bottom: 1px solid #eee; padding-bottom: 20px;">
-
+    <div style="display: flex; align-items: flex-start; gap: 15px; margin-bottom: 25px; border-bottom: 1px solid #eee; padding-bottom: 20px;">
       {% assign thumbnail = post.image | default: '/images/icon.jpg' %}
-      
-      <a href="{{ post.url }}" style="margin-right: 15px; flex-shrink: 0;">
+
+      <a href="{{ post.url }}" style="flex-shrink: 0;">
         <img src="{{ thumbnail | relative_url }}" alt="cover" style="width: 80px; height: 80px; object-fit: cover; border-radius: 50%; border: 1px solid #ddd;">
       </a>
-      
-      <div style="flex-grow: 1;">
+
+      <div style="flex: 1; min-width: 0;">
         <h3 style="margin-top: 0; margin-bottom: 5px;">
           <a href="{{ post.url }}" style="text-decoration: none; color: #333;">
             {{ post.title }}
           </a>
         </h3>
-        
+
         <small style="color: #888; display: block; margin-bottom: 8px;">
-           {{ post.date | date: "%Y-%m-%d" }}
-           {% if post.tags.size > 0 %}
-             | {{ post.tags | join: ", " }}
-           {% endif %}
+          {{ post.date | date: "%Y-%m-%d" }}
+          {% if post.tags.size > 0 %}
+            | {{ post.tags | join: ", " }}
+          {% endif %}
         </small>
 
         <p style="color: #555; margin: 0; line-height: 1.5; font-size: 0.95em;">
           {{ post.excerpt | strip_html | truncate: 80 }}
         </p>
-        
+
         <a href="{{ post.url }}" style="font-size: 0.9em; display: inline-block; margin-top: 5px;">続きを読む →</a>
       </div>
-
     </div>
   {% endfor %}
 </div>
