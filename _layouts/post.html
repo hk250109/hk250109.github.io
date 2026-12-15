@@ -12,8 +12,10 @@ layout: default
       
       {% assign post_icon = page.image | default: '/images/icon.jpg' %}
 
-<img src="{{ post_icon | relative_url }}" alt="icon" 
-     style="width: 50px; height: 50px; border-radius: 50%; object-fit: cover; margin-right: 15px; border: 2px solid #eee;">
+<a href="{{ '/' | relative_url }}" aria-label="ホームに戻る" title="ホームに戻る" style="display: block; flex: 0 0 50px; margin-right: 15px; line-height: 0; cursor: pointer;">
+        <img src="{{ post_icon | relative_url }}" alt="ホームに戻る"
+             style="display: block; width: 50px; height: 50px; border-radius: 50%; object-fit: cover; border: 2px solid #eee;">
+      </a>
 
       <time datetime="{{ page.date | date_to_xmlschema }}" style="font-size: 0.9em;">
         📅 {{ page.date | date: "%Y-%m-%d" }}
