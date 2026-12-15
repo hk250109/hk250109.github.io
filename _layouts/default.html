@@ -12,26 +12,29 @@
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-
   <meta name="google-site-verification" content="UU98jxqus4LAxLcpJTwKMrWqLGW2YCtHhzzpD1v9-Hg">
 
   <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
   <script src="{{ '/assets/js/scale.fix.js' | relative_url }}"></script>
   <link rel="icon" type="image/jpeg" href="{{ '/images/icon.jpg' | relative_url }}">
 
-  <title>{{ site.title | default: site.github.repository_name }}</title>
-  <meta name="description" content="ネーベンブッフ。日々の記録、クラシック音楽、日常の雑記。">
+  <title>{{ page.title | default: site.title | escape }}</title>
 
+  <!-- SEO description -->
+  <meta name="description" content="{{ site.description | escape }}">
+
+  <!-- OGP -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="ネーベンブッフ">
-  <meta property="og:site_name" content="ネーベンブッフ">
-  <meta property="og:description" content="日々の記録、クラシック音楽、日常の雑記。">
+  <meta property="og:title" content="{{ site.title | escape }}">
+  <meta property="og:site_name" content="{{ site.title | escape }}">
+  <meta property="og:description" content="{{ site.description | escape }}">
   <meta property="og:url" content="https://hk250109.github.io/">
   <meta property="og:image" content="https://hk250109.github.io/images/icon.jpg">
 
+  <!-- X / Twitter -->
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="ネーベンブッフ">
-  <meta name="twitter:description" content="日々の記録、クラシック音楽、日常の雑記。">
+  <meta name="twitter:title" content="{{ site.title | escape }}">
+  <meta name="twitter:description" content="{{ site.description | escape }}">
   <meta name="twitter:image" content="https://hk250109.github.io/images/icon.jpg">
 
   <style>
@@ -180,6 +183,14 @@
       color: #bbbbbb;
       font-size: 0.84em;
       line-height: 1.8;
+    }
+
+    /* 資格・楽器経験 */
+    .profile-facts {
+      margin: 9px 0 0 !important;
+      color: #999999;
+      font-size: 0.75em;
+      line-height: 1.7;
     }
 
     /* フッター内の区切り線 */
@@ -365,6 +376,10 @@
         line-height: 1.7;
       }
 
+      .profile-facts {
+        font-size: 0.72em;
+      }
+
       .footer-nav {
         gap: 12px 19px;
         padding: 18px 0 15px;
@@ -403,6 +418,10 @@
 
       .profile-description {
         font-size: 0.74em;
+      }
+
+      .profile-facts {
+        font-size: 0.68em;
       }
     }
   </style>
@@ -492,10 +511,17 @@
 
         <div class="profile-content">
           <p class="profile-label">PROFILE</p>
-          <h2 class="profile-heading">About Me</h2>
+
+          <h2 class="profile-heading">書き手について</h2>
+
           <p class="profile-description">
-            ベルリンで生活中。クラシック音楽が好きです。
-            日々の記録や、興味を持ったことを綴っています。
+            生命理工学を学んできました。クラシック音楽とビールを中心に、
+            音楽・食文化・歴史・思想・行政・ジェンダーなど、
+            分野を問わず気になったことを調べています。
+          </p>
+
+          <p class="profile-facts">
+            ビール検定2級 ／ ピアノ（3歳から） ／ ヴァイオリン（高校から）
           </p>
         </div>
       </div>
