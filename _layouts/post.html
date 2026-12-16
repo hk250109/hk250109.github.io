@@ -27,11 +27,35 @@ layout: default
 
   <div class="post-content">
     
+    {% if page.nb_episode %}
+<style>
+.post-content{max-width:39rem;margin:auto;color:#312c29;line-height:2;overflow-wrap:anywhere}
+.post-content h1,.post-content h2,.post-content blockquote{font-family:Georgia,"Yu Mincho",serif;line-height:1.65}
+.post-content h1{font-size:clamp(1.7rem,5vw,2.25rem);margin:.45em 0 1.25em}
+.post-content h2{font-size:1.25rem;margin:2.4em 0 1em}
+.post-content p{margin:1.35em 0}
+.post-content blockquote{margin:2em 0;padding:.3em 0 .3em 1.3em;border-left:2px solid #bfa89c;font-style:normal;color:#463535}
+.post-content .person,.post-content strong.nb-person{color:#941b32;font-weight:bold}
+.post-content small,.post-content summary,.post-content nav{font-size:.86rem;color:#655d59}
+.post-content summary{cursor:pointer}
+.nb-ref{line-height:0}
+.post-content .nb-ref a{color:#71635b;font-size:.78rem;padding:.25em;text-decoration:none}
+.nb-sources{margin:2rem 0 1rem;padding:1rem 0;border-top:1px solid #ded6cf;font-size:.86rem;line-height:1.75;color:#605853}
+.post-content .nb-sources a{color:#65504a;text-decoration:underline;text-underline-offset:3px}
+.nb-sources li{margin:1em 0;scroll-margin-top:3rem}
+.nb-sources li:target{background:#faf4eb}
+.post-content a:focus-visible,.post-content summary:focus-visible{outline:2px solid #90233b}
+</style>
+    {% endif %}
      {{ content }}
+{% assign nb_first = site.posts | where: "nb_episode", 1 | first %}
+{% if nb_first %}
+
     {% if page.title contains '第九' or page.title contains 'ベートーヴェン' or page.tags contains 'ベートーヴェン' %}
       <p><a href="{{ '/beethoven/' | relative_url }}">特集を読む　ベートーヴェンを、もう少し好きになる。 →</a></p>
     {% endif %}
 
+  {% endif %}
   {% if page.series == "magic-flute" %}
     {% include magic-flute-footer.html %}
   {% endif %}
@@ -59,7 +83,7 @@ layout: default
   </div>
 
 </article>
-<script defer src="{{ '/assets/people-nb.js' | relative_url }}"></script>
+{% if nb_first %}<script defer src="{{ '/assets/people-nb.js' | relative_url }}"></script>{% endif %}
 
 <hr style="margin-top: 50px;">
 

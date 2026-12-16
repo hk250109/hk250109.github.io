@@ -2,7 +2,10 @@
 layout: default
 title: ベートーヴェンを、もう少し好きになる。
 permalink: /beethoven/
+sitemap: false
 ---
+{% assign nb_first = site.posts | where: "nb_episode", 1 | first %}
+{% if nb_first %}
 <style>
 .nb-feature{max-width:720px;margin:auto;line-height:1.95;color:#322925}
 .nb-feature .nb-intro{background:#f8f4ec;padding:clamp(18px,5vw,40px);border-top:4px solid #891e33}
@@ -87,9 +90,12 @@ permalink: /beethoven/
 {% for p in site.data.nb_people offset:1 %}
 <details><summary>{% case p.link %}{% when 'elise' %}エリーゼ候補{% when 'melody' %}不滅の恋人候補{% else %}甥{% endcase %}　／　{{ p.name }}</summary><i>{{ p.original }}</i><p>{{ p.bio }}</p><a href="#{{ p.link }}">本文へ戻る ↑</a></details>
 {% endfor %}
+<h2>不滅の恋人を追って</h2>
+{% assign episodes = site.posts | where: "series", "不滅の恋人を追って" | sort: "date" %}
+{% for ep in episodes %}<p><a href="{{ ep.url | relative_url }}">{{ ep.title | escape }}</a></p>{% endfor %}
 <h2>関連記事と参考リンク</h2>
 <a href="https://www.beethoven.de/">ベートーヴェン・ハウス ボン ↗</a>
-{% for item in site.posts %}{% if item.title contains '第九' or item.title contains 'ベートーヴェン' or item.tags contains 'ベートーヴェン' %}<p><a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a></p>{% endif %}{% endfor %}
+{% for item in site.posts %}{% unless item.nb_episode %}{% if item.title contains '第九' or item.title contains 'ベートーヴェン' or item.tags contains 'ベートーヴェン' %}<p><a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a></p>{% endif %}{% endunless %}{% endfor %}
 </section>
 <p><small>noteに掲載した5本の小噺と訪問記から抜粋し、再構成しました。</small></p><a href="#start">最初に戻る ↑</a>　<a href="{{ '/series/' | relative_url }}">連載から読む →</a></article>
 <script>
@@ -102,3 +108,6 @@ for(const lang of ['ja','de'])document.getElementById(lang).hidden=m!=='both'&&m
 };
 </script>
 <script defer src="{{ '/assets/people-nb.js' | relative_url }}"></script>
+{% else %}
+<p><a href="{{ '/' | relative_url }}">ネーベンブッフのトップへ</a></p>
+{% endif %}

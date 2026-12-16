@@ -2,7 +2,10 @@
 layout: default
 title: 連載から読む
 permalink: /series/
+sitemap: false
 ---
+{% assign nb_first = site.posts | where: "nb_episode", 1 | first %}
+{% if nb_first %}
 <h1>連載から読む</h1>
 <p><a href="{{ '/beethoven/letters/' | relative_url }}">不滅の恋人を追って　第一回「あなたの鉛筆で」</a></p>
 {% for row in site.data.nb_series %}
@@ -22,3 +25,6 @@ permalink: /series/
 </section>
 {% endfor %}
 <a href="{{ '/' | relative_url }}">トップへ戻る</a>
+{% else %}
+<p><a href="{{ '/' | relative_url }}">ネーベンブッフのトップへ</a></p>
+{% endif %}

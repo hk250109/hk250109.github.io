@@ -8,3 +8,5 @@ author: さかた
 
 plugins:
   - jekyll-sitemap
+
+future: false

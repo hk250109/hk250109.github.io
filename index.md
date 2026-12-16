@@ -356,6 +356,8 @@ title: ネーベンブッフ
   </section>
   {% endif %}
 
+{% assign nb_first = site.posts | where: "nb_episode", 1 | first %}
+{% if nb_first %}
   <section class="home-section">
   <div class="home-section-heading"><h2>特集と連載</h2><span>SPECIAL</span></div>
   <div class="featured-article">
@@ -366,6 +368,7 @@ title: ネーベンブッフ
   </div>
 </section>
 
+  {% endif %}
   <!-- 最新記事 -->
   <section class="home-section">
 
