@@ -1,0 +1,24 @@
+<details class="nb-sources" id="nb-sources">
+<summary>出典と補足</summary>
+<ol>
+{% for s in page.sources %}
+<li tabindex="-1" id="source-{{ forloop.index }}"><a href="{{ s.url | escape }}">{{ s.title | escape }}</a>　{{ s.note | escape }} <a aria-label="本文の注{{ forloop.index }}へ戻る" href="#ref-{{ forloop.index }}">↩</a></li>
+{% endfor %}
+</ol>
+</details>
+<script>
+(()=>{
+const notes=document.getElementById('nb-sources');
+function reveal(){
+const target=document.getElementById(location.hash.slice(1));
+if(target && notes.contains(target) && target!==notes){
+ notes.open=true;
+ target.focus();
+ target.scrollIntoView({block:'center'});
+}
+}
+document.querySelectorAll('.nb-ref a').forEach(a=>a.addEventListener('click',()=>{notes.open=true;}));
+window.addEventListener('hashchange',reveal);
+reveal();
+})();
+</script>

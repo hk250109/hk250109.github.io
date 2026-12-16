@@ -2,7 +2,7 @@
 ---
 (() => {
 const people = {{ site.data.nb_people | jsonify }};
-const root = document.querySelector('.nb-feature, .post-content');
+const root = document.querySelector('.nb-feature, .nb-letter, .post-content');
 if (!root || !window.HTMLDialogElement) return;
 const box = document.createElement('dialog');
 box.lang='ja';
