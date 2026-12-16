@@ -17,7 +17,7 @@ sitemap: false
 .nb-feature nav a,.nb-feature details{display:block;padding:.55em 0;border-bottom:1px solid #eee}
 .nb-feature summary{cursor:pointer}
 .nb-feature blockquote{border-left:3px solid #941b32;padding-left:1em;margin:1.4em 0;font-style:normal;color:inherit}
-.nb-feature audio,.nb-feature img{width:100%}
+.nb-feature img{width:100%}
 .nb-feature button{cursor:pointer}
 .nb-feature [aria-pressed=true]{background:#821a33;color:white}
 .nb-feature .nb-choice{margin:1.2em 0}
@@ -43,41 +43,51 @@ sitemap: false
 <section id="elise"><small>クラシック音楽小噺</small><h2>ところで、エリーゼって誰？</h2>
 <p>《エリーゼのために》。曲の名前にまでなっているのに、そのエリーゼが誰なのか、今もはっきりしていません。</p><p>楽譜を持っていた人なのか、それとも、そう呼ばれていた人なのか。以前の小噺で紹介した二人です。</p>
 <details><summary>テレーゼ説　手がかりは楽譜の来歴</summary><p><strong>テレーゼ・マルファッティ</strong>のもとにあったとされる楽譜。名前の読み違いがあったのでは、という説です。</p></details>
-<details><summary>エリザベート説　手がかりは呼び名</summary><p>歌手の<strong>エリザベート・レッケル</strong>を「エリーゼ」と考える説。別れの曲かもしれないと想像して、当時こう書きました。</p><blockquote>そう考えるとあのメロディーがより一層しみじみと感じられます。</blockquote></details></section>
+<details><summary>エリザベート説　手がかりは呼び名</summary><p>歌手の<strong>エリザベート・レッケル</strong>を「エリーゼ」と考える説。別れの曲かもしれないと想像して、当時こう書きました。</p><blockquote>そう考えるとあのメロディーがより一層しみじみと感じられます。</blockquote></details>
+{% assign related = site.posts | where: "url", "/beethoven/elise/" | first %}{% if related %}<p><a href="{{ related.url | relative_url }}">{{ related.title | escape }} →</a></p>{% endif %}</section>
 <section id="melody"><small>楽譜を開いてみると</small><h2>二人で弾く曲を、一人で弾いてみました</h2>
 <p>ヴァイオリンとピアノで弾く曲と、ピアノだけで弾く曲。二つのメロディーがよく似ているので、以前、聴き比べてもらおうと自分で弾いてみました。</p>
-<p>そのときに思い浮かべていたのが、かつてベートーヴェンにピアノを習っていた<strong>ヨゼフィーネ・ブルンスヴィック</strong>です。</p>
-<h3>ヴァイオリンソナタ第8番</h3><blockquote>本来ピアニスト、バイオリニストの2人で演奏されるところを一人で弾いてみました。とっても明るくて幸せそうな様子が伝わってきますよね！</blockquote>
+<p>その記事で紹介したのが、かつてベートーヴェンにピアノを習っていた<strong>ヨゼフィーネ・ブルンスヴィック</strong>です。</p>
+<p>そのとき、二つの曲にこんな感想を書いています。</p>
+<h3>ヴァイオリンソナタ第8番</h3><blockquote>とっても明るくて幸せそうな様子が伝わってきますよね！</blockquote>
 <h3>ピアノソナタ第31番</h3><blockquote>若い頃の楽しかった思い出を胸に、今は亡き恋人に向けてこの曲を書いたと想像するととっても切ないですね、、、</blockquote>
 <p>旋律の似ているところから膨らませた、私自身の想像です。</p>
-{% include nb-listen.html tracks=page.tracks %}
 <p>彼女は、ベートーヴェンが手紙の中で「不滅の恋人」と呼んだ相手の候補の一人。もう一人の候補、<strong>アントニー・ブレンターノ</strong>の足取りを追うと、話はプラハへと移ります。</p>
-<a href="{{ '/beethoven/letters/' | relative_url }}">{% include nb-heading.html entry=nb_first %} →</a></section>
+<a href="{{ '/beethoven/letters/' | relative_url }}">{% include nb-heading.html entry=nb_first %} →</a>
+{% assign related = site.posts | where: "url", "/beethoven/letters/05/" | first %}{% if related %}<p><a href="{{ related.url | relative_url }}">{{ related.title | escape }} →</a></p>{% endif %}
+{% assign related = site.posts | where: "url", "/beethoven/one-note/" | first %}{% if related %}<p><a href="{{ related.url | relative_url }}">{{ related.title | escape }} →</a></p>{% endif %}</section>
 <section id="bonn"><small>ボンの生家で</small><h2>あの肖像画、手元まで見たことがありますか？</h2>
 <p>白いシャツに赤いスカーフ。ボンの生家で、あのおなじみの肖像画を見てきました。</p><blockquote>ここで新たに学んだことは、ベートーヴェンが持っている楽譜まで細かく描写されているということです！</blockquote>
 <p><strong>シュテーラー</strong>が描いたのは、ミサのための音楽《ミサ・ソレムニス》。どの部分かというと、「クレド」、ラテン語で「私は信じる」という言葉で始まるところです。</p>
 <h3 id="hearing">一番印象に残ったのは、補聴器</h3>
 <blockquote>また、ベートーヴェンハウスでは、補聴器をつけていない状態のベートーヴェンの聴こえ方を体験することができました！ほとんど聴こえなかったです…</blockquote>
-<a href="https://note.com/classicalstudent/m/md38415ffcf17">noteでドイツ留学日記を読む ↗</a></section>
+<a href="https://note.com/classicalstudent/m/md38415ffcf17">noteでドイツ留学日記を読む ↗</a>
+{% assign related = site.posts | where: "url", "/beethoven/credo/" | first %}{% if related %}<p><a href="{{ related.url | relative_url }}">{{ related.title | escape }} →</a></p>{% endif %}
+{% assign related = site.posts | where: "url", "/beethoven/keys/" | first %}{% if related %}<p><a href="{{ related.url | relative_url }}">{{ related.title | escape }} →</a></p>{% endif %}</section>
 <section id="karl"><small>人間ベートーヴェン</small><h2>ボンで、甥っ子の写真を発見！</h2>
 <p>弟の死後、甥の養育をめぐって争った経緯を、晩年の作品とともに紹介しました。その甥、<strong>カール・ヴァン・ベートーヴェン</strong>の写真に出会ったのは、ボンでのことです。</p>
-<blockquote>最近、ベートーヴェンの最晩年の弦楽四重奏曲をようやく聞くようになりました。ピアノソナタや交響曲もさることながら、弦楽四重奏曲も並外れた作品ばかりです。</blockquote></section>
+<blockquote>最近、ベートーヴェンの最晩年の弦楽四重奏曲をようやく聞くようになりました。ピアノソナタや交響曲もさることながら、弦楽四重奏曲も並外れた作品ばかりです。</blockquote>
+{% assign related = site.posts | where: "url", "/beethoven/karl/" | first %}{% if related %}<p><a href="{{ related.url | relative_url }}">{{ related.title | escape }} →</a></p>{% endif %}
+{% assign related = site.posts | where: "url", "/beethoven/two-finales/" | first %}{% if related %}<p><a href="{{ related.url | relative_url }}">{{ related.title | escape }} →</a></p>{% endif %}</section>
 <section id="letter"><small>作曲家の手紙を読む</small>
 <h2>本当に人嫌いだったの？</h2>
 <p>隣の人には、遠くからフルートの音が聞こえている。自分には何も聞こえない。</p><p>31歳の<strong>ベートーヴェン</strong>が、療養先で書いた「ハイリゲンシュタットの遺書」には、そんな場面が出てきます。</p><p>人と話すのは好きなのに、耳のことを打ち明けられず、人を避けてしまう。そのうえ、人嫌いだと思われてしまう。彼が冒頭で訴えたのは、その誤解でした。</p>
 <details><summary>遺書の書き出しを読む</summary>
 <div id="langs" hidden><button data-mode="ja">日本語</button> <button data-mode="de">原文</button> <button data-mode="both" aria-pressed="true">対照</button></div>
 <p id="de" lang="de">O ihr Menschen die ihr mich für Feindseelig störisch oder Misantropisch haltet oder erkläret, wie unrecht thut ihr mir,</p>
-<p id="ja">ああ、私が敵対的、強情、または人間嫌いだと考える人々、あるいは断言する人々よ、あなた方は私をひどく悪く扱っています。</p>
+<p id="ja">ああ、私を敵意のある、強情な、人間嫌いな男だと思い、あるいはそう言っている人たち。なんと私を見誤っていることか。（本稿訳）</p>
 <a href="https://de.wikisource.org/wiki/Seite:Heiligenst%C3%A4dter_Testament.pdf/1">直筆資料と翻刻を見る（Wikisource）↗</a>
-</details></section>
+</details>
+{% assign related = site.posts | where: "url", "/beethoven/heiligenstadt/" | first %}{% if related %}<p><a href="{{ related.url | relative_url }}">{{ related.title | escape }} →</a></p>{% endif %}
+{% assign related = site.posts | where: "url", "/beethoven/birchall/" | first %}{% if related %}<p><a href="{{ related.url | relative_url }}">{{ related.title | escape }} →</a></p>{% endif %}</section>
 <section id="happiness"><small>さかたのあとがき</small><h2>ベートーヴェンは幸せだったのか</h2>
 <p>以前、遺書を紹介した小噺の最後に、こんなことを書きました。</p>
 <blockquote><b>私は、ベートーヴェンの本質は「幸せ」なのではないかと思います。</b><br>恋多き人生を送り、芸術にその身を捧げるという使命を獲得し、彼の人生は苦悩と同じくらい幸せに満ちていたのではないかと思います。</blockquote>
 <p>そして何より、現代に生きながらにして彼の作品に触れられるということを本当にうれしく思います。</p>
 {% assign ninth = site.posts | where: "title", "ドイツで『第九』を聴いて、人生の解像度が少し上がった話" | first %}
 {% if ninth %}<a href="{{ ninth.url | relative_url }}">{{ ninth.title }} →</a>{% endif %}
-</section>
+
+{% assign related = site.posts | where: "url", "/beethoven/freude/" | first %}{% if related %}<p><a href="{{ related.url | relative_url }}">{{ related.title | escape }} →</a></p>{% endif %}</section>
 <section id="people"><h2>もっと知りたい方へ</h2>
 <details><summary>年表から読む</summary><nav aria-label="年表から読む">
 <a href="#letter">1802　ハイリゲンシュタットの遺書とピアノソナタ</a>
