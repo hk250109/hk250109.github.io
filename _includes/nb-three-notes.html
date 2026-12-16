@@ -1,0 +1,83 @@
+<figure id="nb-notes-demo" aria-labelledby="nb-notes-caption">
+  <figcaption id="nb-notes-caption"><b>三音だけ、聴き比べ</b><br><small>楽譜から起こした単音の電子音です。私の演奏ではありません。テンポと音色をそろえています。</small></figcaption>
+  <ol>
+    <li>第8番　ソ → シ♭ → ミ♭</li>
+    <li>第31番　ド → ミ♭ → ラ♭</li>
+  </ol>
+  <div hidden>
+    <button type="button" data-play="0">① 第8番を聴く</button>
+    <button type="button" data-play="1">② 第31番を聴く</button>
+    <button type="button" data-play="2">両方ドから聴く　① → ②</button>
+    <button type="button" data-play="3" disabled>停止</button>
+    <small role="status"></small>
+  </div>
+</figure>
+<style>
+#nb-notes-demo{margin:1.7em 0;padding:1em 1.1em;background:#faf6ef;border-left:3px solid #941b32;line-height:1.7}
+#nb-notes-demo ol{padding-left:1.6em;margin:.75em 0}
+#nb-notes-demo button{display:inline-block;max-width:100%;font:inherit;font-size:.92rem;color:#801932;background:white;border:1px solid #a27c73;border-radius:5px;padding:.45em .7em;min-height:44px;margin:.2em 0;cursor:pointer}
+#nb-notes-demo button:focus-visible{outline:3px solid #941b32;outline-offset:2px}
+#nb-notes-demo button:disabled{opacity:.48;cursor:default}
+#nb-notes-demo small[role]{display:block;min-height:1.8em}
+</style>
+<script>
+(() => {
+  const ctx = window.AudioContext || window.webkitAudioContext;
+  if (!ctx) return;
+  const panel = document.querySelector('#nb-notes-demo div');
+  const status = panel.querySelector('[role=status]');
+  const stop = panel.querySelector('[data-play="3"]');
+  let audio, notes = [], timer, run = 0;
+  function reset() {
+    run++;
+    clearTimeout(timer);
+    notes.forEach(o => { o.stop(); o.disconnect(); });
+    notes = [];
+    stop.disabled = true;
+    status.textContent = '';
+  }
+  function phrase(start, base, middle) {
+    const beat = .6;
+    const time = [0, middle, 2.5, 3];
+    [0, 3, 8].forEach((step, i) => {
+      const t = start + beat * time[i], end = start + beat * time[i + 1];
+      const tone = audio.createOscillator(), volume = audio.createGain();
+      tone.frequency.value = 440 * Math.pow(2, (base + step - 69) / 12);
+      volume.gain.setValueAtTime(0, t);
+      volume.gain.linearRampToValueAtTime(.12, t + .02);
+      volume.gain.linearRampToValueAtTime(.09, end - .05);
+      volume.gain.linearRampToValueAtTime(0, end);
+      tone.connect(volume).connect(audio.destination);
+      tone.start(t);
+      tone.stop(end);
+      notes.push(tone);
+    });
+  }
+  panel.addEventListener('click', async e => {
+    if (!e.target.matches('button')) return;
+    reset();
+    const mode = Number(e.target.dataset.play), current = run;
+    if (mode === 3) return;
+    stop.disabled = false;
+    try {
+      if (!audio) audio = new ctx();
+      await audio.resume();
+      if (current !== run) return;
+      const start = audio.currentTime + .05;
+      if (mode === 0) phrase(start, 67, 1);
+      if (mode === 1) phrase(start, 72, 1.5);
+      if (mode === 2) {
+        phrase(start, 72, 1);
+        phrase(start + 2.4, 72, 1.5);
+      }
+      status.textContent = ['① 第8番', '② 第31番', '同じ高さで ① → ②'][mode] + '　再生中';
+      timer = setTimeout(reset, mode === 2 ? 4350 : 1950);
+    } catch (err) {
+      reset();
+      status.textContent = 'この環境では再生できません。';
+    }
+  });
+  window.addEventListener('pagehide', reset);
+  panel.hidden = false;
+})();
+</script>
