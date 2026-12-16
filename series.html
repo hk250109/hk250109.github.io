@@ -1,0 +1,23 @@
+---
+layout: default
+title: 連載から読む
+permalink: /series/
+---
+<h1>連載から読む</h1>
+{% for row in site.data.nb_series %}
+{% assign count = 0 %}
+{% capture links %}
+{% for item in site.posts %}
+{% if item.series == row[0] or item.tags contains row[1] or item.title contains row[0] %}
+<li><a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a></li>
+{% assign count = count | plus: 1 %}
+{% endif %}
+{% endfor %}
+{% endcapture %}
+<section style="border-top:1px solid #ddd;padding:1.3rem 0">
+<h2>{{ row[0] }}</h2><p>{{ row[2] }}</p>
+{% if row[3] %}<a href="{{ '/beethoven/' | relative_url }}#{{ row[3] }}">ベートーヴェン特集から読む →</a>{% elsif count == 0 %}<small>準備中</small>{% endif %}
+{% if count > 0 %}<ul>{{ links }}</ul>{% endif %}
+</section>
+{% endfor %}
+<a href="{{ '/' | relative_url }}">トップへ戻る</a>

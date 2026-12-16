@@ -28,6 +28,9 @@ layout: default
   <div class="post-content">
     
      {{ content }}
+    {% if page.title contains '第九' or page.title contains 'ベートーヴェン' or page.tags contains 'ベートーヴェン' %}
+      <p><a href="{{ '/beethoven/' | relative_url }}">特集を読む　ベートーヴェンの本質は「幸せ」だったのか →</a></p>
+    {% endif %}
 
   {% if page.series == "magic-flute" %}
     {% include magic-flute-footer.html %}
@@ -56,6 +59,7 @@ layout: default
   </div>
 
 </article>
+<script defer src="{{ '/assets/people-nb.js' | relative_url }}"></script>
 
 <hr style="margin-top: 50px;">
 

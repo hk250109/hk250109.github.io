@@ -356,6 +356,16 @@ title: ネーベンブッフ
   </section>
   {% endif %}
 
+  <section class="home-section">
+  <div class="home-section-heading"><h2>特集と連載</h2><span>SPECIAL</span></div>
+  <div class="featured-article">
+    <p class="magazine-label">1770 — 1827　／　没後200年へ</p>
+    <h3><a href="{{ '/beethoven/' | relative_url }}">ベートーヴェンの本質は「幸せ」だったのか</a></h3>
+    <p>16歳で聴き始めて、ボンの生家へ。手紙、楽譜、旅の記録をたどります。</p>
+    <a href="{{ '/series/' | relative_url }}">連載から読む →</a>
+  </div>
+</section>
+
   <!-- 最新記事 -->
   <section class="home-section">
 
