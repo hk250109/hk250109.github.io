@@ -18,26 +18,30 @@
   <script src="{{ '/assets/js/scale.fix.js' | relative_url }}"></script>
   <link rel="icon" type="image/jpeg" href="{{ '/images/icon.jpg' | relative_url }}">
 
-  <title>{{ page.title | default: site.title | escape }}</title>
+  {% capture nb_share %}{% include nb-share.html entry=page %}{% endcapture %}
+  <title>{{ nb_share | strip | escape }}</title>
 
   <!-- SEO description -->
-  <meta name="description" content="{{ site.description | escape }}">
+  <meta name="description" content="{% if page.nb_episode %}{{ page.excerpt | strip_html | strip_newlines | escape }}{% else %}{{ site.description | escape }}{% endif %}">
 
   <!-- OGP -->
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="{{ site.title | escape }}">
+  <meta property="og:type" content="{% if page.nb_episode %}article{% else %}website{% endif %}">
+  <meta property="og:title" content="{{ nb_share | strip | escape }}">
   <meta property="og:site_name" content="{{ site.title | escape }}">
-  <meta property="og:description" content="{{ site.description | escape }}">
-  <meta property="og:url" content="https://hk250109.github.io/">
+  <meta property="og:description" content="{% if page.nb_episode %}{{ page.excerpt | strip_html | strip_newlines | escape }}{% else %}{{ site.description | escape }}{% endif %}">
+  <meta property="og:url" content="{{ page.url | absolute_url | escape }}">
   <meta property="og:image" content="https://hk250109.github.io/images/icon.jpg">
 
   <!-- X / Twitter -->
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="{{ site.title | escape }}">
-  <meta name="twitter:description" content="{{ site.description | escape }}">
+  <meta name="twitter:title" content="{{ nb_share | strip | escape }}">
+  <meta name="twitter:description" content="{% if page.nb_episode %}{{ page.excerpt | strip_html | strip_newlines | escape }}{% else %}{{ site.description | escape }}{% endif %}">
   <meta name="twitter:image" content="https://hk250109.github.io/images/icon.jpg">
 
   <style>
+    .nb-kicker{display:block;font-family:inherit;font-size:.84rem;font-weight:400;line-height:1.6;letter-spacing:.025em;color:#735955;margin-bottom:.32rem}
+    .nb-kicker span{white-space:nowrap;font-variant-numeric:tabular-nums}
+    .post-title .nb-kicker{font-size:.9rem;margin-bottom:.65rem}
     * {
       box-sizing: border-box;
     }

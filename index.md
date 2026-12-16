@@ -397,7 +397,7 @@ title: ネーベンブッフ
 
           <h3 class="article-title">
             <a href="{{ post.url | relative_url }}">
-              {{ post.title }}
+              {% include nb-heading.html entry=post %}
             </a>
           </h3>
 

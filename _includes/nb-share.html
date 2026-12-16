@@ -1,0 +1,1 @@
+{{ include.entry.title | default: site.title }}{%- if include.entry.nb_episode and include.entry.series -%}｜{{ include.entry.series }}{% assign idx = include.entry.nb_episode | minus: 1 %}{% if idx >= 0 and idx < 20 %}{{ '①②③④⑤⑥⑦⑧⑨⑩⑪⑫⑬⑭⑮⑯⑰⑱⑲⑳' | slice: idx, 1 }}{% else %} 第{{ include.entry.nb_episode }}回{% endif %}{%- endif -%}

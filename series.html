@@ -7,13 +7,13 @@ sitemap: false
 {% assign nb_first = site.posts | where: "nb_episode", 1 | first %}
 {% if nb_first %}
 <h1>連載から読む</h1>
-<p><a href="{{ '/beethoven/letters/' | relative_url }}">不滅の恋人を追って　第一回「あなたの鉛筆で」</a></p>
+<p><a href="{{ '/beethoven/letters/' | relative_url }}">{% include nb-heading.html entry=nb_first %}</a></p>
 {% for row in site.data.nb_series %}
 {% assign count = 0 %}
 {% capture links %}
 {% for item in site.posts %}
 {% if item.series == row[0] or item.tags contains row[1] or item.title contains row[0] %}
-<li><a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a></li>
+<li><a href="{{ item.url | relative_url }}">{% include nb-heading.html entry=item %}</a></li>
 {% assign count = count | plus: 1 %}
 {% endif %}
 {% endfor %}

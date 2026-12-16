@@ -6,7 +6,7 @@ layout: default
   
   <div class="post-header-box" style="margin-bottom: 40px;">
     
-    <h1 class="post-title" style="margin-top: 0; margin-bottom: 15px;">{{ page.title }}</h1>
+    <h1 class="post-title" style="margin-top: 0; margin-bottom: 15px;">{% include nb-heading.html entry=page %}</h1>
     
     <div class="post-meta" style="display: flex; align-items: center; justify-content: flex-start; color: #606060;">
       
@@ -65,7 +65,7 @@ layout: default
     {% if page.previous.url %}
       <span style="display: block; font-size: 0.8em; color: #505050;">← 前の記事</span>
       <a href="{{ page.previous.url | relative_url }}" style="color: #185a96; font-weight: bold; text-decoration: none;">
-        {{ page.previous.title }}
+        {% include nb-heading.html entry=page.previous %}
       </a>
     {% endif %}
   </div>
@@ -74,7 +74,7 @@ layout: default
     {% if page.next.url %}
       <span style="display: block; font-size: 0.8em; color: #505050;">次の記事 →</span>
       <a href="{{ page.next.url | relative_url }}" style="color: #185a96; font-weight: bold; text-decoration: none;">
-        {{ page.next.title }}
+        {% include nb-heading.html entry=page.next %}
       </a>
     {% endif %}
   </div>
@@ -89,7 +89,8 @@ layout: default
 
 <div style="margin: 40px 0; text-align: center;">
   <p style="font-size: 0.8em; color: #606060;">＼ この記事をシェアする ／</p>
-  <a href="https://twitter.com/intent/tweet?text={{ page.title }}&url={{ page.url | absolute_url }}" target="_blank" rel="nofollow" style="background: #000; color: #fff; padding: 10px 20px; text-decoration: none; border-radius: 5px; font-weight: bold; margin-right: 10px;">𝕏 Post</a>
+  {% capture nb_share %}{% include nb-share.html entry=page %}{% endcapture %}
+  <a href="https://twitter.com/intent/tweet?text={{ nb_share | strip | url_encode }}&amp;url={{ page.url | absolute_url | url_encode }}" target="_blank" rel="nofollow" style="background: #000; color: #fff; padding: 10px 20px; text-decoration: none; border-radius: 5px; font-weight: bold; margin-right: 10px;">𝕏 Post</a>
   <a href="https://www.facebook.com/sharer/sharer.php?u={{ page.url | absolute_url }}" target="_blank" rel="nofollow" style="background: #3b5998; color: #fff; padding: 10px 20px; text-decoration: none; border-radius: 5px; font-weight: bold;">Facebook</a>
 </div>
 

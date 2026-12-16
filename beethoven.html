@@ -52,7 +52,7 @@ sitemap: false
 <p>旋律の似ているところから膨らませた、私自身の想像です。</p>
 {% include nb-listen.html tracks=page.tracks %}
 <p>彼女は、ベートーヴェンが手紙の中で「不滅の恋人」と呼んだ相手の候補の一人。もう一人の候補、<strong>アントニー・ブレンターノ</strong>の足取りを追うと、話はプラハへと移ります。</p>
-<a href="{{ '/beethoven/letters/' | relative_url }}">不滅の恋人を追って｜あなたの鉛筆で →</a></section>
+<a href="{{ '/beethoven/letters/' | relative_url }}">{% include nb-heading.html entry=nb_first %} →</a></section>
 <section id="bonn"><small>ボンの生家で</small><h2>あの肖像画、手元まで見たことがありますか？</h2>
 <p>白いシャツに赤いスカーフ。ボンの生家で、あのおなじみの肖像画を見てきました。</p><blockquote>ここで新たに学んだことは、ベートーヴェンが持っている楽譜まで細かく描写されているということです！</blockquote>
 <p><strong>シュテーラー</strong>が描いたのは、ミサのための音楽《ミサ・ソレムニス》。どの部分かというと、「クレド」、ラテン語で「私は信じる」という言葉で始まるところです。</p>
@@ -90,12 +90,12 @@ sitemap: false
 {% for p in site.data.nb_people offset:1 %}
 <details><summary>{% case p.link %}{% when 'elise' %}エリーゼ候補{% when 'melody' %}不滅の恋人候補{% else %}甥{% endcase %}　／　{{ p.name }}</summary><i>{{ p.original }}</i><p>{{ p.bio }}</p><a href="#{{ p.link }}">本文へ戻る ↑</a></details>
 {% endfor %}
-<h2>不滅の恋人を追って</h2>
-{% assign episodes = site.posts | where: "series", "不滅の恋人を追って" | sort: "date" %}
-{% for ep in episodes %}<p><a href="{{ ep.url | relative_url }}">{{ ep.title | escape }}</a></p>{% endfor %}
+<h2>{{ nb_first.series | escape }}</h2>
+{% assign episodes = site.posts | where: "series", nb_first.series | sort: "date" %}
+{% for ep in episodes %}<p><a href="{{ ep.url | relative_url }}">第{{ ep.nb_episode }}回　{{ ep.title | escape }}</a></p>{% endfor %}
 <h2>関連記事と参考リンク</h2>
 <a href="https://www.beethoven.de/">ベートーヴェン・ハウス ボン ↗</a>
-{% for item in site.posts %}{% unless item.nb_episode %}{% if item.title contains '第九' or item.title contains 'ベートーヴェン' or item.tags contains 'ベートーヴェン' %}<p><a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a></p>{% endif %}{% endunless %}{% endfor %}
+{% for item in site.posts %}{% unless item.series == nb_first.series %}{% if item.title contains '第九' or item.title contains 'ベートーヴェン' or item.tags contains 'ベートーヴェン' %}<p><a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a></p>{% endif %}{% endunless %}{% endfor %}
 </section>
 <p><small>noteに掲載した5本の小噺と訪問記から抜粋し、再構成しました。</small></p><a href="#start">最初に戻る ↑</a>　<a href="{{ '/series/' | relative_url }}">連載から読む →</a></article>
 <script>

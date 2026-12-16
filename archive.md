@@ -12,7 +12,7 @@ permalink: /archive/
     {% for post in category[1] %}
       <li>
         <span style="color: #606060; font-size: 0.8em;">{{ post.date | date: "%Y-%m-%d" }}</span>
-        <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+        <a href="{{ post.url | relative_url }}">{% include nb-heading.html entry=post %}</a>
       </li>
     {% endfor %}
   </ul>

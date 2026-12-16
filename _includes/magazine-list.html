@@ -131,7 +131,7 @@
 
               <h2 class="magazine-article-title">
                 <a href="{{ post.url | relative_url }}">
-                  {{ post.title }}
+                  {% include nb-heading.html entry=post %}
                 </a>
               </h2>
 
