@@ -356,6 +356,19 @@ title: ネーベンブッフ
   </section>
   {% endif %}
 
+{% assign nb_first = site.posts | where: "nb_episode", 1 | first %}
+{% if nb_first %}
+  <section class="home-section">
+  <div class="home-section-heading"><h2>特集と連載</h2><span>SPECIAL</span></div>
+  <div class="featured-article">
+    <p class="magazine-label">1770 — 1827　／　没後200年へ</p>
+    <h3><a href="{{ '/beethoven/' | relative_url }}">ベートーヴェンを、もう少し好きになる。</a></h3>
+    <p>ところで、エリーゼって誰？　音楽室でおなじみのあの人を、恋文や旅の話から。</p>
+    <a href="{{ '/series/' | relative_url }}">連載から読む →</a>
+  </div>
+</section>
+
+  {% endif %}
   <!-- 最新記事 -->
   <section class="home-section">
 

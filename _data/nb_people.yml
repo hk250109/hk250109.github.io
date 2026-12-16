@@ -1,0 +1,24 @@
+- name: ベートーヴェン
+  original: Ludwig van Beethoven
+  bio: 作曲家、ピアニスト。16歳から聴き続け、ボンの生家を訪ねた作曲家です。
+  link: bonn
+- name: テレーゼ・マルファッティ
+  original: Therese Malfatti
+  bio: 《エリーゼのために》の献呈相手をめぐる説に登場する一人。
+  link: elise
+- name: エリザベート・レッケル
+  original: Elisabeth Röckel
+  bio: 「エリーゼ」の候補として名前が挙がる歌手。
+  link: elise
+- name: ヨゼフィーネ・ブルンスヴィック
+  original: Josephine Brunsvik
+  bio: ベートーヴェンにピアノを学んだ人物。「不滅の恋人」の候補の一人。
+  link: melody
+- name: アントニー・ブレンターノ
+  original: Antonie Brentano
+  bio: 「不滅の恋人」の候補として、ヨゼフィーネとともに旧稿で紹介した人物。
+  link: melody
+- name: カール・ヴァン・ベートーヴェン
+  original: Karl van Beethoven
+  bio: 作曲家の甥。ボンで彼の写真に出会いました。
+  link: karl

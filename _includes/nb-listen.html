@@ -1,0 +1,17 @@
+{% if include.tracks.size >= 2 %}
+<div class="nb-pair">
+{% for t in include.tracks %}
+<figure>
+<figcaption>{{ t.title | escape }}</figcaption>
+{% if t.score %}<img loading="lazy" alt="{{ t.title | escape }}の譜例" src="{{ t.score | relative_url }}">{% endif %}
+<audio controls preload="none" aria-label="{{ t.title | escape }}" src="{{ t.audio | relative_url }}"></audio>
+<button type="button" onclick="const a=this.previousElementSibling;a.currentTime=0;a.play()">冒頭から聴く</button>
+</figure>
+{% endfor %}
+</div>
+<script>
+document.currentScript.previousElementSibling.addEventListener('play',function(e){
+for(const a of this.querySelectorAll('audio'))if(a!==e.target)a.pause();
+},true);
+</script>
+{% endif %}
