@@ -2,7 +2,7 @@ name: Scheduled Jekyll Build
 
 on:
   schedule:
-    - cron: '0 8 * * *'
+    - cron: '0,7,17 8 * * *'  # 17:00, 17:07, 17:17 JST
   workflow_dispatch:
 
 permissions:
