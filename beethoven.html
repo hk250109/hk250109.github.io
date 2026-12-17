@@ -107,7 +107,7 @@ sitemap: false
 <a href="https://www.beethoven.de/">ベートーヴェン・ハウス ボン ↗</a>
 {% for item in site.posts %}{% unless item.series == nb_first.series %}{% if item.title contains '第九' or item.title contains 'ベートーヴェン' or item.tags contains 'ベートーヴェン' %}<p><a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a></p>{% endif %}{% endunless %}{% endfor %}
 </section>
-<p><small>noteに掲載した5本の小噺と訪問記から抜粋し、再構成しました。</small></p><a href="#start">最初に戻る ↑</a>　<a href="{{ '/series/' | relative_url }}">連載から読む →</a></article>
+<p><small>noteに掲載した「クラシック音楽小噺」から抜粋し、再構成しました。<br><a href="https://note.com/classicalstudent/n/nf4320c4f8f1a">恋愛（1）</a> ／ <a href="https://note.com/classicalstudent/n/n1c5702699320">恋愛（2）</a> ／ <a href="https://note.com/classicalstudent/n/n6ecdb8b53543">ハイリゲンシュタットの遺書</a> ／ <a href="https://note.com/classicalstudent/n/nbf205b559324">晩年</a> ／ <a href="https://note.com/classicalstudent/n/nd303d9999ebf">ボンの生家訪問記</a></small></p><a href="#start">最初に戻る ↑</a>　<a href="{{ '/series/' | relative_url }}">連載から読む →</a></article>
 <script>
 const modes=document.querySelector('#langs');
 modes.hidden=false;

@@ -1,0 +1,38 @@
+<style>
+.article-main .nb-date, .article-main .post-meta time {color:#ad4700;font-weight:700}
+.article-main .nb-place {color:#622b91;font-weight:700}
+.article-main .tip-text .nb-date {color:#ffb474}
+.article-main .tip-text .nb-place {color:#dbb3ff}
+.article-main a .nb-place,.article-main a .nb-date {text-decoration:underline;text-underline-offset:.16em}
+</style>
+<script>
+(() => {
+  // Only touch visible text, never hrefs, attributes, source code or media timestamps.
+  const pattern = /((?:[12]\d{3}[-/.]\d{1,2}[-/.]\d{1,2}|(?:\d{2,4}[〜～–—])?\d{1,4}年(?:度|代|末|初)?(?:\d{1,2}月(?:\d{1,2}日)?)?|[一二三四五六七八九十百〇零]+年(?:間|前|後)?|[0-9一二三四五六七八九十]+(?:世紀(?:前半|中盤|後半|末|初頭)?|[かヶカ]月|月(?:末|初|[0-9一二三四五六七八九十]+日)?|日(?:間|後|前)?)|(?:午前|午後)?\d{1,2}[:：]\d{2}(?::\d{2})?|(?:午前|午後)?\d{1,2}時(?!間)(?:半|\d{1,2}分)?|[日月火水木金土]曜(?:日)?|翌年|前年|同年|翌月|翌日|前日|翌朝|同日|当日|翌晩|前夜|[12]\d{3}(?:[〜～–—][12]\d{3})?(?![\d頁番])))|(?:モーガン・ライブラリー＆ミュージアム|コミッシェ・オーパー|グラーツ歌劇場|パリ・オペラ座|新国立劇場|リュブリャナ大学|Le Caveau de la Huchette|(?:ル・)?カヴォー・ド・ラ・ユシェット|シテ島|赤い家|黒い馬|Rotes Haus|Schwarzes Roß|知恵の神殿|Morgan Library|Bonn|欧米|ヨーロッパ|日本|ドイツ|ベルリン|ヴェルサイユ|フランス|スイス|パリ|イタリア|フィレンツェ|ギリシャ|ウィーン|セビリア|オーストリア|ロンドン|ハンガリー|ブダペスト|ミュンヘン|アメリカ|グラーツ|ニューヨーク|スロヴェニア|リュブリャナ|プラハ|カールスバート|ライプツィヒ|テプリッツ|チェコ|カルロヴィ・ヴァリ|ボンの生家|ボン|・?ハウス|Beethoven-Haus|ボヘミア|ハイリゲンシュタット|オランダ|イギリス|グレートブリテン|アイルランド|デンマーク|バチカン|フランクフルト|シンガポール)(?!語|人名)/g;
+  for (const root of document.querySelectorAll('article.post, .nb-feature')) {
+    const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+    const nodes = [];
+    while (walker.nextNode()) nodes.push(walker.currentNode);
+    for (const node of nodes) {
+      if (node.parentElement.closest('script,style,code,pre,svg,textarea,time,.nb-time,.nb-person,.person,.nb-date,.nb-place')) continue;
+      const text = node.data;
+      let end = 0;
+      const fragment = document.createDocumentFragment();
+      for (const match of text.matchAll(pattern)) {
+        if (match[0] === 'ボン' && text.slice(0, match.index).endsWith('ブル')) continue;
+        if (/^・?ハウス$/.test(match[0]) && node.previousSibling?.textContent !== 'ベートーヴェン') continue;
+        if (/^\d{4}$/.test(match[0]) && /(?:BH|BGA|HCB|Op\.)\s*$/.test(text.slice(0, match.index))) continue;
+        const mark = document.createElement('span');
+        mark.className = match[1] ? 'nb-date' : 'nb-place';
+        mark.textContent = match[0];
+        fragment.append(text.slice(end, match.index), mark);
+        end = match.index + match[0].length;
+      }
+      if (end) {
+        fragment.append(text.slice(end));
+        node.replaceWith(fragment);
+      }
+    }
+  }
+})();
+</script>
