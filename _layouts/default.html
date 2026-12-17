@@ -60,16 +60,6 @@
         "MS PMincho", serif !important;
     }
 
-    /* 折りたたみ内の明朝体でも強調を見分けやすくする */
-    .post-content details > summary,
-    .post-content details strong,
-    .post-content details b,
-    .post-content details .person,
-    .post-content details span[style*="font-weight: bold"] {
-      font-weight: 700;
-      -webkit-text-stroke: 0.025em currentColor;
-    }
-
     /* サイト共通：文字の視認性 */
     body {
       color: #383838;
@@ -342,6 +332,19 @@
       left: 50%;
       transform: translateX(-50%);
       box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    /* テーマの濃色の太字を黒い吹き出しに持ち込まない */
+    .term-tip .tip-text strong,
+    .term-tip .tip-text b {
+      color: inherit;
+      font-weight: 700;
+    }
+
+    .term-tip .tip-text span[style*="#9b1c31"],
+    .term-tip .tip-text .person,
+    .term-tip .tip-text .nb-person {
+      color: #ffacb9 !important;
     }
 
     .term-tip:hover .tip-text,
