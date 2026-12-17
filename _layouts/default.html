@@ -60,6 +60,16 @@
         "MS PMincho", serif !important;
     }
 
+    /* 折りたたみ内の明朝体でも強調を見分けやすくする */
+    .post-content details > summary,
+    .post-content details strong,
+    .post-content details b,
+    .post-content details .person,
+    .post-content details span[style*="font-weight: bold"] {
+      font-weight: 700;
+      -webkit-text-stroke: 0.025em currentColor;
+    }
+
     /* サイト共通：文字の視認性 */
     body {
       color: #383838;
