@@ -12,7 +12,7 @@ box.setAttribute('aria-labelledby','nb-title');
 document.body.append(box);
 box.querySelector('a').onclick=()=>box.close();
 for(const el of root.querySelectorAll('strong,b,span[data-person],span[style*="color"]')){
- if(el.closest('a,button,summary') || el.children.length) continue;
+ if(el.closest('a,button,summary,h1,h2,h3,h4,h5,h6,[role="heading"]') || el.children.length) continue;
  const p=people.find(x=>x.name===el.textContent.trim());
  if(!p)continue;
  const b=document.createElement('button');
