@@ -1,0 +1,10 @@
+{%- comment -%}見出し・出典・演奏者などのプレーンテキスト専用。地名は除外する。{%- endcomment -%}
+{%- assign nb_label = include.text | escape | replace: 'カールスバート', '§NB_KARLSBAD§' -%}
+{%- assign nb_names = 'ベートーヴェン|エリーゼ|テレーゼ|ソロモン|ヨゼフィーネ|ダイム|アントニー|ブレンターノ|ヴァルンハーゲン|フランツ|シンドラー|ミノナ|ヨーゼフ|ヴァルター・リーツラー|ノール|ブレードル|ミヒャエル|シャハナー|クラウス・マルティン・コーピッツ|ミルダー|ローレンツ|デュカ|ヨハンナ|ウォレス|ペータース|バーチャル|リース|シュタイナー|シュテーラー|ホルツ|カール|エミール・ギレリス|ニコライ・ルガンスキー|Beethoven|Klaus Martin Kopitz|Brentano|Walter Riezler|Elise|Elisabeth Röckel|Maria Eva Hummel|Craig Stuart|Sapp|Karl van|Conrad Graf' | split: '|' -%}
+{%- for nb_name in nb_names -%}
+  {%- if nb_label contains nb_name -%}
+    {%- capture nb_mark -%}<strong class="nb-person" style="color:#941b32;font-weight:700">{{ nb_name }}</strong>{%- endcapture -%}
+    {%- assign nb_label = nb_label | replace: nb_name, nb_mark -%}
+  {%- endif -%}
+{%- endfor -%}
+{{- nb_label | replace: '§NB_KARLSBAD§', 'カールスバート' -}}

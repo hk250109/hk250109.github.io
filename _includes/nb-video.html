@@ -4,7 +4,7 @@
   <figcaption>
     <a class="nb-cue" href="https://www.youtube.com/watch?v={{ include.video | escape }}&amp;t={{ include.start }}s" data-embed="https://www.youtube-nocookie.com/embed/{{ include.video | escape }}?start={{ include.start }}{% if include.stop %}&amp;end={{ include.stop }}{% endif %}&amp;playsinline=1&amp;rel=0" target="_blank" rel="noopener">
       <span class="nb-play" aria-hidden="true">▶</span>
-      <span><b>{{ include.title | escape }}</b><small>{{ include.by | escape }}　·　YouTube</small></span>
+      <span><b>{% include nb-names.html text=include.title %}</b><small>{% include nb-names.html text=include.by %}　·　YouTube</small></span>
       <span class="nb-time">{{ nb_min }}:{{ nb_sec }}〜</span>
     </a>
   </figcaption>
