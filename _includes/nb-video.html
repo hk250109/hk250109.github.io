@@ -1,0 +1,11 @@
+{%- assign nb_min = include.start | divided_by: 60 | prepend: '0' | slice: -2, 2 -%}
+{%- assign nb_sec = include.start | modulo: 60 | prepend: '0' | slice: -2, 2 -%}
+<figure class="nb-video">
+  <figcaption>
+    <a class="nb-cue" href="https://www.youtube.com/watch?v={{ include.video | escape }}&amp;t={{ include.start }}s" data-embed="https://www.youtube-nocookie.com/embed/{{ include.video | escape }}?start={{ include.start }}{% if include.stop %}&amp;end={{ include.stop }}{% endif %}&amp;playsinline=1&amp;rel=0" target="_blank" rel="noopener">
+      <span class="nb-play" aria-hidden="true">▶</span>
+      <span><b>{{ include.title | escape }}</b><small>{{ include.by | escape }}　·　YouTube</small></span>
+      <span class="nb-time">{{ nb_min }}:{{ nb_sec }}〜</span>
+    </a>
+  </figcaption>
+</figure>

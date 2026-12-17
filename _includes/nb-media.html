@@ -1,0 +1,128 @@
+<style>
+.post-content .nb-video,.post-content .nb-take,.post-content .nb-score{margin:1.3rem 0;line-height:1.6}
+.post-content .nb-video{background:#faf7f1;border:1px solid #e1d9cd;border-radius:8px;overflow:hidden}
+.post-content .nb-cue{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:.8rem;color:#392724;padding:.9rem 1rem;text-decoration:none}
+.post-content .nb-cue:hover{background:#f5eee4}
+.post-content .nb-cue:focus-visible{outline-offset:-4px}
+.post-content .nb-cue small{display:block;font-size:.79rem;font-weight:400;margin-top:.2em}
+.nb-play{display:grid;place-items:center;border-radius:50%;width:2.35rem;height:2.35rem;background:#8b2135;color:white;font-size:.84rem;padding-left:.12rem}
+.nb-time{color:#862339;white-space:nowrap;font-weight:600;font-size:.86rem;font-variant-numeric:tabular-nums}
+.nb-video iframe{display:block;width:100%;aspect-ratio:16/9;height:auto;min-height:200px;border:0;background:#111}
+.nb-control{display:flex;justify-content:space-between;gap:.5em;align-items:center;padding:.3em 1em;font-size:.86em}
+.nb-control button,.nb-control a{min-height:44px;display:inline-flex;align-items:center}
+.nb-control button{font:inherit;cursor:pointer;border:none;color:#7f1c2e;background:transparent}
+.nb-control button:focus-visible,.nb-take audio:focus-visible{outline:2px solid #8b2135}
+.post-content .nb-take{border:1px solid #ded9d4;border-radius:9px;padding:1rem 1.2rem;background:white;color:#272222;margin-top:0}
+.post-content .nb-take figcaption{color:inherit}
+.nb-take small{display:block;margin-top:.2em}
+.nb-take audio{display:block;width:100%;height:46px;margin-top:.7rem}
+.nb-repeat{display:block;margin:1.2rem auto;padding:.72em 1em;min-height:44px;border:1px solid #d6bdb4;border-radius:8px;background:#faf7f1;color:#802139;cursor:pointer;font-family:inherit;font-size:.93rem;font-weight:600;line-height:1.55}
+.nb-repeat[hidden]{display:none}
+.nb-repeat:hover{background:#f5eee4}
+.nb-repeat:focus-visible{outline:2px solid #8b2135;outline-offset:3px}
+.nb-repeat::before{content:'▶';margin-right:.6em;font-size:.85em}
+.nb-repeat.is-playing::before{content:'■'}
+.post-content iframe.nb-note-sound{display:block;width:100%;height:278px;aspect-ratio:auto;border:0;margin:.9rem 0 0;color-scheme:light}
+.post-content .nb-note-link{display:block;text-align:right;font-size:.78em;margin:.25rem 0 .9rem;color:#735955;text-decoration:underline;text-underline-offset:.22em}
+.post-content .nb-score{padding:1.2rem 0;text-align:center;border-top:1px solid #e1d9cd;border-bottom:1px solid #e1d9cd}
+.post-content .nb-score img{display:block;width:100%;max-width:390px;height:auto;margin:0 auto .9rem;background:#fff;padding:8px;border-radius:4px}
+.post-content .nb-score figcaption{font-size:.91em;line-height:1.8;color:inherit}
+.nb-score em{color:#9b1c31;font-style:normal;font-weight:700}
+@media(max-width:480px){
+  .post:has(.nb-take) .post-title{font-size:clamp(1.25rem,6.7vw,1.75rem);text-wrap:balance}
+  .post-content .nb-cue{gap:.6rem;padding:.8rem;font-size:.93rem}
+  .nb-play{width:2rem;height:2rem}
+  .nb-time{font-size:.79rem}
+  .post-content .nb-take{padding:.9rem}
+}
+</style>
+<script>
+(() => {
+  document.addEventListener('DOMContentLoaded', () => {
+    const track = document.querySelector('.nb-take audio');
+    const repeat = document.querySelector('.nb-repeat');
+    if (!track || !repeat) return;
+    const label = repeat.textContent;
+    const note = document.querySelector('.nb-note-sound');
+    let noteFocused = false;
+    let replaying = false;
+    repeat.hidden = false;
+    // The note player runs in another origin and has no public pause method.
+    if (note) window.addEventListener('blur', () => {
+      setTimeout(() => {
+        if (document.activeElement === note) {
+          noteFocused = true;
+          track.pause();
+        }
+      }, 0);
+    });
+    track.addEventListener('play', () => {
+      if (noteFocused) {
+        noteFocused = false;
+        note.src = note.src;
+      }
+    });
+    function reset() {
+      replaying = false;
+      repeat.classList.remove('is-playing');
+      repeat.textContent = label;
+    }
+    track.addEventListener('pause', reset);
+    repeat.addEventListener('click', async () => {
+      if (replaying) {
+        track.pause();
+        return;
+      }
+      try {
+        track.currentTime = 9.9;
+        replaying = true;
+        repeat.classList.add('is-playing');
+        repeat.textContent = '演奏を止める';
+        await track.play();
+      } catch (error) {
+        if (error.name === 'AbortError') return;
+        reset();
+        track.focus();
+        track.scrollIntoView({block:'center'});
+      }
+    });
+  });
+  let active;
+  document.addEventListener('click', (event) => {
+    const cue = event.target.closest('a.nb-cue');
+    if (!cue || event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    if (!/^https?:$/.test(location.protocol)) return;
+    event.preventDefault();
+    if (active) active();
+    const host = cue.closest('.nb-video');
+    const frame = document.createElement('iframe');
+    frame.title = cue.innerText.replace(/\s+/g,' ').trim();
+    frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    frame.referrerPolicy = 'strict-origin-when-cross-origin';
+    frame.allowFullscreen = true;
+    frame.src = cue.dataset.embed + '&autoplay=1';
+    const controls = document.createElement('div');
+    controls.className = 'nb-control';
+    const link = document.createElement('a');
+    link.href = cue.href;
+    link.target = '_blank';
+    link.rel = 'noopener';
+    link.textContent = 'YouTubeで開く ↗';
+    const close = document.createElement('button');
+    close.type = 'button';
+    close.textContent = '動画を閉じる';
+    controls.append(link,close);
+    host.append(frame,controls);
+    cue.setAttribute('aria-expanded','true');
+    active = () => {
+      frame.remove();
+      controls.remove();
+      cue.setAttribute('aria-expanded','false');
+      active = null;
+    };
+    close.addEventListener('click', () => { active(); cue.focus(); });
+    frame.focus({preventScroll:true});
+    host.scrollIntoView({block:'nearest'});
+  });
+})();
+</script>

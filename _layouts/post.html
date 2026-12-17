@@ -47,6 +47,7 @@ layout: default
 .post-content a:focus-visible,.post-content summary:focus-visible{outline:2px solid #90233b}
 </style>
     {% endif %}
+     {% if page.nb_media %}{% include nb-media.html %}{% endif %}
      {{ content }}
 {% assign nb_first = site.posts | where: "nb_episode", 1 | first %}
 {% if nb_first %}
