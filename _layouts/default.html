@@ -1,6 +1,43 @@
 <!doctype html>
 <html lang="{{ site.lang | default: 'ja' }}">
 <head>
+  <!-- Owner browsers can opt out of Google Analytics without relying on an IP address. -->
+  <script>
+    (function () {
+      var key = 'nb-owner-analytics-disabled';
+      var url = new URL(window.location.href);
+      var command = url.searchParams.get('nb-owner-mode');
+      var disabled = false;
+      var saved = false;
+      var isEnable = command === 'on';
+      var isDisable = command === 'off';
+      try {
+        if (isEnable) window.localStorage.setItem(key, '1');
+        if (isDisable) window.localStorage.removeItem(key);
+        disabled = window.localStorage.getItem(key) === '1';
+        saved = isEnable ? disabled : isDisable ? !disabled : true;
+      } catch (e) {
+        // Protect this visit even when browser storage is unavailable.
+        disabled = isEnable;
+      }
+      window['ga-disable-G-ES29SR5VKE'] = disabled;
+      if (isEnable || isDisable) {
+        try {
+          url.searchParams.delete('nb-owner-mode');
+          window.history.replaceState(window.history.state, '', url.pathname + url.search + url.hash);
+        } catch (e) {}
+        window.addEventListener('DOMContentLoaded', function () {
+          if (!saved) {
+            window.alert('ブラウザーの設定を保存できませんでした。通常モードのブラウザーでリンクを開き直してください。');
+          } else {
+            window.alert(isEnable
+              ? 'このブラウザーのアクセスを集計から除外しました。今後、このブラウザーでの閲覧は計測されません。'
+              : 'このブラウザーの通常のアクセス計測を再開しました。');
+          }
+        });
+      }
+    })();
+  </script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-ES29SR5VKE"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
