@@ -9,4 +9,5 @@ author: さかた
 plugins:
   - jekyll-sitemap
 
+timezone: Asia/Tokyo
 future: false
