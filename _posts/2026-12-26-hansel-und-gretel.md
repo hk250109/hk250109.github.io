@@ -35,7 +35,7 @@ tags: [年の瀬のクラシック, オペラ, ヘンゼルとグレーテル]
 
 ## クリスマスに、お菓子の家へ
 
-今日ご紹介するのは、<strong class="nb-person">フンパーディンク</strong>のオペラ『**ヘンゼルとグレーテル**』です。
+今日ご紹介するのは、{% assign related_music = site.posts | where: "slug", "humperdinck" | first %}{% if related_music %}<a href="{{ related_music.url | relative_url }}" style="color:#941b32;text-decoration:underline;text-underline-offset:.18em"><strong class="nb-person">フンパーディンク</strong></a>{% else %}<strong class="nb-person">フンパーディンク</strong>{% endif %}のオペラ『**ヘンゼルとグレーテル**』です。
 
 森で道に迷った兄妹が、お菓子でできた家を見つけます。ところが、そこに住んでいる魔女の方も、二人をおいしそうだなと思っている。あのお話です。
 
