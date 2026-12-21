@@ -3,6 +3,8 @@ name: Scheduled Jekyll Build
 on:
   schedule:
     # UTC. Start before the busy hour, then retry independently.
+    - cron: '43 0 25 12 *'     # 09:43 JST, Christmas post
+    - cron: '7,37 1 25 12 *'   # 10:07, 10:37 JST retries
     - cron: '43 7 * * *'       # 16:43 JST
     - cron: '7,37 8 * * *'     # 17:07, 17:37 JST
     - cron: '23 9 * * *'       # 18:23 JST
@@ -21,6 +23,13 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
+      - name: Wait until 10:00 JST for the Christmas post
+        if: github.event_name == 'schedule' && github.event.schedule == '43 0 25 12 *'
+        shell: bash
+        run: |
+          delay=$(( $(date -u -d 'today 01:00:00' +%s) - $(date -u +%s) ))
+          if (( delay > 0 && delay <= 1080 )); then sleep "$delay"; fi
+
       - name: Wait until 17:00 JST before building
         if: github.event_name == 'schedule' && github.event.schedule == '43 7 * * *'
         shell: bash
