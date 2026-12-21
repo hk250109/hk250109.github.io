@@ -19,7 +19,8 @@
       let end = 0;
       const fragment = document.createDocumentFragment();
       for (const match of text.matchAll(pattern)) {
-        if (match[0] === 'ボン' && text.slice(0, match.index).endsWith('ブル')) continue;
+        // Avoid matching Bonn inside unrelated katakana words (e.g. リボン, ブルボン).
+        if (match[0] === 'ボン' && (/[ァ-ヺー]$/.test(text.slice(0, match.index)) || /^[ァ-ヺー]/.test(text.slice(match.index + match[0].length)))) continue;
         if (/^・?ハウス$/.test(match[0]) && node.previousSibling?.textContent !== 'ベートーヴェン') continue;
         if (match[1] && match.index && /\d/.test(text[match.index - 1])) continue;
         if (/^\d{4}$/.test(match[0]) && /(?:版番号|パート譜|BH|BGA|HCB|Op\.)\s*$/.test(text.slice(0, match.index))) continue;
