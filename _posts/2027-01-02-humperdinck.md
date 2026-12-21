@@ -64,44 +64,47 @@ music_sources:
 <p>『<strong>ジークフリート</strong>』というオペラを書いた人が、息子にも<strong class="nb-person">ジークフリート</strong>と名付けたんですよね。こちらの<strong class="nb-person">ジークフリート・ワーグナー</strong>も作曲家になりました。</p>
 </details>
 
-## お祈りの歌を、いつ覚えたのでしょうか。
+## このお祈り、いつ覚えたのでしょうか。
 
-さて、二人の音楽のどこが似ているのか。まずは、**どちらも、まだ誰も歌い始めていないところ**を聴いてみてください。
+では、<strong class="nb-person">フンパーディンク</strong>がオペラを書くにあたって、先生の<strong class="nb-person">ワーグナー</strong>から何を学んだのか。私は、『**ヘンゼルとグレーテル**』の、お祈りの場面がわかりやすいと思います。
 
-[♪ 『パルジファル』第1幕への前奏曲](https://www.youtube.com/watch?v=7X1s9yV8tNw)
+森で道に迷った兄妹は、とうとう森の中で一晩を過ごすことになります。眠くなった二人は、寝る前にひざまずいて、手を合わせます。
 
-[♪ 『ヘンゼルとグレーテル』前奏曲](https://www.youtube.com/watch?v=902hi8J4aTo)
+そこで二人が歌うのが『**夕べの祈り**』です。まずは、**二人が歌い出す、最初のひと節だけ**覚えておいてください。
 
-『**パルジファル**』では、いくつもの楽器が一緒に、一筋の長い旋律を奏でます。ひと息ついて、今度は、後ろに和音がついて、同じ旋律がもう一度聞こえてきます。
+[♪ 第2幕｜眠る前の兄妹の歌を聴く（46分30秒から）](https://www.youtube.com/watch?v=902hi8J4aTo&t=2790s)
 
-この最初の旋律、先ほどパルジファルがなかなかたどり着けなかった**お堂で、みんながパンとぶどう酒を分かち合う儀式**に結びついています。
+では、オペラの冒頭まで戻ってみましょう。まだ、ヘンゼルもグレーテルも舞台に出てきていません。
 
-では、『**ヘンゼルとグレーテル**』の冒頭で、ホルンが吹いていたのは何だったでしょうか。
+**最初にホルンが吹くところに、先ほどの二人の歌を重ねてみてください。**
 
-<div style="border:1px solid #bba77e;padding:1em;border-radius:14px;background:#fffaf0;color:#382f26">
-<b>あのホルンに、歌詞がつくまで</b>
-<p>冒頭の旋律を、少しだけ口ずさんでみてください。そのまま、第2幕へ。</p>
-<a href="https://www.youtube.com/watch?v=902hi8J4aTo&amp;t=2790s">♪ 兄妹が眠る前に歌うところへ</a>
-<details markdown="0"><summary>何のメロディーでしたか？</summary>
-<p><strong>『夕べの祈り』です。</strong>夜、眠っている間、14人の天使が自分の周りにいてくれる、と二人で歌います。</p>
-<p><a href="https://www.youtube.com/watch?v=902hi8J4aTo&amp;t=2941s">♪ 二人が寝てしまったあとも聴いてみる</a></p>
-<p>今度はオーケストラが二人の歌を引き継ぎ、舞台には、本当に天使が降りてきます。</p>
-</details></div>
+[♪ 前奏曲｜ホルンに合わせて口ずさんでみる（冒頭から）](https://www.youtube.com/watch?v=902hi8J4aTo&t=0s)
 
-私が面白いと思うのは、**私たちが初めてこのお祈りを聴くのと、二人が初めてこのお祈りを歌うのとに、随分と時間差がある**ことです。
+いかがでしょうか。歌えましたか。
 
-二人にとっては、毎晩寝る前に歌っている、いつものお祈りです。しかし、今日初めてこのオペラを観に来た私たちにとっては、知らない家の子供たちの、初めて聴くお祈りのはずですよね。
+**二人が寝る前に歌うお祈りで、このオペラは始まっていた**んですよね。
 
-ところが、いざ二人が歌い出すと、**私たちまで、前からこのお祈りを知っている**んです。
+ところで、今、私は皆さんに、聴く順番を逆にしていただきました。
 
-<details markdown="0"><summary>こういう旋律の使い方を何というのでしょうか。</summary>
-<p>ある人物や物事、あるいは「祈り」のような目に見えないものと結びついて、繰り返し顔を出す短い音楽を、<strong>ライトモティーフ（示導動機）</strong>といいます。</p>
-<p><strong class="nb-person">ワーグナー</strong>が得意とした手法です。どの楽器が演奏するのか、前後にどんな音楽があるのかによって、同じ旋律でも随分と違って聞こえます。</p>
+劇場で最初から観ていたら、ホルンを聴いたところで、これから子供たちが森で道に迷って、寝る前にお祈りをするんだな、などとわかる方は、まずいらっしゃらないと思います笑
+
+しかし、第2幕で二人が歌い始めたときには、あれ、この曲、どこかで聴いたことがあるぞ、となるわけです。
+
+二人にとっては、毎晩寝る前に歌っている、いつものお祈りです。
+
+**今日初めてこの家の子供たちに会った私たちまで、二人のいつものお祈りを、もう知っている。**
+
+私は、ここがとても好きなんですよね。
+
+<details markdown="0"><summary>二人が眠ってしまったら、お祈りの歌はどうなるのでしょうか。</summary>
+<p>二人は、お祈りの中で、眠っている間、14人の天使が自分たちを囲んでくれる、と歌っていました。</p>
+<p><a href="https://www.youtube.com/watch?v=902hi8J4aTo&amp;t=2941s">♪ 夢のパントマイムを聴く（49分01秒から）</a></p>
+<p>二人の歌を今度はオーケストラが引き継ぎます。舞台には、本当に14人の天使が降りてくるんです。</p>
 </details>
 
-お堂に人々が集まって行う儀式と、森で、お兄ちゃんと妹が二人きりでするお祈り。
+こうして、ある旋律を「祈り」と結びつけておく。すると、**誰も歌っていなくても、オーケストラがその旋律を演奏するだけで、聴いている私たちは二人のお祈りを思い出す**ことができます。
 
-<strong class="nb-person">ワーグナー</strong>のお堂に入るまでの音楽を書き足した人が、**今度は、子供たちが寝る前にするお祈りで、オペラを始めている**んですよね。
+こうした音楽の目印を、**ライトモティーフ（示導動機）**といいます。<strong class="nb-person">ワーグナー</strong>が得意とした手法です。
 
 ## 妹が兄に頼んだのは、たったの4曲
 
@@ -139,7 +142,7 @@ music_sources:
 <ul>
 <li><a href="https://renaissancesociety.org/publishing/91/the-song-remains-the-same/">The Renaissance Society｜『パルジファル』の舞台転換と補筆</a></li>
 <li><a href="{{ page.music_sources.wagner }}">ライン地方史ポータル｜<strong class="nb-person">フンパーディンク</strong>の生涯と師弟関係</a></li>
-<li><a href="https://www.liceubarcelona.cat/sites/default/files/2023-05/09_Liceu_Opera_CAT_Parsifal.pdf#page=56">リセウ大劇場｜『パルジファル』の動機</a> ／ <a href="https://www.metopera.org/globalassets/discover/education/educator-guides/hansel-and-gretel/hanselandgretel.07-08.guide.pdf#page=14">メトロポリタン歌劇場｜祈りの動機</a></li>
+<li><a href="https://www.metopera.org/globalassets/discover/education/educator-guides/hansel-and-gretel/hanselandgretel.07-08.guide.pdf#page=14">メトロポリタン歌劇場｜祈りの動機</a></li>
 <li><a href="{{ page.music_sources.family }}#page=16">ワイマールのドイツ国民劇場｜兄妹の合作の経緯</a> ／ <a href="{{ page.music_sources.premiere }}">フンパーディンク音楽学校｜初演</a></li>
 <li><a href="{{ page.music_sources.hamburg }}">オーストリア科学アカデミー｜1894年9月30日の指揮記録</a></li>
 </ul></details>
