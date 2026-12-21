@@ -44,23 +44,21 @@ tags: [クリスマス, 暮らし, ケア]
 
 せっかくですので、先ほどのケーキでもやってみましょう。
 
+<style>
+.cake23 output span{display:none}.cake23:not(:has(.part0:checked)):not(:has(.part1:checked)):not(:has(.part2:checked)) output .m0{display:inline}.cake23:has(.part0:checked):not(:has(.part1:checked)):not(:has(.part2:checked)) output .m1{display:inline}.cake23:not(:has(.part0:checked)):has(.part1:checked):not(:has(.part2:checked)) output .m2{display:inline}.cake23:has(.part0:checked):has(.part1:checked):not(:has(.part2:checked)) output .m3{display:inline}.cake23:not(:has(.part0:checked)):not(:has(.part1:checked)):has(.part2:checked) output .m4{display:inline}.cake23:has(.part0:checked):not(:has(.part1:checked)):has(.part2:checked) output .m5{display:inline}.cake23:not(:has(.part0:checked)):has(.part1:checked):has(.part2:checked) output .m6{display:inline}.cake23:has(.part0:checked):has(.part1:checked):has(.part2:checked) output .m7{display:inline}.cake23:has(.part0:checked) i:nth-child(1){width:0!important}.cake23:has(.part1:checked) i:nth-child(2){width:0!important}.cake23:has(.part2:checked) i:nth-child(3){width:0!important}
+</style>
+
 <figure class="cake23" style="margin:1.6em 0;padding:1em;background:#fff9f2;color:#462d27;border:1px solid #e6d5c7;border-radius:14px">
 <svg viewBox="0 0 300 106" width="100%" role="img" aria-label="クリームの上にイチゴを並べたケーキ"><ellipse cx="150" cy="80" rx="125" ry="21" fill="#e7d7c7"/><ellipse cx="150" cy="76" rx="120" ry="20" fill="white"/><path fill="#dca86e" d="M54 42H246V73Q150 103 54 73Z"/><path fill="#fff5e3" d="M54 53Q150 82 246 53V64Q150 93 54 64Z"/><ellipse cx="150" cy="42" rx="96" ry="18" fill="#fff" stroke="#dfc8b3"/><defs><g id="berry23"><path fill="#b73038" d="M-10 0Q-12-8 0-19Q12-8 10 0Q0 6-10 0"/><path stroke="#ffdfac" stroke-width="2" d="M-4-6v2M4-6v2M0-12v2"/></g></defs><use href="#berry23" x="86" y="43"/><use href="#berry23" x="119" y="36"/><use href="#berry23" x="150" y="49"/><use href="#berry23" x="181" y="36"/><use href="#berry23" x="214" y="43"/></svg>
-<strong>私のケーキ作り　残り <output aria-live="polite">90分</output></strong>
+<strong>私の作業時間　合計 <output aria-live="polite"><span class="m0">90分</span><span class="m1">30分</span><span class="m2">75分</span><span class="m3">15分</span><span class="m4">75分</span><span class="m5">15分</span><span class="m6">60分</span><span class="m7">0分</span></output></strong>
 <div style="display:flex;height:12px;margin:.7em 0;background:#e9dcd0;border-radius:6px;overflow:hidden"><i style="width:66.67%;background:#ac6a32"></i><i style="width:16.67%;background:#b73245"></i><i style="width:16.67%;background:#715686"></i></div>
 <small>どれを代わってもらいましょうか。複数選べます。</small>
-<label style="display:block;padding:.5em 0"><input type="checkbox" value="60"> 生地を焼く　60分</label>
-<label style="display:block;padding:.5em 0"><input type="checkbox" value="15"> イチゴを飾る　15分</label>
-<label style="display:block;padding:.5em 0"><input type="checkbox" value="15"> 後片づけ　15分</label>
+<label style="display:block;padding:.5em 0"><input class="part0" type="checkbox" style="width:1.15em;height:1.15em;vertical-align:middle" value="60"> 生地を焼く　60分</label>
+<label style="display:block;padding:.5em 0"><input class="part1" type="checkbox" style="width:1.15em;height:1.15em;vertical-align:middle" value="15"> イチゴを飾る　15分</label>
+<label style="display:block;padding:.5em 0"><input class="part2" type="checkbox" style="width:1.15em;height:1.15em;vertical-align:middle" value="15"> 後片づけ　15分</label>
 <figcaption style="font-size:.86em">時間は仮のものです。家族に代わってもらった分だけ、私の時間が減ります。</figcaption>
 </figure>
-<script>
-(function(){
-const f=document.querySelector('.cake23'), boxes=[...f.querySelectorAll('input')];
-function draw(){let left=0;boxes.forEach((b,i)=>{const m=b.checked?0:Number(b.value);left+=m;f.querySelectorAll('i')[i].style.width=(100*m/90)+'%'});f.querySelector('output').textContent=left+'分'}
-f.addEventListener('change',draw);draw()
-})();
-</script>
+
 
 皆さん、イチゴを飾るところにチェックを入れましたか？
 
