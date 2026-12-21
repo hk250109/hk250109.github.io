@@ -101,8 +101,6 @@ btn.onclick=()=>{const a=pair[current],b=pair[1-current],pos=a.ended?0:a.current
 
 **ひょっとして、鈴まで鳴っていませんか？**
 
-私、今度は何も鳴らしていないんですけどね笑
-
 それでは皆さん、どうぞ楽しいクリスマスイブをお過ごしください！
 
 <a href="#listen24">『きらきら星』をもう一度聴く ↑</a>
