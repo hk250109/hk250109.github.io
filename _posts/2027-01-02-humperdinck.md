@@ -25,21 +25,21 @@ music_sources:
 
 こんにちは、<strong class="nb-person">さかた</strong>です！
 
-皆さん、<strong class="nb-person">ワーグナー</strong>のオペラを聴いていて、**もう少し長ければいいのに**、と思ったことはありますか。
+オペラ『**パルジファル**』の稽古中、ちょっと困ったことが起こりました。
 
-実は、もう少し長くしてもらわないと困る、という人たちがいました。
+**主人公がお堂に着くところで、ちょうど音楽が終わる**はずでした。ところが、オーケストラが演奏を終えても、**舞台の上はまだ森の中**です。
 
-**舞台の背景を動かしていた人たちです。**
+## お堂の方から来てもらいましょう。
 
-## まだ、着いていません。
+1882年、{% include tip.html word="バイロイト" desc="ドイツ南部、バイエルン州の北部にある町。ワーグナーが自作を上演するために建てた祝祭劇場があります。" %}で、作曲家の<strong class="nb-person">ワーグナー</strong>が『**パルジファル**』の初演を準備していたときのことです。
 
-1882年、{% include tip.html word="バイロイト" desc="ドイツ南部、バイエルン州の北部にある町。ワーグナーが自作を上演するために建てた祝祭劇場があります。" %}でのことです。<strong class="nb-person">ワーグナー</strong>の『**パルジファル**』が、初めてお客さんの前で上演されることになり、稽古が行われていました。
+第1幕で、主人公の青年パルジファルは、森の中から聖杯をまつるお堂へと案内されます。
 
-第1幕に、パルジファルという青年が、森から聖杯をまつるお堂へと案内される場面があります。
+ところで、舞台の端から端まで歩いたところで、いくらもかかりませんよね。どうすれば、森の中をずいぶん歩いてきたように見えるでしょうか。
 
-舞台の上をいくら歩いたところで、端から端まですぐに着いてしまいますよね。そこで、風景を描いた大きな布を巻き取って、**歩いている人の後ろで、景色の方に動いてもらう**わけです。
+そこで、風景を描いた大きな布を、オーケストラの演奏に合わせて少しずつ巻き取っていくことにしました。**人が歩く分、後ろの景色の方に動いてもらおう**というわけです。
 
-ところが、いざオーケストラと合わせてみると、困ったことになりました。
+ところが、この布が長すぎました。
 
 <figure style="border-radius:14px;padding:1em;background:#f9f3e7;color:#402d26;margin:1em 0">
 <div style="text-align:center">幕の後ろで、景色を送ってみてください</div>
@@ -47,7 +47,7 @@ music_sources:
 <svg viewBox="0 0 800 156" style="width:800px;min-width:800px;height:156px;display:block;max-width:none" aria-hidden="true"><rect width="800" height="156" fill="#fbe5b1"/><circle cx="437" cy="46" r="29" fill="#e4a64c"/><path fill="#adb8a1" d="M0 102L200 25 360 90 550 28 780 97V156H0Z"/><path fill="#597764" d="M0 94Q260 124 486 89T800 95V156H0Z"/><path transform="translate(12 12)" fill="#244539" d="M0 0l-25 65h12l-20 27h29v14h8V92h28L13 65h12Z"/><path transform="translate(50 11)" fill="#244539" d="M0 0l-25 65h12l-20 27h29v14h8V92h28L13 65h12Z"/><path transform="translate(83 5)" fill="#244539" d="M0 0l-25 65h12l-20 27h29v14h8V92h28L13 65h12Z"/><path transform="translate(112 34)" fill="#244539" d="M0 0l-25 65h12l-20 27h29v14h8V92h28L13 65h12Z"/><path transform="translate(160 4)" fill="#244539" d="M0 0l-25 65h12l-20 27h29v14h8V92h28L13 65h12Z"/><path transform="translate(192 36)" fill="#244539" d="M0 0l-25 65h12l-20 27h29v14h8V92h28L13 65h12Z"/><path transform="translate(257 23)" fill="#244539" d="M0 0l-25 65h12l-20 27h29v14h8V92h28L13 65h12Z"/><path transform="translate(302 29)" fill="#244539" d="M0 0l-25 65h12l-20 27h29v14h8V92h28L13 65h12Z"/><path transform="translate(372 21)" fill="#244539" d="M0 0l-25 65h12l-20 27h29v14h8V92h28L13 65h12Z"/><path transform="translate(541 34)" fill="#244539" d="M0 0l-25 65h12l-20 27h29v14h8V92h28L13 65h12Z"/><path transform="translate(578 32)" fill="#244539" d="M0 0l-25 65h12l-20 27h29v14h8V92h28L13 65h12Z"/><path transform="translate(773 32)" fill="#244539" d="M0 0l-25 65h12l-20 27h29v14h8V92h28L13 65h12Z"/><path fill="#f6ddaf" stroke="#795c44" stroke-width="3" d="M613 115V53L676 11 739 53V115ZM611 54H742M635 56V115M717 56V115"/><path d="M660 115V88a16 16 0 0 1 32 0V115" fill="#594034"/><g fill="white" font-size="14"><text x="25" y="146">森から出発　→</text><text x="403" y="146">ここで音楽が終わる…</text><text x="650" y="146">お堂に到着</text></g></svg></div>
 <figcaption>横にスワイプ、または枠を選んで右矢印キーで進めます。位置関係は説明用のイメージです。</figcaption></figure>
 
-**お堂に着く前に、音楽の方が終わってしまった**んです。
+ですから、パルジファル役の歌手がいくら急いで歩いたところで、**後ろからお堂がやって来てくれないことには、着きようがない**んですよね笑
 
 そこで、<strong class="nb-person">ワーグナー</strong>の曲に、ほんの数小節、音楽を書き足した人がいます。初演の準備を手伝っていた、<strong class="nb-person">エンゲルベルト・フンパーディンク</strong>です。
 
