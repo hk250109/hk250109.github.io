@@ -1,34 +1,19 @@
-{% assign next_article = nil %}
-
-{% for article in site.posts %}
-  {% if article.series == page.series %}
-    {% if article.series_order > page.series_order %}
-      {% if next_article == nil %}
-        {% assign next_article = article %}
-      {% elsif article.series_order < next_article.series_order %}
-        {% assign next_article = article %}
-      {% endif %}
-    {% endif %}
-  {% endif %}
-{% endfor %}
-
-<div style="margin-top: 30px; padding-top: 15px; border-top: 1px solid #ddd; text-align: center;">
-
-  {% if next_article %}
-    <p>
-      読んでいただきありがとうございました！<br>
-      是非<a href="{{ next_article.url | relative_url }}">次の記事</a>も読んでください！
-    </p>
-
+{% assign episodes = site.posts | where: "series", "magic-flute" | sort: "series_order" %}
+{% assign first_episode = episodes | first %}
+<nav aria-label="『魔笛』連載の案内" style="margin-top:2rem;padding-top:1rem;border-top:1px solid #ddd">
+  {% if page.series_order == 1 %}
+    <details id="magic-flute-guide">
+      <summary style="cursor:pointer;font-weight:bold">『魔笛』をめぐる覚書・全{{ episodes.size }}回から選ぶ</summary>
+      <ol>
+        {% for entry in episodes %}
+          <li>{% if entry.url == page.url %}<span aria-current="page">{{ entry.title | escape }}（この記事）</span>{% else %}<a href="{{ entry.url | relative_url }}">{{ entry.title | escape }}</a>{% endif %}</li>
+        {% endfor %}
+      </ol>
+    </details>
   {% else %}
-    <p>
-      読んでいただきありがとうございました！<br>
-      他の記事も是非読んでください！
-    </p>
-
-    <a href="{{ '/archive/' | relative_url }}" style="display: inline-block; margin-top: 8px; padding: 9px 20px; border: 1px solid #1a73e8; border-radius: 5px; color: #1a73e8; text-decoration: none;">
-      📚 記事一覧を見る
-    </a>
+    {% assign next_order = page.series_order | plus: 1 %}
+    {% assign next_episode = episodes | where: "series_order", next_order | first %}
+    {% if next_episode %}<p>この続き：<a href="{{ next_episode.url | relative_url }}">{{ next_episode.title | escape }}</a></p>{% endif %}
+    <p><a href="{{ first_episode.url | relative_url }}#magic-flute-guide">『魔笛』全{{ episodes.size }}回から、次に読む記事を選ぶ</a></p>
   {% endif %}
-
-</div>
+</nav>

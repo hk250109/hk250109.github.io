@@ -1,4 +1,6 @@
 {%- if include.entry.nb_episode and include.entry.series -%}
 <span class="nb-kicker">{{ include.entry.series | escape }}　<span>#{{ include.entry.nb_episode | prepend: '0' | slice: -2, 2 }}</span></span>
+{%- elsif include.entry.series == 'magic-flute' and include.entry.series_order -%}
+<span class="nb-kicker">モーツァルト晩年のオペラ『魔笛』をめぐる覚書　<span>第{{ include.entry.series_order }}回</span></span>
 {%- endif -%}
 {{ include.entry.title | escape }}

@@ -1,6 +1,8 @@
 ---
 layout: post
 title: "初めての日記"
+description: "日々のことと、好きなクラシック音楽のこと。GitHub Pagesで日記を始めた日に、これから書きたいものを二つ挙げました。"
+seo_title: "初めての日記｜ネーベンブッフを始めました"
 date: 2026-01-31 4:45:00 +0900
 categories: 日記
 ---
