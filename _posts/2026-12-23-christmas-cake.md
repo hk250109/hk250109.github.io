@@ -3,7 +3,7 @@ layout: post
 title: "クリスマスケーキは、来年も私が作るんですか？"
 excerpt: "「来年も食べたい」と言われたら、私なら随分うれしいと思います。ところで、来年も私が作るんですか？"
 date: 2026-12-23 17:00:00 +0900
-published: false
+published: true
 categories: [エッセイ]
 tags: [クリスマス, 暮らし, ケア]
 ---
