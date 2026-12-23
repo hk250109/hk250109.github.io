@@ -94,18 +94,11 @@ description: "クラシック音楽やビールを入り口に、作品を聴い
     letter-spacing: 0.12em;
   }
 
-  /* おすすめ記事 */
+  /* 特集と連載・ランダム記事 */
   .featured-article {
     padding: 20px 22px;
     background: #f7f7f5;
     border-radius: 7px;
-  }
-
-  .featured-label {
-    margin: 0 0 9px;
-    color: #595959;
-    font-size: 0.72em;
-    letter-spacing: 0.13em;
   }
 
   .featured-article h3 {
@@ -125,24 +118,25 @@ description: "クラシック音楽やビールを入り口に、作品を聴い
     text-decoration: underline;
   }
 
-  .featured-excerpt {
-    margin: 0;
-    color: #505050;
-    font-size: 0.85em;
-    line-height: 1.8;
+  .random-heading { margin: 0; }
+  .random-read {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1em;
+    padding: 16px 20px;
+    border: 1px solid #dcdcd6;
+    border-radius: 7px;
+    background: #f7f7f5;
+    color: #242424;
+    text-decoration: none;
+    line-height: 1.4;
   }
-
-  .featured-more {
-    display: inline-block;
-    margin-top: 12px;
-    color: #383838;
-    font-size: 0.82em;
-  }
-
-  .reader-entrances { margin: 1.1rem 0 0; }
-  .reader-entrances h3 { margin:0 0 .45rem; font-size:.98rem; }
-  .reader-entrances ul { margin:0; padding:0 0 0 1.3em; font-size:.92rem; line-height:1.85; }
-  .reader-entrances a { text-underline-offset:.18em; }
+  .random-read:hover { border-color: #777; }
+  .random-read:focus-visible { outline: 3px solid #62394a; outline-offset: 3px; }
+  .random-read-title { font: 600 1.35rem/1.3 Georgia, serif; }
+  .random-read-note { display: block; margin-top: .3em; color: #505050; font: 400 .85rem/1.65 sans-serif; }
+  .random-read-arrow { flex: none; font-size: 1.2rem; }
 
   /* 最新記事 */
   .article-list {
@@ -330,49 +324,56 @@ description: "クラシック音楽やビールを入り口に、作品を聴い
 
   </section>
 
-  <!-- おすすめ記事 -->
-  {% assign pinned_title = "ドイツで『第九』を聴いて、人生の解像度が少し上がった話" %}
-  {% assign pinned_post = site.posts | where: "title", pinned_title | first %}
-
-  {% if pinned_post %}
-  <section class="home-section">
-
-    <div class="home-section-heading">
-      <h2>おすすめの記事</h2>
-      <span>FEATURED</span>
-    </div>
-
-    <div class="featured-article">
-      <p class="featured-label">PICK UP</p>
-
-      <h3>
-        <a href="{{ pinned_post.url | relative_url }}">
-          {{ pinned_post.title }}
-        </a>
-      </h3>
-
-      <p class="featured-excerpt">
-        {{ pinned_post.excerpt | strip_html | strip_newlines | truncate: 130 }}
-      </p>
-
-      <a class="featured-more" href="{{ pinned_post.url | relative_url }}">
-        記事を読む →
+  <!-- 公開済みの記事から一つだけ選ぶ -->
+  {% assign nb_pool = '' | split: '' %}
+  {% assign nb_now = site.time | date: '%s' | plus: 0 %}
+  {% for post in site.posts %}
+    {% assign nb_when = post.date | date: '%s' | plus: 0 %}
+    {% if post.published != false and post.draft != true and nb_when <= nb_now %}
+      {% unless post.redirect_to or post.path contains '_drafts/' %}
+        {% assign nb_path = post.url | relative_url %}
+        {% assign nb_pool = nb_pool | push: nb_path %}
+      {% endunless %}
+    {% endif %}
+  {% endfor %}
+  <section class="home-section" aria-labelledby="random-read-title">
+    <h2 class="random-heading">
+      <a id="random-read" class="random-read" href="{{ '/archive/' | relative_url }}" data-posts="{{ nb_pool | jsonify | escape }}">
+        <span><span class="random-read-title" id="random-read-title" lang="en">You will like…</span><span class="random-read-note" id="random-read-note">記事一覧から、次の一本を。</span></span>
+        <span class="random-read-arrow" aria-hidden="true">→</span>
       </a>
-    </div>
-
-    <nav class="reader-entrances" aria-labelledby="reader-entrances-title">
-      <h3 id="reader-entrances-title">気になる話から読む</h3>
-      <ul>
-        {% assign nb_flute_intro = site.posts | where: 'series', 'magic-flute' | sort: 'series_order' | first %}
-        {% if nb_flute_intro %}<li><a href="{{ nb_flute_intro.url | relative_url }}">『魔笛』のあらすじと、夜の女王がアリアを歌う場面</a></li>{% endif %}
-        {% assign nb_beer_intro = site.posts | where: 'slug', 'diary17' | first %}
-        {% if nb_beer_intro %}<li><a href="{{ nb_beer_intro.url | relative_url }}">チェコで飲んだビール、ブドヴァルはどんな味？</a></li>{% endif %}
-        {% assign nb_care_intro = site.posts | where: 'slug', 'young-carers' | first %}
-        {% if nb_care_intro %}<li><a href="{{ nb_care_intro.url | relative_url }}">祖母を介護した経験は、履歴書にどう書けばいい？</a></li>{% endif %}
-      </ul>
-    </nav>
+    </h2>
   </section>
-  {% endif %}
+  <script>
+  (() => {
+    const link = document.getElementById('random-read');
+    const note = document.getElementById('random-read-note');
+    const posts = JSON.parse(link.dataset.posts).filter(path => {
+      if (typeof path !== 'string' || !path.startsWith('/')) return false;
+      try { return new URL(path, location.href).origin === location.origin; }
+      catch (_) { return false; }
+    });
+    if (!posts.length) return; // The archive link also works without JavaScript.
+    const key = 'nebenbuch-last-random-article';
+    let last = '';
+    try { last = sessionStorage.getItem(key) || ''; } catch (_) {}
+    function choose() {
+      const options = posts.length > 1 ? posts.filter(path => path !== last) : posts;
+      link.setAttribute('href', options[Math.floor(Math.random() * options.length)]);
+    }
+    function remember() {
+      last = link.getAttribute('href');
+      try { sessionStorage.setItem(key, last); } catch (_) {}
+      // Keep native click, Enter, and open-in-new-tab behavior.
+      setTimeout(choose, 0);
+    }
+    choose();
+    note.textContent = 'ランダムに記事をひとつ読む';
+    link.addEventListener('click', remember);
+    link.addEventListener('auxclick', event => { if (event.button === 1) remember(); });
+    window.addEventListener('pageshow', event => { if (event.persisted) choose(); });
+  })();
+  </script>
 
 {% assign nb_first = site.posts | where: "nb_episode", 1 | first %}
 {% if nb_first %}
@@ -397,11 +398,7 @@ description: "クラシック音楽やビールを入り口に、作品を聴い
 
     <ul class="article-list">
 
-      {% assign latest_count = 0 %}
-
-      {% for post in site.posts %}
-
-        {% if post.title != pinned_title and latest_count < 7 %}
+      {% for post in site.posts limit:7 %}
 
         <li class="article-item">
 
@@ -424,10 +421,6 @@ description: "クラシック音楽やビールを入り口に、作品を聴い
           </p>
 
         </li>
-
-        {% assign latest_count = latest_count | plus: 1 %}
-
-        {% endif %}
 
       {% endfor %}
 
