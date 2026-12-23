@@ -27,12 +27,21 @@ layout: default
 
   <div class="post-content">
     
-    {% if page.nb_episode or page.nb_special or page.tags contains 'シューベルト生誕230年特集' %}
 <style>
 .post-content{max-width:39rem;margin:auto;color:#312c29;line-height:2;overflow-wrap:anywhere}
 .post-content h1,.post-content h2,.post-content blockquote{font-family:Georgia,"Yu Mincho",serif;line-height:1.65}
 .post-content h1{font-size:clamp(1.7rem,5vw,2.25rem);margin:.45em 0 1.25em}
-.post-content h2{font-size:1.25rem;margin:2.4em 0 1em}
+.post-content h2,.post-content:not(:has(h2)) h3{font-size:1.25rem;margin:2.4em 0 1em}
+.post-content:has(h2) h3,.post-content h4{font-size:1.08rem;line-height:1.65;margin:2em 0 .85em}
+.post-content :is(h2,h3,h4){scroll-margin-top:1.5rem}
+.post-content :is(strong,b){font-weight:700}
+.post-content span[style*="#9b1c31"]{color:#941b32!important;font-weight:700}
+.post-content :is(img,video,audio,svg){max-width:100%}
+.post-content pre{max-width:100%;overflow-x:auto}
+.post-content table{max-width:100%}
+.post-content>table{display:block;overflow-x:auto}
+.post-content:not(:has(h2)) h3{line-height:1.65}
+.post-content img{height:auto}
 .post-content p{margin:1.35em 0}
 .post-content blockquote{margin:2em 0;padding:.3em 0 .3em 1.3em;border-left:2px solid #bfa89c;font-style:normal;color:#463535}
 .post-content .person,.post-content strong.nb-person{color:#941b32;font-weight:bold}
@@ -46,7 +55,6 @@ layout: default
 .nb-sources li:target{background:#faf4eb}
 .post-content a:focus-visible,.post-content summary:focus-visible{outline:2px solid #90233b}
 </style>
-    {% endif %}
      {% if page.nb_media %}{% include nb-media.html %}{% endif %}
      {{ content }}
 {% assign nb_first = site.posts | where: "nb_episode", 1 | first %}
