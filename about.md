@@ -1,6 +1,8 @@
 ---
 layout: default
 title: 自己紹介
+sitemap: true
+description: "ネーベンブッフを書いている、さかたのプロフィール。ピアノとヴァイオリン、ドイツ留学とビール検定から、音楽や文化を調べて書くようになった背景を紹介します。"
 ---
 
 # About Me

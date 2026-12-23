@@ -1,6 +1,8 @@
 ---
 layout: default
 title: ネーベンブッフ
+sitemap: true
+description: "クラシック音楽やビールを入り口に、作品を聴いたときの疑問、ドイツで出会った味や風景、暮らしと社会のことを書いています。"
 ---
 
 <style>
@@ -136,6 +138,11 @@ title: ネーベンブッフ
     color: #383838;
     font-size: 0.82em;
   }
+
+  .reader-entrances { margin: 1.1rem 0 0; }
+  .reader-entrances h3 { margin:0 0 .45rem; font-size:.98rem; }
+  .reader-entrances ul { margin:0; padding:0 0 0 1.3em; font-size:.92rem; line-height:1.85; }
+  .reader-entrances a { text-underline-offset:.18em; }
 
   /* 最新記事 */
   .article-list {
@@ -353,6 +360,17 @@ title: ネーベンブッフ
       </a>
     </div>
 
+    <nav class="reader-entrances" aria-labelledby="reader-entrances-title">
+      <h3 id="reader-entrances-title">気になる話から読む</h3>
+      <ul>
+        {% assign nb_flute_intro = site.posts | where: 'series', 'magic-flute' | sort: 'series_order' | first %}
+        {% if nb_flute_intro %}<li><a href="{{ nb_flute_intro.url | relative_url }}">『魔笛』のあらすじと、夜の女王がアリアを歌う場面</a></li>{% endif %}
+        {% assign nb_beer_intro = site.posts | where: 'slug', 'diary17' | first %}
+        {% if nb_beer_intro %}<li><a href="{{ nb_beer_intro.url | relative_url }}">チェコで飲んだビール、ブドヴァルはどんな味？</a></li>{% endif %}
+        {% assign nb_care_intro = site.posts | where: 'slug', 'young-carers' | first %}
+        {% if nb_care_intro %}<li><a href="{{ nb_care_intro.url | relative_url }}">祖母を介護した経験は、履歴書にどう書けばいい？</a></li>{% endif %}
+      </ul>
+    </nav>
   </section>
   {% endif %}
 

@@ -1,25 +1,21 @@
 ---
 layout: null
+permalink: /sitemap.xml
 ---
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   {% for post in site.posts %}
+    {% unless post.sitemap == false %}
     <url>
-      <loc>{{ site.url }}{{ site.baseurl }}{{ post.url }}</loc>
-      {% if post.last_modified_at %}
-        <lastmod>{{ post.last_modified_at | date_to_xmlschema }}</lastmod>
-      {% else %}
-        <lastmod>{{ post.date | date_to_xmlschema }}</lastmod>
-      {% endif %}
+      <loc>{{ post.url | absolute_url | xml_escape }}</loc>
+      <lastmod>{{ post.last_modified_at | default: post.date | date_to_xmlschema }}</lastmod>
     </url>
+    {% endunless %}
   {% endfor %}
-  {% for page in site.pages %}
-    {% if page.url contains '.html' or page.url contains '.md' %}
-      {% unless page.url contains 'assets' %}
-      <url>
-        <loc>{{ site.url }}{{ site.baseurl }}{{ page.url }}</loc>
-      </url>
-      {% endunless %}
+  {% for entry in site.pages %}
+    {% if entry.sitemap == true %}
+    {% assign listing_url = entry.url %}{% if listing_url == '/index.html' %}{% assign listing_url = '/' %}{% endif %}
+    <url><loc>{{ listing_url | absolute_url | xml_escape }}</loc></url>
     {% endif %}
   {% endfor %}
 </urlset>

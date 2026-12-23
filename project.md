@@ -1,6 +1,8 @@
 ---
 layout: default
 title: Interests & Works
+sitemap: true
+description: "さかたの活動と関心。クラシック音楽とドイツ留学中の日記のnoteマガジン、生命理工学の研究を紹介します。"
 permalink: /projects/
 ---
 

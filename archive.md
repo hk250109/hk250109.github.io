@@ -1,6 +1,8 @@
 ---
 layout: default
 title: 記事一覧
+sitemap: true
+description: "ネーベンブッフの記事をジャンル別に一覧できます。モーツァルト『魔笛』の連載、ドイツ留学日記、ビールの試飲記、暮らしをめぐるエッセイはこちらから。"
 permalink: /archive/
 ---
 

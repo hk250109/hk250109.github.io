@@ -20,6 +20,7 @@ layout: default
       <time datetime="{{ page.date | date_to_xmlschema }}" style="font-size: 0.9em;">
         📅 {{ page.date | date: "%Y-%m-%d" }}
       </time>
+      <span class="post-byline" style="margin-left:.8em;font-size:.9em">文：<a href="{{ '/about.html' | relative_url }}" rel="author">{{ site.author | escape }}</a></span>
 
     </div>
     

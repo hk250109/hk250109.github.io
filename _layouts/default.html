@@ -58,6 +58,13 @@
   {% capture nb_share %}{% include nb-share.html entry=page %}{% endcapture %}
   {% assign nb_meta_title = page.seo_title | default: nb_share | strip %}
   {% assign nb_description = page.description %}
+  {% if page.magazine_id %}
+    {% assign nb_mag = site.data.magazines | where: 'id', page.magazine_id | first %}
+    {% assign nb_description = nb_description | default: nb_mag.description %}
+  {% endif %}
+  {% assign nb_path = page.url %}
+  {% if page.url == '/index.html' %}{% assign nb_path = '/' %}{% endif %}
+  {% assign nb_canonical = nb_path | absolute_url %}
   {% if page.layout == 'post' or page.collection == 'posts' %}
     {% assign nb_is_post = true %}
     {% assign nb_description = nb_description | default: page.excerpt %}
@@ -65,14 +72,18 @@
   {% assign nb_description = nb_description | strip_html | normalize_whitespace | strip | default: site.description | truncate: 180 %}
   <title>{{ nb_meta_title | escape_once }}</title>
   <meta name="description" content="{{ nb_description | escape_once }}">
-  {% if nb_is_post %}<link rel="canonical" href="{{ page.url | absolute_url | escape }}">{% endif %}
+  {% if nb_is_post or page.sitemap == true %}<link rel="canonical" href="{{ nb_canonical | escape }}">{% endif %}
+  {% if page.path == 'AGENTS.md' or page.name == 'AGENTS.md' %}<meta name="robots" content="noindex">{% endif %}
+  {% if nb_is_post %}
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":{{ page.title | strip_html | jsonify }},"description":{{ nb_description | jsonify }},"inLanguage":"ja","datePublished":{{ page.date | date_to_xmlschema | jsonify }}{% if page.last_modified_at %},"dateModified":{{ page.last_modified_at | date_to_xmlschema | jsonify }}{% endif %},"mainEntityOfPage":{"@type":"WebPage","@id":{{ nb_canonical | jsonify }}},"author":{"@type":"Person","name":{{ site.author | jsonify }},"url":{{ '/about.html' | absolute_url | jsonify }}}}</script>
+  {% endif %}
 
   <!-- OGP -->
   <meta property="og:type" content="{% if nb_is_post %}article{% else %}website{% endif %}">
   <meta property="og:title" content="{{ nb_meta_title | escape_once }}">
   <meta property="og:site_name" content="{{ site.title | escape }}">
   <meta property="og:description" content="{{ nb_description | escape_once }}">
-  <meta property="og:url" content="{{ page.url | absolute_url | escape }}">
+  <meta property="og:url" content="{{ nb_canonical | escape }}">
   <meta property="og:image" content="https://hk250109.github.io/images/icon.jpg">
 
   <!-- X / Twitter -->
@@ -569,11 +580,12 @@
 
   <!-- ヘッダー：ブログ名のみ -->
   <header class="site-header">
-    <h1 class="site-title">
+    {% if nb_path == '/' %}{% assign nb_site_heading = 'h1' %}{% else %}{% assign nb_site_heading = 'p' %}{% endif %}
+    <{{ nb_site_heading }} class="site-title">
       <a href="{{ '/' | relative_url }}">
         {{ site.title | default: site.github.repository_name }}
       </a>
-    </h1>
+    </{{ nb_site_heading }}>
   </header>
 
   <!-- 記事本文 -->
