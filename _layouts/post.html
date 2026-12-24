@@ -55,6 +55,36 @@ layout: default
 .nb-sources li{margin:1em 0;scroll-margin-top:3rem}
 .nb-sources li:target{background:#faf4eb}
 .post-content a:focus-visible,.post-content summary:focus-visible{outline:2px solid #90233b}
+/* Expanded disclosures: show the full extent of a note, down to the last line.
+   The panel properties override older per-article rules; closed folds are untouched. */
+.post-content details[open] {
+  --nb-fold-surface: #f8f3ea;
+  --nb-fold-edge: #b5a38e;
+  --nb-fold-accent: #87634f;
+  --nb-fold-rule: #d8cbbb;
+  box-sizing: border-box;
+  min-inline-size: 0;
+  max-inline-size: 100%;
+  color: #312c29;
+  background-color: var(--nb-fold-surface) !important;
+  border: 1px solid var(--nb-fold-edge) !important;
+  border-inline-start: 3px solid var(--nb-fold-accent) !important;
+  border-radius: .4rem;
+  padding: .45em clamp(.65rem, 2.2vw, 1.05rem) .65em !important;
+}
+.post-content details[open] > summary {
+  border-block-end: 1px solid var(--nb-fold-rule);
+  padding-block-end: .45em;
+  margin-block-end: .55em;
+}
+.post-content details[open] > :last-child:not(summary) { margin-block-end: 0; }
+.post-content details[open] details[open] { --nb-fold-surface: #fffdf8; }
+@media (forced-colors: active) {
+  .post-content details[open] {
+    --nb-fold-surface: Canvas; --nb-fold-edge: CanvasText;
+    --nb-fold-accent: Highlight; --nb-fold-rule: CanvasText;
+  }
+}
 </style>
      {% if page.nb_media %}{% include nb-media.html %}{% endif %}
      {{ content }}
