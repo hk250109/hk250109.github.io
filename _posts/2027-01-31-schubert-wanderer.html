@@ -1,0 +1,285 @@
+---
+layout: "post"
+title: "シューベルト生誕230年特集⑬｜シューベルトはなぜ旅人に共感したのか｜『冬の旅』が描く、居場所を失った人"
+seo_title: "シューベルトはなぜ旅人に共感したのか｜『冬の旅』が描く、居場所を失った人"
+date: 2027-01-31 17:00:00 +0900
+published: true
+permalink: "/schubert/wanderer/"
+excerpt: "シューベルト生誕230年特集最終回。二つの「さすらい人」、作曲家自身の文章、『冬の旅』の二つの解釈と講義から、居場所を失った人が歌うことの意味を考えます。"
+categories: ["クラシック音楽"]
+magazines: ["classical"]
+tags: ["シューベルト生誕230年特集", "シューベルト", "冬の旅", "さすらい人", "チャールズ・キム"]
+---
+{% assign nb_atlas_article = site.posts | where_exp: "p", "p.title contains 'シューベルト生誕230年特集⑫'" | first %}
+<style>#article{color-scheme: light; --ink: #2e2724; --muted: #685e57; --red: #8c2130; --wine: #691f29; --line: #d9cfc2; --paper: #fffdf8; --soft: #f6f0e7; --link: #26527c;}
+#article *{box-sizing: border-box;}
+#article a{color: var(--link); text-decoration: underline 1px rgb(159, 178, 191); text-underline-offset: 0.2em;}
+#article a:hover,#article a:focus-visible{color: var(--wine); text-decoration-color: currentcolor;}
+#article a:focus-visible,#article summary:focus-visible,#article .term-tip:focus-visible{outline: 3px solid rgb(171, 111, 39); outline-offset: 3px;}
+#article button,#article summary{color: inherit; font: inherit;}
+#article strong,#article b{font-weight: 750;}
+#article p{margin: 1.05em 0px;}
+#article svg,#article img{max-width: 100%; height: auto;}
+#article .issue{font: 700 0.76rem / 1.6 system-ui, sans-serif; letter-spacing: 0.12em; color: var(--wine); margin: 0px 0px 1rem;}
+#article .body{font-size: clamp(1rem, 2.3vw, 1.095rem);}
+#article .body h2{font-size: clamp(1.24rem, 3.4vw, 1.56rem); line-height: 1.55; margin: 2.3em 0px 0.75em; padding-left: 0.66em; border-left: 4px solid rgb(155, 101, 70); letter-spacing: 0.01em;}
+#article .body p + p{margin-top: 1.02rem;}
+#article .name,#article .person{color: rgb(139, 24, 48); font-weight: 700;}
+#article .body mark,#article .date{color: inherit; background: linear-gradient(transparent 57%, rgb(250, 230, 169) 57%);}
+#article .place,#article .body mark.place{color: inherit; background: linear-gradient(transparent 57%, rgb(234, 220, 240) 57%);}
+#article .body sup{font: 600 0.68em / 1 system-ui, sans-serif; margin-left: 0.13em;}
+#article .body sup a{padding: 0.18em; text-decoration: none;}
+#article .body figure{margin: 1.7em 0px 2em; padding: clamp(0.8rem, 2.8vw, 1.35rem); border: 1px solid var(--line); border-radius: 6px; background: rgb(250, 246, 238); max-width: 100%;}
+#article .body figcaption{font-size: 0.92em; font-weight: 650; color: rgb(81, 66, 57); line-height: 1.7; margin: 0.3em 0px 0.7em;}
+#article .body figure img,#article .body figure svg{display: block; max-width: 100%; margin: 0.4rem auto 0.85rem; border-radius: 2px;}
+#article .body figure p,#article .body figure dl{font-size: 0.95em;}
+#article .body dl{margin: 0.75em 0px;}
+#article .body dt{font-weight: 680; color: rgb(98, 69, 55);}
+#article .body dd{margin: 0px 0px 0.65em;}
+#article .body table{width: 100%; border-collapse: collapse; table-layout: fixed; font-size: 0.88em; line-height: 1.6;}
+#article .body td,#article .body th{text-align: left; padding: 0.5em 0.55em; vertical-align: top; border: 1px solid var(--line); overflow-wrap: anywhere;}
+#article .body th{background: rgb(239, 230, 217);}
+#article .body h3{font-size: 1.1em;}
+#article .body details,#article .toc{border: 1px solid var(--line); border-radius: 5px; background: rgb(251, 249, 243); padding: 0px 0.9rem; margin: 1em 0px;}
+#article .body details[open]{padding-bottom: 0.7rem;}
+#article .body details > summary,#article .toc > summary{padding: 0.67em 0px; cursor: pointer; font-weight: 650; line-height: 1.65; color: rgb(87, 56, 46);}
+#article .body details > summary::marker,#article .toc > summary::marker{color: rgb(146, 94, 66);}
+#article .body .refs,#article .body .sources{margin-top: 2rem; font-size: 0.88em; background: rgb(246, 242, 233);}
+#article .body .refs ol,#article .body .sources ol{padding-left: 1.5rem;}
+#article .body li + li{margin-top: 0.42rem;}
+#article .body .back{white-space: nowrap;}
+#article .body [id]{scroll-margin-top: 1.2rem;}
+#article .body :target:not(a){outline: 1px dashed rgb(199, 172, 142); outline-offset: 4px;}
+#article .body .listen{margin-top: 1.4em; font-size: 0.94em;}
+#article .toc{font-family: system-ui, sans-serif; margin-top: 1.4rem; background: rgb(255, 253, 248);}
+#article .toc ol{display: grid; grid-template-columns: repeat(2, minmax(0px, 1fr)); column-gap: 1.2rem; list-style: none; padding: 0px; margin: 0px 0px 1rem;}
+#article .toc li{border-top: 1px dotted var(--line); padding: 0.42em 0px; line-height: 1.5;}
+#article .toc a{display: flex; gap: 0.45em; align-items: baseline; text-decoration: none; color: var(--ink); font-size: 0.9rem;}
+#article .toc .num{color: var(--wine); font-variant-numeric: tabular-nums; flex: 0 0 auto; font-size: 0.81rem;}
+#article .jump{border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.45em 1rem; padding-top: 1em; margin-top: 2.2rem; font: 600 0.85rem / 1.7 system-ui, sans-serif;}
+#article .term-tip{position: relative; cursor: help; border-bottom: 1px dotted rgb(132, 81, 90);}
+#article .tip-text{display: none;}
+#article .term-tip[aria-expanded="true"] > .tip-text{display: inline; position: relative; margin: 0.12em 0.1em; padding: 0.1em 0.4em; border: 1px solid rgb(213, 199, 183); background: rgb(255, 245, 223); color: rgb(74, 57, 44); font-family: system-ui, sans-serif; font-style: normal; font-weight: 450; font-size: 0.85em; letter-spacing: 0px; border-radius: 4px; line-height: 1.65;}
+@media (max-width: 610px) {#article .toc ol{grid-template-columns: 1fr;}
+#article .body table{font-size: 0.81em;}
+#article .body .refs ol{padding-left: 1.2rem;}}
+@media (max-width: 380px) {#article .body figure{padding: 0.63em;}
+#article .body details{padding: 0px 0.54rem;}
+#article .body td,#article .body th{padding: 0.38em 0.25em;}
+#article .body{letter-spacing: 0px;}}
+@media print {#article .jump,#article .toc{display: none;}}
+#article .hello{font-size: 0.94rem; color: rgb(105, 88, 76); margin: 0px 0px 1.05rem;}
+#article .body p{line-height: 1.95;}
+#article .body figcaption{line-height: 1.6;}
+#article .body .caption-kicker{display: block; font: 700 0.72rem / 1.5 system-ui; letter-spacing: 0.1em; color: rgb(120, 68, 47);}
+#article .body .diagram{border-top: 3px solid rgb(138, 90, 57);}
+#article .body .figure-desc{display: block; font: 500 0.81rem / 1.7 system-ui, sans-serif; color: rgb(89, 77, 69); margin: 0.7em 0px 0px;}
+#article .score-pair{display: grid; grid-template-columns: 1fr 1fr; gap: 0.8em;}
+#article .score-pair > div{min-width: 0px; padding: 0.65em 0.65em 0.4em; background: white; border-left: 3px solid rgb(174, 122, 54); border-radius: 2px;}
+#article .score-pair .piece{display: block; font: 690 0.84rem / 1.5 system-ui; color: rgb(72, 49, 38);}
+#article .body img.notation{display: block; margin: 0.35em 0px 0.65em; width: 100%; height: auto; max-width: 38em; border: 1px solid rgb(222, 217, 206); border-radius: 2px; background: white;}
+#article .score-caption{display: block; font: 500 0.84rem / 1.6 system-ui, sans-serif;}
+#article .body .parallel{display: grid; grid-template-columns: auto 1fr; gap: 0px 0.8em; border-top: 1px solid rgb(212, 200, 185); margin: 0.5em 0px; align-items: baseline;}
+#article .body .parallel dt,#article .body .parallel dd{margin: 0px; padding: 0.4em 0px; line-height: 1.65;}
+#article .body .parallel dt{font: 700 0.88rem / 1.55 system-ui; color: rgb(103, 64, 46);}
+#article .body .parallel dd{font-size: 0.95rem;}
+#article .body .parallel dd + dt,#article .body .parallel dd + dt + dd{border-top: 1px dotted rgb(214, 203, 186);}
+#article .german{font-family: Georgia, "Times New Roman", serif; letter-spacing: 0.01em; font-size: 1.11em;}
+#article .body h2{margin-top: 2em;}
+#article .two-words{display: grid; grid-template-columns: 1fr 1fr; border: 1px solid rgb(217, 208, 194); gap: 0px; background: var(--paper); border-radius: 5px; margin: 0.85em 0px; overflow: hidden;}
+#article .two-words > div{padding: 0.65em 0.8em;}
+#article .two-words > div + div{border-left: 1px solid rgb(221, 208, 192);}
+#article .two-words .label{display: block; color: rgb(98, 69, 54); font: 650 0.78rem / 1.55 system-ui;}
+#article .two-words b{font: 650 clamp(1.02rem, 2.3vw, 1.45rem) / 1.5 Georgia, serif; color: rgb(112, 51, 60);}
+#article .two-words small{display: block; font-size: 0.88rem; line-height: 1.6;}
+#article .body .sky-wrap{border-radius: 7px; overflow: hidden; margin: 0.5em 0px 0.3em;}
+#article .body .sky-wrap svg{width: 100%; display: block; margin: 0px;}
+#article .sky-labels{display: grid; grid-template-columns: repeat(3, 1fr); width: 100%; gap: 4px; text-align: center; font: 650 0.88rem / 1.45 system-ui; color: rgb(97, 68, 47);}
+#article .sky-labels span:nth-child(2){color: rgb(128, 60, 37);}
+#article .body .lead strong{color: rgb(53, 38, 34);}
+#article .body .soft-quote{margin: 1.3em 0px; padding: 0.4em 1.05em; border-left: 3px solid rgb(157, 116, 86); color: rgb(71, 58, 50);}
+#article .body details.more-note{margin: 1.45em 0px;}
+#article .body .more-note p{font-size: 0.94em;}
+#article .body a.back{padding: 0.2em;}
+#article .body .refs li{overflow-wrap: anywhere;}
+#article .body footer{margin-top: 1.4em;}
+#article .details-desc{font: 500 0.9rem / 1.7 system-ui, sans-serif;}
+#article .body .inside-figure{margin: 0.75em 0px 0px; background: rgb(255, 253, 249); padding-bottom: 0px;}
+#article .body .inside-figure[open]{padding-bottom: 0.65em;}
+@media (max-width: 630px) {#article .score-pair{grid-template-columns: 1fr;}
+#article .score-pair > div{padding: 0.56rem 0.65rem;}
+#article .two-words > div{padding: 0.5rem 0.52rem;}
+#article .body .parallel{grid-template-columns: 1fr; gap: 0px;}
+#article .body .parallel dt,#article .body .parallel dd{padding: 0.25em 0px;}
+#article .body .parallel dt{padding-top: 0.65em;}
+#article .body .parallel dd + dt + dd{border-top: 0px;}}
+@media (prefers-reduced-motion: reduce) {#article *{scroll-behavior: auto !important;}}
+#article .body .stages{margin: 0.25em 0px 0px; display: grid; grid-template-columns: 1fr 1fr; gap: 0.85em;}
+#article .body .stage{padding: 0.78em 0.85em; border-top: 2px solid rgb(155, 119, 81); background: rgb(255, 252, 246); min-width: 0px;}
+#article .stage .txt{display: block; line-height: 1.58; font-size: 0.93em;}
+#article .stage .texthead{font: 700 0.96rem / 1.5 system-ui; color: rgb(80, 44, 39); display: block; margin: 0.15em 0px 0.3em;}
+#article .capnum{font: 650 0.74rem / 1.4 system-ui; color: rgb(112, 90, 75); letter-spacing: 0.06em;}
+#article .body .stage.come{border-color: rgb(157, 123, 73);}
+#article .body .stage.go{border-color: rgb(122, 94, 117);}
+#article .body .frost{color: rgb(98, 105, 110);}
+#article .body .hair{color: rgb(49, 44, 42);}
+#article .body .ink{display: inline-block; width: 0.9em; height: 0.9em; border: 1px solid rgb(114, 111, 104); border-radius: 50%; vertical-align: -0.04em; margin-right: 0.3em;}
+#article .ink.frost{background: rgb(240, 241, 235);}
+#article .ink.hair{background: rgb(49, 44, 42);}
+#article .body .score-pair{gap: 0.52em;}
+#article .body .more-note .score-pair img{width: 100%; display: block; margin: 0.42rem 0px 0px;}
+#article .body .more-note .score-pair > div{padding: 0.35em 0.55em 0.55em;}
+#article .body .more-note .score-pair .piece{font-size: 0.84rem;}
+#article .fine{font-weight: 500; color: rgb(104, 85, 72);}
+#article .two-words{margin-bottom: 0.25em;}
+#article .two-words .german{display: block;}
+#article .article-quote{font-size: 1.06em; letter-spacing: 0px;}
+#article .soft-quote cite{font: 0.78rem / 1.6 system-ui; color: rgb(102, 84, 64); display: block; margin-top: 0.22em;}
+#article .body figure figcaption{font-size: 0.99em;}
+#article .body .score-pair .notation{border: 0px;}
+#article .body .refs li{margin-bottom: 0.65rem;}
+#article .body .score-wrap{max-width: 42rem;}
+#article .body .score-wrap .notation{margin: 0.6em 0px 0.7em;}
+#article .body blockquote{margin-left: 0px; margin-right: 0px;}
+#article .body .tip-text{break-inside: avoid;}
+@media (max-width: 580px) {#article .body .stages{grid-template-columns: 1fr; gap: 0.45em;}
+#article .body .stage{border-top: 0px; border-left: 3px solid rgb(155, 119, 81); padding: 0.55em 0.7em;}
+#article .body .score-pair{grid-template-columns: 1fr 1fr;}
+#article .body .score-pair > div{padding: 0.22rem;}}
+
+@media (max-width: 630px) {#article .body figure.diagram .score-pair{gap: 0.55em; grid-template-columns: 1fr !important;}
+#article .body figure.diagram .score-pair > div{padding: 0.55em 0.65em;}
+#article .body figure.diagram .score-pair .notation{display: block; width: 100%; height: auto;}
+#article .body figure.diagram .score-pair p{margin: 0.4em 0px 0.65em;}}
+#article .body .annotated-poem{padding: 1em 1.15em; border-left: 3px solid rgb(174, 122, 54); background: rgb(252, 248, 239); color: rgb(48, 40, 34); line-height: 1.95; font-size: 1em;}
+#article .body .annotated-poem .poem-stanza{margin: 0px 0px 1.15em;}
+#article .body .annotated-poem .poem-stanza:last-child{margin-bottom: 0px;}
+#article .body .political-gloss{color: rgb(140, 33, 48); font-weight: 650; overflow-wrap: anywhere;}
+@media (max-width: 420px) {#article .body .annotated-poem{padding: 0.8em 0.68em; font-size: 0.94em; line-height: 1.88;}}
+#article.chapter{max-width: 39rem; margin: auto; padding: 0px; border: 0px; box-shadow: none; background: none;}
+#article .body{max-width: 39rem; margin: auto; color: rgb(49, 44, 41); font-family: "Times New Roman", YuMincho, "Hiragino Mincho ProN", "Yu Mincho", "MS PMincho", serif; font-size: 1rem; line-height: 2; overflow-wrap: anywhere;}
+#article .body p:not(.credit):not(.poem-stanza){margin: 1.35em 0px; line-height: 2;}
+#article .body p.hello,#article .body .hello{margin: 0px 0px 1.05em;}
+#article .body h2{color: rgb(49, 44, 41); font-family: Georgia, "Yu Mincho", serif; font-size: 1.25rem; line-height: 1.65; font-weight: 700; margin: 2.4em 0px 1em; padding: 0px; border: 0px; background: none; letter-spacing: 0.01em;}
+#article .body h3,#article .body h4{font-size: 1.08rem; line-height: 1.65; margin: 2em 0px 0.85em;}
+#article .body strong,#article .body b{font-weight: 700;}
+#article .body .name,#article .body .person,#article .body .nb-person{color: rgb(148, 27, 50) !important; font-weight: 700 !important;}
+#article .body mark,#article .body .date{font-weight: 700; padding: 0px; background: linear-gradient(transparent 81%, rgb(255, 220, 116) 81%) !important; color: rgb(118, 81, 0) !important;}
+#article .body .place,#article .body mark.place{font-weight: 700; padding: 0px; background: linear-gradient(transparent 81%, rgb(234, 211, 255) 81%) !important; color: rgb(112, 37, 153) !important;}
+#article .body a{color: rgb(24, 90, 150);}
+#article .body figure{margin: 1.7rem 0px; border: 1px solid rgb(219, 210, 196); background: rgb(250, 248, 241); border-radius: 5px; padding: clamp(0.72rem, 3vw, 1.35rem); max-width: 100%; min-width: 0px;}
+#article .body figcaption{color: rgb(80, 80, 80); font-size: 1rem; line-height: 1.6; font-weight: 700; margin: 0px 0px 0.9rem;}
+#article .body details{border: 1px solid rgb(219, 210, 196); border-radius: 4px; background: rgb(250, 248, 241); padding: 0px 0.85em;}
+#article .body details summary{color: rgb(90, 80, 72); font-size: 0.92rem; line-height: 1.65; padding: 0.75em 0px; font-weight: 600; cursor: pointer;}
+#article .body details.refs{margin: 2.4rem 0px 0.9rem;}
+#article .body .refs ol{padding-left: 1.35em; font-size: 0.92rem; line-height: 1.8; color: rgb(96, 88, 83);}
+#article .body .refs li{margin: 0.85em 0px; overflow-wrap: anywhere;}
+#article .body .refs a{color: rgb(101, 80, 74);}
+#article .body sup{line-height: 0; font-size: 0.72em; position: relative; top: -0.1em; white-space: nowrap;}
+#article .body sup a{color: rgb(113, 99, 91); padding: 0.17em 0.2em; text-decoration: none;}
+#article .body .term-tip{position: relative; color: rgb(23, 107, 50); font-weight: 700; border-bottom: 1px dashed rgb(30, 142, 62); cursor: pointer; white-space: nowrap;}
+#article .body .place > .term-tip{color: inherit; border-bottom-color: rgb(112, 37, 153);}
+#article .body .term-tip .tip-text{box-sizing: border-box; position: absolute; z-index: 40; bottom: 130%; left: 50%; transform: translateX(-50%); max-width: calc(-32px + 100vw); width: 240px; border: 0px; margin: 0px; padding: 8px 12px; border-radius: 6px; box-shadow: rgba(0, 0, 0, 0.2) 0px 4px 10px; white-space: normal; overflow-wrap: anywhere; font: 400 0.85em / 1.5 system-ui, sans-serif; letter-spacing: normal; text-align: left; display: none !important; background: rgb(34, 34, 34) !important; color: rgb(255, 255, 255) !important;}
+#article .body .term-tip:not(.closed-by-key):hover .tip-text,#article .body .term-tip[aria-expanded="true"] .tip-text,#article .body .term-tip.is-open .tip-text{display: block !important;}
+#article .body .tip-text strong,#article .body .tip-text b{color: inherit !important;}
+#article .body .tip-text .name,#article .body .tip-text .person{color: rgb(255, 172, 185) !important;}
+#article .body :is(a, summary, [role="button"]):focus-visible{outline: 2px solid rgb(144, 35, 59); outline-offset: 3px;}
+#article .body :target{scroll-margin-top: 2.2rem;}
+#article .body .annotated-poem .poem-stanza{margin: 0px 0px 1.15em;}
+#article .body .annotated-poem .poem-stanza:last-child{margin-bottom: 0px;}
+#article .body .political-gloss{color: rgb(148, 27, 50); font-weight: 700;}
+@media (max-width: 600px) {#article .body figure{padding: 0.72rem;}}
+@media (max-width: 350px) {#article .body details{padding: 0px 0.55em;}}
+#article .body .score-part p{font-size: 0.86rem; margin: 0.45rem 0px 0.65rem; line-height: 1.65;}
+#article .body .score-part .notation{width: 100%; height: auto; margin: 0px; background: white; display: block;}
+#article .body .credit{font-size: 0.79rem; color: rgb(100, 89, 78); line-height: 1.55; margin: 0.5rem 0px 0.1rem;}
+@media (max-width: 630px) {#article .body .score-pair{grid-template-columns: 1fr;}}
+#article .body .atlas-figure svg{margin: 0.5em auto 0px; max-width: 440px; width: 100%;}
+#article .body .term-tip .tip-text{left: 12px; top: 12px; width: 240px; max-width: calc(-24px + 100vw); position: fixed !important; bottom: auto !important; transform: none !important;}
+#article .body .political-gloss .name{color: inherit !important;}
+#article .body details[open]{background: rgb(247, 244, 233); border-width: 1px 1px 1px 3px; border-style: solid; border-color: rgb(207, 194, 170) rgb(207, 194, 170) rgb(207, 194, 170) rgb(176, 150, 112); border-image: none; padding-bottom: 1.05em;}
+#article .body details[open] > summary{border-bottom: 1px solid rgb(216, 207, 191); margin-bottom: 0.6em;}
+#article .body details[open]{background: rgb(248, 243, 234); border-width: 1px 1px 1px 3px; border-style: solid; border-color: rgb(181, 163, 142) rgb(181, 163, 142) rgb(181, 163, 142) rgb(135, 99, 79); border-image: none; border-radius: 0.4rem; padding: 0.45em clamp(0.65rem, 2.2vw, 1.05rem) 0.65em;}
+#article .body details[open] > summary{border-bottom: 1px solid rgb(216, 203, 187); margin-bottom: 0.6em; padding-bottom: 0.6em;}
+#article .body details[open] details[open]{background: rgb(255, 253, 248);}
+#article .body .atlas-figure svg{margin: 0.5em auto 0px; max-width: 440px; width: 100%;}
+#article .body .stage .txt{font-size: 0.92em;}
+#article .body .thesis-diagram{margin-top: 0.85em; padding: 0.8em 0.8em 0.7em; border-top: 2px solid rgb(135, 99, 79); background: rgb(255, 253, 248); text-align: center; color: rgb(74, 53, 45); line-height: 1.6;}
+#article .body .thesis-diagram span{display: block; font-size: 0.82rem; color: rgb(115, 79, 61); margin-bottom: 0.3em;}</style>
+<div class="nb-series-body" id="article"><div class="body"><div class="hello">こんにちは、<strong class="name nb-person">さかた</strong>です！</div>
+<p class="lead">今日、<strong><span class="name nb-person">シューベルト</span>は生誕230年を迎えました。</strong> <mark class="nb-date">1797年1月31日</mark>、<span class="place nb-place"><span class="term-tip" tabindex="0" role="button" aria-label="ウィーンの短い説明" aria-expanded="false">ウィーン<span class="tip-text" role="tooltip">…現在のオーストリアの首都。シューベルトが生まれ育った街。</span></span></span>で生まれた作曲家です。</p>
+<p><span class="name nb-person">シューベルト</span>の『<strong class="work">冬の旅</strong>』は、失恋した若者が雪の中をさまよう<span class="term-tip" tabindex="0" role="button" aria-label="歌曲集の短い説明" aria-expanded="false">歌曲集<span class="tip-text" role="tooltip">…いくつもの歌曲を共通の詩や物語に沿ってまとめた作品。</span></span>です。第1曲『<strong class="work">おやすみ</strong>』は「よそ者として来て、よそ者としてまた去っていく」（<i lang="de">Fremd bin ich eingezogen, fremd zieh’ ich wieder aus.</i>）という言葉で始まります。</p><p><strong>なぜ<span class="name nb-person">シューベルト</span>は、これほど旅人や<span class="term-tip" tabindex="0" role="button" aria-label="異邦人の短い説明" aria-expanded="false">異邦人<span class="tip-text" role="tooltip">…よその土地から来た人。ここでは、自分の社会でもよそ者とみなされる人という意味を重ねています。</span></span>の詩に惹かれたのでしょうか。</strong> 曲が作られた時代と作曲家自身の言葉から、この特集を締めくくりたいと思います。</p>
+
+<p><mark class="nb-date">2026年12月16日</mark>、東京科学大学で<span class="name nb-person">山崎太郎</span>先生の講義を受け、<span class="place nb-place"><span class="term-tip" tabindex="0" role="button" aria-label="韓国の短い説明" aria-expanded="false">韓国<span class="tip-text" role="tooltip">…朝鮮半島の南部にある国。</span></span></span>の<span class="term-tip" tabindex="0" role="button" aria-label="テノールの短い説明" aria-expanded="false">テノール<span class="tip-text" role="tooltip">…男性の歌声のうち、比較的高い声域を受け持つ声種。</span></span>歌手、<span class="name nb-person">チャールズ・キム</span>さんの演奏を聴きました。その講義から考えたことをまとめます。</p><h2>「私はどこへ行っても異邦人だ」</h2>
+<p><mark class="nb-date">1816年</mark>、19歳の<span class="name nb-person">シューベルト</span>は、詩人<span class="name nb-person">ゲオルク・フィリップ・シュミット・フォン・リューベック</span>の詩に曲をつけました。曲名は『<strong class="work">さすらい人</strong>』（<i lang="de">Der Wanderer</i>、D489）。今回の講義で<span class="name nb-person">キム</span>さんが最初に歌ってくださった作品です。<sup id="r1"><a href="#s1" aria-label="参考資料1">1</a></sup></p><p>旅人は山から下りてきて、自分を受け入れてくれる国を探します。仲間と自由に話し、同じ言葉を使える場所を望みます。しかしどこにも見つからず、歌の最後には、自分のいない場所にこそ幸福はある、と言われてしまいます。</p>
+<blockquote class="soft-quote">
+<i lang="de">Ich bin ein Fremdling überall.</i><br>
+私は、どこに行っても異邦人だ。<br><br>
+<i lang="de">Dort, wo du nicht bist, dort ist das Glück!</i><br>
+お前のいない場所、そこに幸福<span class="political-gloss">（革命の成功）</span>はある！
+</blockquote>
+<p><span class="name nb-person">シュミット</span>がこの詩を書いた頃、故郷の<span class="place nb-place">リューベック</span>（現在のドイツ北部）は<mark class="nb-date">1806年</mark>にナポレオン軍に占領されました。曲をつけた<span class="name nb-person">シューベルト</span>は、その約10年後の自由な言論が抑えられ始めたウィーンで暮らしていました。<sup id="r2"><a href="#s2" aria-label="参考資料2">2</a></sup></p>
+<p><span class="name nb-person">キム</span>さんは旅人の探し求める国を、仲間とともに自由に生きられる国として読み、幸福に革命の成功を重ねます。<strong>自分のいない場所で革命が成功する。つまり、望んでいた未来が実現しても、自分はそこにいられないというのです。</strong> それだけ苦しい結末なのです。</p><details class="more-note"><summary>『さすらい人』（D489）の歌詞全文と政治的な意味</summary><p>括弧内は当日配られた歌詞に記された政治的な解釈です。</p><blockquote class="soft-quote annotated-poem">
+<p class="poem-stanza">私は山<span class="political-gloss">（避難所）</span>から下りてきた。<br>谷には霧が立ち<span class="political-gloss">（道が見えない）</span>、海は荒れ狂う<span class="political-gloss">（革命失敗への怒り）</span>。<br>声をひそめて<span class="political-gloss">（<span class="term-tip" tabindex="0" role="button" aria-label="検閲の短い説明" aria-expanded="false">検閲<span class="tip-text" role="tooltip">…政府などが出版物や発言の内容を調べ、都合の悪い情報が広がらないように制限すること。</span></span>）</span>歩く私には、喜び<span class="political-gloss">（自由）</span>もほとんどない。<br>ため息はいつも尋ねる。どこに？</p>
+<p class="poem-stanza">太陽<span class="political-gloss">（自由・名誉・祖国）</span>はここでは冷たく、<br>花<span class="political-gloss">（春・革命の象徴）</span>はしおれ、命は老いてゆく<span class="political-gloss">（弱った革命家）</span>。<br>彼らの話す言葉はむなしく響き、<br>私は、どこへ行っても異邦人だ。</p>
+<p class="poem-stanza">私の愛する国よ、お前はどこにある。<br>探し求め、思い描き、まだ知らぬ国よ。<br>緑の希望に満ちた国、<br>私のバラ<span class="political-gloss">（闘い）</span>が咲く国よ。</p>
+<p class="poem-stanza">私の仲間<span class="political-gloss">（<span class="term-tip" tabindex="0" role="button" aria-label="同志の短い説明" aria-expanded="false">同志<span class="tip-text" role="tooltip">…同じ目的や信念を持って行動する仲間。</span></span>）</span>たちが歩く場所、<br>亡くなった人々<span class="political-gloss">（犠牲者）</span>がよみがえる場所、<br>私の言葉<span class="political-gloss">（主張）</span>が通じる国。<br>ああ、国よ、お前はどこにある。</p>
+<p class="poem-stanza">静かに<span class="political-gloss">（検閲）</span>歩く私は、喜び<span class="political-gloss">（自由）</span>もほとんどなく、<br>ため息はいつも尋ねる。どこに？<br>幽霊のような息遣いで返事が響く。<br>お前のいないところ、そこに幸福<span class="political-gloss">（革命の成功）</span>はある！</p></blockquote></details>
+
+<h2>故郷を持たないという生き方</h2>
+<p>同じ『<strong class="work">さすらい人</strong>』という題名の、もう一つの曲があります。<mark class="nb-date">1819年</mark>に<span class="name nb-person">シューベルト</span>が<span class="name nb-person">フリードリヒ・シュレーゲル</span>の詩に曲をつけたD649です。月の光が旅人に語りかけます。<sup id="r3"><a href="#s3" aria-label="参考資料3">3</a></sup></p>
+<blockquote class="soft-quote">
+<i lang="de">Wähle keine Heimat nicht.</i><br>
+どこも故郷に選ぶな。
+</blockquote>
+<p>先ほどの旅人は自分を迎えてくれる場所を探していたのに、こちらの旅人は、一つの場所にとどまらないことを選びます。つらい日でも月は変わらず照らしてくれる。だからこそ、暗い中を勇気を持って歩くことができるのです。</p>
+<figure class="diagram"><figcaption>同じ題名を持つ二つの歌曲</figcaption><div class="stages"><div class="stage come"><span class="capnum">1816年　D489</span><span class="texthead">どこに自分の居場所があるのか</span><span class="txt">居場所を求めて歩いている。しかし、どこでも異邦人だ。</span></div><div class="stage go"><span class="capnum">1819年　D649</span><span class="texthead">どこにも自分の居場所を定めない</span><span class="txt">月を道連れに、進む先を選びながら自らの意志で歩く。</span></div></div></figure>
+<p>『<strong class="work">冬の旅</strong>』には、両方の姿が見えます。<a href="/schubert/lindenbaum-political/" class="nb-related-inline">『菩提樹』</a>では懐かしい場所に呼び戻されそうになり、<a href="/schubert/wirtshaus-political/" class="nb-related-inline">『宿屋』</a>では休みたくても安らげません。<strong>故郷を求める気持ちと、そこにとどまれない自分との間の葛藤が、旅を終わらせないのです。</strong></p>
+
+<h2>シューベルト自身も、旅人だったのか</h2>
+<p><span class="name nb-person">シューベルト</span>は生涯の大部分をウィーンで過ごしました。父の学校で教員を務めていましたが、<mark class="nb-date">1818年</mark>にはその職を離れ、作曲で生計を立てようとしました。安定した職を得ることは容易ではなく、友人の支援を受けて暮らしました。<sup id="r4"><a href="#s4" aria-label="参考資料4">4</a></sup></p>
+<p><mark class="nb-date">1820年</mark>、友人<span class="name nb-person">ヨハン・ゼン</span>は警察に捕らえられ、後に故郷へ追放されました。その場にいた<span class="name nb-person">シューベルト</span>が警官に抗議したことも記録に残っています。<span class="term-tip" tabindex="0" role="button" aria-label="亡命の短い説明" aria-expanded="false">亡命<span class="tip-text" role="tooltip">…政治的な迫害などを避けるため、自分の国や住んでいた土地を離れること。</span></span>を題材とする言葉は、彼の身近な現実でもあったのです。（<a href="/schubert/metternich/" class="nb-related-inline">第8回前編：メッテルニヒによる政治の取り締まり</a>）</p>
+<p><mark class="nb-date">1822年</mark>、彼自身が書いた『<strong class="work">私の夢</strong>』には、父に追い出され、遠い土地へと旅立った人が登場します。旅をしながら歌を作り、次のように語ります。<sup id="r5"><a href="#s5" aria-label="参考資料5">5</a></sup></p>
+<blockquote class="soft-quote">愛を歌おうとすれば、愛は苦しみに変わってしまった。<br>苦しみだけを歌おうとすれば、苦しみは愛に変わってしまった。</blockquote>
+<p>夢のような物語に描かれたのは、<strong>自分の愛するものから拒まれても、愛する気持ちを捨てられない人間</strong>です。</p><p><mark class="nb-date">1824年3月31日</mark>、病気に苦しむ<span class="name nb-person">シューベルト</span>は友人<span class="name nb-person">レオポルト・クーペルヴィーザー</span>に宛てて、自分は世界で一番不幸な人間だと書きました。その手紙には、かつて自分が作曲した<span class="name nb-person">ゲーテ</span>の詩『<strong class="work">糸を紡ぐグレートヒェン</strong>』の歌詞まで記しています。<sup id="r6"><a href="#s6" aria-label="参考資料6">6</a></sup></p>
+<blockquote class="soft-quote"><i lang="de">Meine Ruh ist hin, mein Herz ist schwer.</i><br>私の安らぎは消え、心は重い。</blockquote><p>自分の望む生き方を選ぶと、人とのつながりを失うこともあります。音楽の道に進むために安定した仕事を離れ、病や友人との別れも経験した<span class="name nb-person">シューベルト</span>。<strong>彼が旅人の詩に共感したのは、愛するものを求めて生きることの喜びと代償を、自身も知っていたからではないでしょうか。</strong></p><p><strong>住み慣れた街で暮らしていても、人は心の居場所を失えば異邦人になるのです。</strong></p><h2>『冬の旅』が私たちに伝えるもの</h2>
+<p>旅人の求めるのは故郷（<span class="term-tip" tabindex="0" role="button" aria-expanded="false" aria-label="Heimatの短い説明">Heimat<span class="tip-text" role="tooltip">…生まれた土地に限らず、心の居場所をも指す。</span></span>）です。しかし異邦人（<span class="term-tip" tabindex="0" role="button" aria-expanded="false" aria-label="Fremdlingの短い説明">Fremdling<span class="tip-text" role="tooltip">…自分の居場所がなく、よそ者とされる人。</span></span>）として扱われ、疎外（<span class="term-tip" tabindex="0" role="button" aria-expanded="false" aria-label="Entfremdungの短い説明">Entfremdung<span class="tip-text" role="tooltip">…周りの人や社会から切り離されたように感じること。</span></span>）を経験します。故郷への憧れ（<span class="term-tip" tabindex="0" role="button" aria-expanded="false" aria-label="Sehnsuchtの短い説明">Sehnsucht<span class="tip-text" role="tooltip">…手の届かないものを心から求める切実な願い。</span></span>）があるからこそ、その孤独は深いのです。</p><p>私は、<strong>『<strong class="work">冬の旅</strong>』が描いているのは、失恋の悲しみだけではなく、自分の居場所を失った人間の姿なのだと思います。</strong></p>
+<figure class="diagram"><figcaption>失恋の物語と政治的な解釈をつなぐもの</figcaption><div class="stages"><div class="stage come"><span class="capnum">一般的な解釈</span><span class="texthead">恋に破れた若者</span><span class="txt">恋人の元を去る。過去を忘れられず、安らげる場所も見つからない。</span></div><div class="stage go"><span class="capnum">政治的な解釈</span><span class="texthead">革命に敗れた若者</span><span class="txt">体制に拒まれる。同志と思い描いた理想を捨てられず、安らげない。</span></div></div><div class="thesis-diagram"><span>共通するテーマ</span><strong>居場所を失った人間が、それでも自分の大切なものを手放さずに生きる</strong></div></figure>
+<p>一般的な解釈と政治的な解釈は、どちらかを選ばなければならないものではありません。若者の個人的な苦しみの背後に、その時代の政治や社会が見えてくる。そうして聴くと、同じ歌詞が、自分を拒む人々への抗議にも聞こえてきます。</p>
+<p><span class="name nb-person">シューベルト</span>の友人<span class="name nb-person">ヨーゼフ・フォン・シュパウン</span>の回想によると、<span class="name nb-person">シューベルト</span>は『<strong class="work">冬の旅</strong>』がほかのどの歌曲よりも自分を強くとらえたと語っていました。<sup id="r7"><a href="#s7" aria-label="参考資料7">7</a></sup></p>
+
+<h2>演奏を通して、作品の歴史を伝える</h2>
+<p><strong>こうした作品の意味を届けるのは、演奏家にとっても簡単なことではありません。</strong> 言葉や歴史の違い、作品が後にどう扱われたかによって、聴き手に伝わるものが変わるからです。（<a href="/schubert/winterreise-tempo/" class="nb-related-inline">第8回後編：二つの壁とテンポ</a>）</p><details class="more-note"><summary>ハイネの名前が消された歌曲</summary><p>{% if nb_atlas_article %}<a class="nb-related-inline" href="{{ nb_atlas_article.url | relative_url }}">前回の『<strong class="work">アトラス</strong>』</a>{% else %}歌曲『<strong class="work">アトラス</strong>』{% endif %}の詩を書いた<span class="name nb-person">ハイネ</span>はユダヤ系です。<span class="term-tip" tabindex="0" role="button" aria-label="ナチスの短い説明" aria-expanded="false">ナチス<span class="tip-text" role="tooltip">…1933年にドイツで政権を握った政党。その独裁体制はユダヤ人などを迫害しました。</span></span>の時代に、作詞者としての<span class="name nb-person">ハイネ</span>の名を消した歌集も刊行されました。<span class="name nb-person">キム</span>さんは『<strong class="work">アトラス</strong>』でも「作詞者不詳」とされた事例を紹介していました。実際、『<strong class="work">ローレライ</strong>』の歌集では詩人名のない版が確認されています。<sup id="r8"><a href="#s8" aria-label="参考資料8">8</a></sup></p><p>一方、戦後は音楽を政治から切り離そうとしたあまり、政治的な意味までも失われたのではないか、と<span class="name nb-person">キム</span>さんは考えています。これまで第8回の<a href="/schubert/winterreise-tempo/" class="nb-related-inline">二つの壁とテンポの話</a>でも扱った問題です。</p></details><p><span class="name nb-person">キム</span>さんにとって、『<strong class="work">冬の旅</strong>』は、ホテルのロビーで流れる背景音楽でも、心地よい子守唄でもありません。<strong>歌詞を通じて、人が人に何かを伝えるための、生きた言葉なのです。</strong></p><p>作品が生まれた19世紀のウィーンでは、自由に意見を述べることさえ難しい時代でした。その歴史を知ると、旅人の孤独や苦しみを違った角度から理解できます。</p><p>そして、今、演奏することにも意味があります。今回の講義では、異なる歴史を歩んできた日本と韓国の人々が、約200年前のドイツ語の歌曲を通して、居場所を失うことの苦しみや、自由を求める人々の思いを考える機会が生まれました。<span class="name nb-person">キム</span>さんは、つらい歴史もある両国だからこそ、音楽を通じた文化交流には意味があると語っていました。</p><p>歌唱技術や音そのものの美しさだけを追求するのであれば、その役割はいずれAIに取って代わられるかもしれない、と<span class="name nb-person">キム</span>さんは指摘します。<strong>作品がどのような時代に生まれ、今を生きる聴衆に何を伝えられるのか。そこまで考えて歌うことが、演奏家には求められているのです。</strong></p><h2>講演後に</h2>
+<p>講演後、<span class="name nb-person">シューベルト</span>のピアノ三重奏曲やピアノソナタなどにも政治的な意味は込められているのでしょうか、と私は<span class="name nb-person">キム</span>さんに伺いました。</p>
+<p>「もちろん！」と答えてくださった<span class="name nb-person">キム</span>さんは、まず、<span class="name nb-person">シューベルト</span>が<span class="name nb-person">ベートーヴェン</span>を深く尊敬していたことに触れました。その死に絶望したほどだったそうです。大きな影響を受けた<span class="name nb-person">シューベルト</span>の作品には、<span class="name nb-person">ベートーヴェン</span>が用いた<span class="term-tip" tabindex="0" role="button" aria-expanded="false" aria-label="モチーフの短い説明">モチーフ<span class="tip-text" role="tooltip">…曲のもとになる短い旋律やリズム。</span></span>がたびたび現れるといいます。</p><p>例として挙がったのは、<span class="name nb-person">ベートーヴェン</span>のピアノソナタ『<strong class="work">悲愴</strong>』の第2楽章の冒頭、『<strong class="work">月光</strong>』の第1楽章の<span class="term-tip" tabindex="0" role="button" aria-expanded="false" aria-label="三連符の短い説明">三連符<span class="tip-text" role="tooltip">…一つの拍などを三等分するリズム。</span></span>、そして<span class="term-tip" tabindex="0" role="button" aria-expanded="false" aria-label="付点のリズムの短い説明">付点のリズム<span class="tip-text" role="tooltip">…付点によって長さを1.5倍にした音符を含むリズム。</span></span>でした。<span class="name nb-person">キム</span>さんは、<span class="name nb-person">ベートーヴェン</span>が用いた三連符にも革命の象徴を聴いています。</p><p><strong>尊敬する<span class="name nb-person">ベートーヴェン</span>から音楽的なモチーフを受け継いだ<span class="name nb-person">シューベルト</span>は、そこに込められた思想も受け継いだのではないか。</strong> そう考えると、歌詞を持たない作品にも意味が込められていると捉えられます。<span class="name nb-person">キム</span>さんは、<span class="name nb-person">シューベルト</span>の<span class="term-tip" tabindex="0" role="button" aria-expanded="false" aria-label="室内楽の短い説明">室内楽<span class="tip-text" role="tooltip">…少人数で演奏する音楽。ピアノ三重奏曲ではピアノ・ヴァイオリン・チェロが演奏する。</span></span>には自己犠牲（他の人のために自分をささげること）の意味があるとも話されていました。</p><p>また、学ぶ機会に恵まれた人には、政治や社会、歴史を深く学び、関わっていく責任もある、とおっしゃっていました。私が、こうしたことを大学で学べるなんて自分は幸せ者だとお伝えすると、とても喜んで握手してくださいました。</p>
+<p>私もピアノを弾くとお話しすると、一緒に弾こうとまでおっしゃってくださいました。残念ながら時間の都合で実現しませんでした。</p>
+<p><a href="/%E3%82%AF%E3%83%A9%E3%82%B7%E3%83%83%E3%82%AF%E9%9F%B3%E6%A5%BD/2027/01/04/schubert-erlkoenig.html" class="nb-related-inline">『魔王』</a>、<a href="/schubert/forelle/" class="nb-related-inline">『鱒』</a>から始めたこの特集も、最終回を迎えました。</p><p><strong>心地よい響きを楽しむだけでなく、その作品を生んだ時代や人々のことも知っていく。</strong> これからも、様々な作曲家の音楽を、そのように聴いていきたいと思います。</p>
+<details class="refs" id="sources"><summary>参考資料・原詩・楽譜</summary><ol>
+<li id="s1">オーストリア科学アカデミーの研究データベース <a href="https://schubert-digital.at/W-00457.html" target="_blank" rel="noopener noreferrer">Schubert-digital：D489</a>（初稿1816年10月）。<a href="https://www.schubertsong.uk/text/der-wanderer-ich-komme-vom-gebirge-her/" target="_blank" rel="noopener noreferrer">シュミットの詩とシューベルトの歌詞</a>、<a href="https://schubert-online.at/activpage/werke_einzelansicht.php?herkunft=gattungeinzelansicht&amp;top=7&amp;werke_id=23" target="_blank" rel="noopener noreferrer">1821年刊行譜資料</a>。訳文は原詩からの自訳、括弧内は配布歌詞。 <a class="back" href="#r1">↩ 本文</a></li>
+<li id="s2"><a href="https://www.luebeck.de/de/stadtleben/tourismus/luebeck/geschichte/luebeck-in-der-neuzeit" target="_blank" rel="noopener noreferrer">リューベック市公式の歴史資料</a>。1806年のフランス軍による占領。ウィーンの政治体制については<a href="https://germanhistorydocs.org/en/from-vormaerz-to-prussian-dominance-1815-1866/carlsbad-decrees-confederal-press-law-september-20-1819" target="_blank" rel="noopener noreferrer">1819年のカールスバート決議原文</a>。詩の政治的意味は講義の解釈。 <a class="back" href="#r2">↩ 本文</a></li>
+<li id="s3"><a href="https://schubert-digital.at/W-00636.html" target="_blank" rel="noopener noreferrer">Schubert-digital：D649</a>（初稿1819年2月）。<a href="https://www.schubertsong.uk/text/der-wanderer-wie-deutlich-des-mondes-licht/" target="_blank" rel="noopener noreferrer">シュレーゲルの原詩と初出資料</a>。詩は1802年の詩集で初出、引用部分は自訳。 <a class="back" href="#r3">↩ 本文</a></li>
+<li id="s4"><a href="https://www.musiklexikon.ac.at/ml/musik_S/Schubert_Familie.xml" target="_blank" rel="noopener noreferrer">オーストリア音楽事典：シューベルト家</a>、<a href="https://data.onb.ac.at/nlv_lex/perslex/Sch/Schubert_Franz.html" target="_blank" rel="noopener noreferrer">オーストリア国立図書館の伝記資料</a>。ゼン事件は<a href="https://www.quart.at/bibliothek/alle_ausgaben/nr_12_08/schuberts_gefaehrte" target="_blank" rel="noopener noreferrer">Franz Gratlの研究</a>および<a href="/schubert/metternich/" class="nb-related-inline">第8回前編の史料</a>。 <a class="back" href="#r4">↩ 本文</a></li>
+<li id="s5"><span class="name nb-person">シューベルト</span>『Mein Traum』全文（1822年7月3日付）。<a href="https://mutheute.com/wp-content/uploads/2022/01/Schubert-Mein-Traum.pdf" target="_blank" rel="noopener noreferrer">ドイツ語原文</a>。後の1839年、兄フェルディナントから原稿を受け取ったロベルト・シューマンが雑誌に掲載。<a href="https://www.staatstheater-karlsruhe.de/media/programmheft/bast_22_23_pgh_4.sonderkonzert_web.pdf#page=14" target="_blank" rel="noopener noreferrer">自筆原稿の写真</a>。訳は自訳。 <a class="back" href="#r5">↩ 本文</a></li>
+<li id="s6"><span class="name nb-person">シューベルト</span>がクーペルヴィーザーに送った1824年3月31日付の手紙。<a href="https://www.lieder.net/lieder/get_text.html?TextId=72593" target="_blank" rel="noopener noreferrer">ドイツ語原文</a>、<a href="https://link.springer.com/chapter/10.1007/978-3-662-73476-6_16" target="_blank" rel="noopener noreferrer">原稿写真を含む研究</a>。 <a class="back" href="#r6">↩ 本文</a></li>
+<li id="s7"><a href="https://www.goethezeitportal.de/wissen/projektepool/intermedialitaet/autoren/wilhelm-mueller/franz-schubert-und-die-winterreise.html" target="_blank" rel="noopener noreferrer">シュパウンの回想録の引用（Goethezeitportal）</a>。回想は作曲当時の逐語記録ではなく1858年の記述。 <a class="back" href="#r7">↩ 本文</a></li>
+<li id="s8"><span class="name nb-person">チャールズ・キム</span>の講演配布資料第5章および当日の記録（<a href="https://www.sc.ouj.ac.jp/center/shibuya/news/2026/12/02103800.html" target="_blank" rel="noopener noreferrer">開催案内</a>）。ハイネ名が削られた実例は Arno Pielenz・Christian Liedtke, <a href="https://doi.org/10.1007/978-3-476-01198-5_9" target="_blank" rel="noopener noreferrer">Die Wehrmacht singt die »Loreley«</a>, Heine-Jahrbuch 2013, 173–178頁。<a href="https://www.researchgate.net/publication/321542811_Heine-Jahrbuch_2013_52_Jahrgang" target="_blank" rel="noopener noreferrer">論文要旨</a>。「作詞者不詳」という表記がある特定の『アトラス』刊行譜は未特定。 <a class="back" href="#r8">↩ 本文</a></li>
+</ol></details>
+<nav class="jump" aria-label="記事内の移動"><a href="#article">記事の先頭へ ↑</a></nav>
+</div><nav class="nb-series-nav" aria-label="シューベルト特集" style="margin:2rem 0;border-top:1px solid #ded6cf;padding-top:1rem;line-height:1.8">{% if nb_atlas_article %}<a href="{{ nb_atlas_article.url | relative_url }}">← 前回　第12回　『アトラス』と二つの結末</a>{% else %}<a href="/schubert/wirtshaus-political/">← 第11回　政治的に読む『宿屋』</a>{% endif %}</nav></div>
+<script>(()=>{const scope=document.getElementById('article');if(!scope)return;function reveal(hash){if(!hash||hash.length<2)return;let target;try{target=document.getElementById(decodeURIComponent(hash.slice(1)))}catch(e){}if(!target||!scope.contains(target))return;for(let d=target;d;d=d.parentElement){if(d.tagName==='DETAILS')d.open=true}requestAnimationFrame(()=>target.scrollIntoView({block:'start'}))}scope.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',()=>reveal(a.hash)));window.addEventListener('hashchange',()=>reveal(location.hash));if(location.hash)reveal(location.hash);for(const el of scope.querySelectorAll('.term-tip[role=button]')){const sync=()=>el.setAttribute('aria-expanded',String(el.classList.contains('is-open')));new MutationObserver(sync).observe(el,{attributes:true,attributeFilter:['class']});el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();el.click()}else if(e.key==='Escape'){el.classList.remove('is-open');el.classList.add('closed-by-key');sync();el.blur()}});el.addEventListener('mouseenter',()=>el.classList.remove('closed-by-key'));el.addEventListener('click',()=>el.classList.remove('closed-by-key'))}})();</script>
+
+<style id="nb-series-consistency-v1">
+#article .nb-person{color:#941b32!important;font-weight:700!important}
+#article .nb-date:not(.nb-place){color:#765100!important;font-weight:700!important;background:linear-gradient(transparent 81%,#ffdc74 81%)!important;padding:0}
+#article .nb-place{color:#702599!important;font-weight:700!important;background:linear-gradient(transparent 81%,#ead3ff 81%)!important;padding:0}
+#article .term-tip.term-tip{color:#176b32!important;font-weight:700!important;border-bottom:1px dashed #1e8e3e!important;white-space:nowrap;cursor:pointer}
+#article .nb-place .term-tip.term-tip{color:#702599!important;border-bottom-color:#702599!important}
+#article .term-tip.term-tip .tip-text.tip-text{display:none!important;position:fixed!important;z-index:9999!important;bottom:auto!important;right:auto!important;transform:none!important;box-sizing:border-box!important;width:240px!important;max-width:calc(100vw - 24px)!important;background:#222!important;color:#fff!important;font:400 .85rem/1.5 system-ui,sans-serif!important;white-space:normal!important;overflow-wrap:anywhere;letter-spacing:normal!important;text-align:left!important;box-shadow:0 3px 12px #0003!important;border-radius:6px!important;padding:8px 12px!important;border:0!important;margin:0!important;pointer-events:none!important;opacity:1!important;visibility:visible!important}
+#article .term-tip.term-tip.is-open .tip-text.tip-text{display:block!important}
+@media(hover:hover){#article .term-tip.term-tip:not(.closed-by-key):hover .tip-text.tip-text{display:block!important}}
+#article .nb-related-inline{text-underline-offset:.18em;text-decoration:underline!important;color:inherit!important}
+#article .term-tip:focus-visible{outline:2px solid #90233b;outline-offset:3px}
+</style>
+<script id="nb-series-consistency-js-v1">(()=>{let rt=document.getElementById("article");if(!rt)return;const tips=[...rt.querySelectorAll('.term-tip')];function sync(t){t.setAttribute('aria-expanded',String(t.classList.contains('is-open')))}function fit(t){const x=t.querySelector('.tip-text');if(!x)return;requestAnimationFrame(()=>{const a=t.getBoundingClientRect(),w=x.offsetWidth,h=x.offsetHeight;if(!w||!h)return;x.style.left=Math.max(12,Math.min(a.left+a.width/2-w/2,innerWidth-w-12))+'px';x.style.top=Math.max(12,Math.min(a.top>h+15?a.top-h-8:a.bottom+8,innerHeight-h-12))+'px'})}for(const t of tips){t.setAttribute('tabindex','0');t.setAttribute('role','button');sync(t);new MutationObserver(()=>{sync(t);fit(t)}).observe(t,{attributes:true,attributeFilter:['class']});t.addEventListener('click',()=>{t.classList.remove('closed-by-key');fit(t)});t.addEventListener('mouseenter',()=>{t.classList.remove('closed-by-key');fit(t)})}document.addEventListener('keydown',e=>{let t=e.target.closest('.term-tip');if(!t||!rt.contains(t))return;if(e.key==='Escape'){e.stopImmediatePropagation();t.classList.remove('is-open');t.classList.add('closed-by-key');sync(t);t.blur()}else if(e.key==='Enter'||e.key===' '){e.stopImmediatePropagation();e.preventDefault();t.click()}},true);addEventListener('resize',()=>tips.filter(t=>t.classList.contains('is-open')).forEach(fit));addEventListener('scroll',()=>tips.filter(t=>t.classList.contains('is-open')).forEach(fit),{passive:true})})();</script>
+
+<style>#article .political-gloss .term-tip.term-tip{color:#941b32!important;border-bottom-color:#941b32!important}</style>
