@@ -71,7 +71,7 @@ tags: [年の瀬のクラシック, オペラ, ヘンゼルとグレーテル]
 
 そこでグレーテルが、お兄ちゃん、私と踊りましょう、と誘います。
 
-[♪ 二人の踊りを聴く（12分57秒から）](https://www.youtube.com/watch?v=902hi8J4aTo&t=777s)
+<iframe width="560" height="315" src="https://www.youtube.com/embed/902hi8J4aTo?si=efmH5cxoo1pd2dKz&amp;start=777" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 <details markdown="0">
 <summary>この先の音源と、ドイツ語の歌詞について</summary>
