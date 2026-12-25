@@ -55,6 +55,23 @@ layout: default
 .nb-sources li{margin:1em 0;scroll-margin-top:3rem}
 .nb-sources li:target{background:#faf4eb}
 .post-content a:focus-visible,.post-content summary:focus-visible{outline:2px solid #90233b}
+/* Shared reading defaults: content-specific figures keep their layout. */
+.post,.post-content,.post-content nav > div {min-inline-size:0}
+.post-content :where(figure) {max-inline-size:100%;margin-inline:0}
+.post-content :where(figcaption) {line-height:1.65;margin-block-start:.45em;font-size:.88rem}
+.post-content :where(td,th) {overflow-wrap:anywhere}
+.post-content :where(details) {min-inline-size:0;max-inline-size:100%}
+.post-content details > summary {color:#57443a!important;cursor:pointer;font-weight:700;line-height:1.65}
+.post-content summary:focus-visible {outline-offset:3px}
+.post-content .term-tip.nb-tip-ready:not(.nb-place):not(.nb-person):not(.nb-date) {color:#176b32}
+.post-content .nb-person {color:#941b32;font-weight:700}
+.post-content .term-tip .tip-text .nb-person {color:#ffacb9!important}
+.post-content .term-tip .tip-text .nb-place {color:#e2bcff!important;background:none!important}
+.post-content .term-tip .tip-text .nb-date {color:#ffdf78!important;background:none!important}
+@media (max-width:600px) {
+  .post-content :where(table) {max-inline-size:100%;white-space:normal}
+  .post-header-box .post-meta {flex-wrap:wrap;gap:.3rem 0}
+}
 /* Expanded disclosures: show the full extent of a note, down to the last line.
    The panel properties override older per-article rules; closed folds are untouched. */
 .post-content details[open] {

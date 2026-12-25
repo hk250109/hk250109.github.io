@@ -104,14 +104,12 @@
       width: 100% !important;
       margin: 0 !important;
       padding: 0 !important;
-      overflow-x: hidden;
+      background: #fff;
+      color-scheme: only light;
     }
 
-    body, h1, h2, h3, h4, h5, h6,
-    p, a, li, span, div, time, small {
-      font-family: "Times New Roman", "YuMincho",
-        "Hiragino Mincho ProN", "Yu Mincho",
-        "MS PMincho", serif !important;
+    body {
+      font-family: "Times New Roman", "YuMincho", "Hiragino Mincho ProN", "Yu Mincho", "MS PMincho", serif;
     }
 
     /* サイト共通：文字の視認性 */
@@ -186,7 +184,9 @@
       border: none !important;
     }
 
-    .article-main section {
+    /* Reset the theme's floating page section without stripping article cards. */
+    :where(.article-main) section { float:none; width:auto; border:0; margin:0; padding:0; }
+    .article-main > section {
       display: block;
       float: none !important;
       width: 100% !important;
@@ -401,10 +401,16 @@
       color: #ffacb9 !important;
     }
 
-    .term-tip:hover .tip-text,
-    .term-tip.is-open .tip-text {
-      display: block;
+    .term-tip.is-open .tip-text {display:block}
+    @media (hover:hover) {.term-tip:not(.closed-by-key):hover .tip-text {display:block}}
+    .term-tip:focus-visible {outline:2px solid #784185;outline-offset:3px}
+    .term-tip.nb-tip-ready > .tip-text {
+      position:fixed!important; z-index:1000; inset:auto; transform:none!important;
+      width:min(15rem,calc(100vw - 24px)); max-height:calc(100dvh - 24px);
+      overflow-y:auto; white-space:normal; overflow-wrap:anywhere; line-height:1.6;
     }
+    .term-tip.nb-tip-ready.closed-by-key:not(.is-open) > .tip-text {display:none}
+    @media (forced-colors:active) {.term-tip.nb-tip-ready > .tip-text {border:1px solid CanvasText}}
 
     /* 動画 */
     iframe {
@@ -490,7 +496,8 @@
         display: block;
         overflow-x: auto;
         -webkit-overflow-scrolling: touch;
-        white-space: nowrap;
+        white-space: normal;
+        overflow-wrap: anywhere;
         font-size: 14px;
         -webkit-text-size-adjust: 100%;
       }
@@ -525,53 +532,39 @@
 
   <script>
     document.addEventListener("DOMContentLoaded", function() {
-      function adjustTipPosition(el) {
-        var tip = el.querySelector(".tip-text");
-        if (!tip) return;
-
-        tip.style.left = "50%";
-        tip.style.transform = "translateX(-50%)";
-
-        var rect = tip.getBoundingClientRect();
-        var margin = 12;
-
-        if (rect.left < margin) {
-          var shiftRight = margin - rect.left;
-          tip.style.transform =
-            "translateX(calc(-50% + " + shiftRight + "px))";
-        } else if (rect.right > window.innerWidth - margin) {
-          var shiftLeft = rect.right - (window.innerWidth - margin);
-          tip.style.transform =
-            "translateX(calc(-50% - " + shiftLeft + "px))";
-        }
+      const tips=Array.from(document.querySelectorAll(".term-tip")).filter(t=>t.querySelector(":scope > .tip-text")&&!t.closest("a,button"));
+      const popup=t=>t.querySelector(":scope > .tip-text");
+      let hovered=null, frame=0;
+      function close(t){t.classList.remove("is-open");t.setAttribute("aria-expanded","false")}
+      function fit(t){
+        const x=popup(t); if(!x||!x.offsetWidth)return;
+        const a=t.getBoundingClientRect(), w=x.offsetWidth, h=x.offsetHeight, gap=12;
+        x.style.left=Math.max(gap,Math.min(a.left+a.width/2-w/2,document.documentElement.clientWidth-w-gap))+"px";
+        x.style.top=Math.max(gap,Math.min(a.top>=h+gap+6?a.top-h-6:a.bottom+6,innerHeight-h-gap))+"px";
       }
-
-      document.querySelectorAll(".term-tip").forEach(function(el) {
-        el.addEventListener("click", function(e) {
-          e.stopPropagation();
-
-          var isOpen = el.classList.contains("is-open");
-
-          document.querySelectorAll(".term-tip.is-open").forEach(function(other) {
-            other.classList.remove("is-open");
-          });
-
-          if (!isOpen) {
-            el.classList.add("is-open");
-            adjustTipPosition(el);
-          }
+      for(const t of tips) {
+        t.classList.add("nb-tip-ready");t.tabIndex=0;t.setAttribute("role","button");
+        t.setAttribute("aria-expanded","false");popup(t).setAttribute("role","tooltip");
+        t.addEventListener("click",e=>{
+          if(e.target.closest("a,button,.tip-text"))return;
+          e.stopPropagation();const wasOpen=t.classList.contains("is-open");
+          tips.filter(o=>o!==t&&o.classList.contains("is-open")).forEach(close);
+          t.classList.toggle("is-open",!wasOpen);t.classList.toggle("closed-by-key",wasOpen);
+          t.setAttribute("aria-expanded",String(!wasOpen));if(!wasOpen)fit(t);
         });
-
-        el.addEventListener("mouseenter", function() {
-          adjustTipPosition(el);
+        t.addEventListener("keydown",e=>{
+          if(e.target!==t||e.repeat)return;
+          if(e.key==="Escape"){close(t);t.classList.add("closed-by-key");e.preventDefault()}
+          else if(e.key==="Enter"||e.key===" "){e.preventDefault();t.click()}
         });
-      });
-
-      document.addEventListener("click", function() {
-        document.querySelectorAll(".term-tip.is-open").forEach(function(el) {
-          el.classList.remove("is-open");
-        });
-      });
+        t.addEventListener("mouseenter",()=>{t.classList.remove("closed-by-key");hovered=t;fit(t)});
+        t.addEventListener("mouseleave",()=>{if(hovered===t)hovered=null});
+        t.addEventListener("focusout",e=>{if(!t.contains(e.relatedTarget)){close(t);t.classList.add("closed-by-key")}});
+      }
+      document.addEventListener("click",e=>{if(!e.target.closest(".term-tip"))tips.filter(t=>t.classList.contains("is-open")).forEach(close)});
+      function refresh(){if(!frame)frame=requestAnimationFrame(()=>{frame=0;tips.filter(t=>t===hovered||t.classList.contains("is-open")).forEach(fit)})}
+      window.addEventListener("resize",refresh,{passive:true});
+      document.addEventListener("scroll",refresh,{passive:true,capture:true});
     });
   </script>
 </head>
