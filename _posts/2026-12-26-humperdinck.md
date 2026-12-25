@@ -72,13 +72,13 @@ music_sources:
 
 そこで二人が歌うのが『**夕べの祈り**』です。まずは、**二人が歌い出す、最初のひと節だけ**覚えておいてください。
 
-[♪ 第2幕｜眠る前の兄妹の歌を聴く（46分30秒から）](https://www.youtube.com/watch?v=902hi8J4aTo&t=2790s)
+<iframe width="560" height="315" src="https://www.youtube.com/embed/902hi8J4aTo?si=Qim3iX8z6UsSlC7u&amp;start=2790" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 では、オペラの冒頭まで戻ってみましょう。まだ、ヘンゼルもグレーテルも舞台に出てきていません。
 
 **最初にホルンが吹くところに、先ほどの二人の歌を重ねてみてください。**
 
-[♪ 前奏曲｜ホルンに合わせて口ずさんでみる（冒頭から）](https://www.youtube.com/watch?v=902hi8J4aTo&t=0s)
+<iframe width="560" height="315" src="https://www.youtube.com/embed/902hi8J4aTo?si=FuY_BQ0LunGJICMy" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 いかがでしょうか。歌えましたか。
 
@@ -98,7 +98,7 @@ music_sources:
 
 <details markdown="0"><summary>二人が眠ってしまったら、お祈りの歌はどうなるのでしょうか。</summary>
 <p>二人は、お祈りの中で、眠っている間、14人の天使が自分たちを囲んでくれる、と歌っていました。</p>
-<p><a href="https://www.youtube.com/watch?v=902hi8J4aTo&amp;t=2941s">♪ 夢のパントマイムを聴く（49分01秒から）</a></p>
+<p><iframe width="560" height="315" src="https://www.youtube.com/embed/902hi8J4aTo?si=JhBf85Z-MXXSvqKI&amp;start=2941" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
 <p>二人の歌を今度はオーケストラが引き継ぎます。舞台には、本当に14人の天使が降りてくるんです。</p>
 </details>
 
@@ -127,7 +127,7 @@ music_sources:
 <figure style="margin:1em auto;max-width:420px;background:#fff9ed;border-radius:12px;padding:.45em"><svg role="img" aria-label="ワーグナーの助手をしたフンパーディンクは、その息子に作曲を教えました。妹と作ったオペラをシュトラウスとマーラーが指揮しました。" viewBox="0 0 340 382" style="width:100%;display:block"><path d="M82 38H258M82 47V107M258 47L115 109M160 127H180M82 145L139 211M258 145L201 211M139 250L82 322M201 250L258 322" stroke="#886946" stroke-width="2" fill="none"/><rect x="4" y="12" width="156" height="36" rx="9" fill="#f6e3e5"/><text text-anchor="middle" x="82" y="35" font-size="13" font-weight="bold" fill="#901934">ワーグナー（父）</text><rect x="180" y="12" width="156" height="36" rx="9" fill="#f6e3e5"/><text text-anchor="middle" x="258" y="35" font-size="13" font-weight="bold" fill="#901934">ジークフリート（子）</text><rect x="4" y="109" width="156" height="36" rx="9" fill="#f6e3e5"/><text text-anchor="middle" x="82" y="132" font-size="13" font-weight="bold" fill="#901934">フンパーディンク</text><rect x="180" y="109" width="156" height="36" rx="9" fill="#f6e3e5"/><text text-anchor="middle" x="258" y="132" font-size="13" font-weight="bold" fill="#901934">アーデルハイト</text><rect x="92" y="212" width="156" height="36" rx="9" fill="#26483c"/><text text-anchor="middle" x="170" y="235" font-size="13" font-weight="bold" fill="white">ヘンゼルとグレーテル</text><rect x="4" y="322" width="156" height="36" rx="9" fill="#f6e3e5"/><text text-anchor="middle" x="82" y="345" font-size="13" font-weight="bold" fill="#901934">R・シュトラウス</text><rect x="180" y="322" width="156" height="36" rx="9" fill="#f6e3e5"/><text text-anchor="middle" x="258" y="345" font-size="13" font-weight="bold" fill="#901934">マーラー</text><rect x="154.0" y="28" width="32" height="18" fill="#fff9ed"/><text x="170" y="41" text-anchor="middle" font-size="13" fill="#493724">父子</text><rect x="40.0" y="67" width="84" height="18" fill="#fff9ed"/><text x="82" y="80" text-anchor="middle" font-size="13" fill="#493724">助手を務める</text><rect x="160.0" y="67" width="84" height="18" fill="#fff9ed"/><text x="202" y="80" text-anchor="middle" font-size="13" fill="#493724">作曲を教える</text><rect x="154.0" y="120" width="32" height="18" fill="#fff9ed"/><text x="170" y="133" text-anchor="middle" font-size="13" fill="#493724">兄妹</text><rect x="88.0" y="173" width="32" height="18" fill="#fff9ed"/><text x="104" y="186" text-anchor="middle" font-size="13" fill="#493724">作曲</text><rect x="220.0" y="173" width="32" height="18" fill="#fff9ed"/><text x="236" y="186" text-anchor="middle" font-size="13" fill="#493724">台本</text><rect x="52.5" y="276" width="71" height="18" fill="#fff9ed"/><text x="88" y="289" text-anchor="middle" font-size="13" fill="#493724">初演を指揮</text><rect x="214.5" y="276" width="71" height="18" fill="#fff9ed"/><text x="250" y="289" text-anchor="middle" font-size="13" fill="#493724">翌年に指揮</text><rect x="46.5" y="362" width="71" height="18" fill="#fff9ed"/><text x="82" y="375" text-anchor="middle" font-size="13" fill="#493724">ワイマール</text><rect x="222.5" y="362" width="71" height="18" fill="#fff9ed"/><text x="258" y="375" text-anchor="middle" font-size="13" fill="#493724">ハンブルク</text></svg><figcaption>上は家族と師弟のつながり。下は一つの作品を通じたつながりです。</figcaption></figure>
 
 <details markdown="0"><summary>最後に、舞台の上の兄妹のやり取りをもう一度。</summary>
-<p><a href="https://www.youtube.com/watch?v=902hi8J4aTo&amp;t=777s">♪ 第1幕、お兄ちゃんを踊りに誘うグレーテル</a></p>
+<p><iframe width="560" height="315" src="https://www.youtube.com/embed/902hi8J4aTo?si=hBT7ddDVja8fPFPA&amp;start=777" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
 <p>グレーテルが、踊り方のわからないヘンゼルに、足の運び方から手のたたき方まで、一つずつ教えてあげるところです。</p></details>
 
 それにしても、妹に一緒に踊ろうと誘われて、どうやって踊ればいいのか教えてもらうお兄ちゃん。
