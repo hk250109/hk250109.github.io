@@ -71,11 +71,11 @@ tags: [年の瀬のクラシック, オペラ, ヘンゼルとグレーテル]
 
 そこでグレーテルが、お兄ちゃん、私と踊りましょう、と誘います。
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/902hi8J4aTo?si=efmH5cxoo1pd2dKz&amp;start=777" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<figure class="nb-embedded-video" markdown="0"><figcaption><strong>二人の踊りを聴く</strong><small>12分57秒から</small></figcaption><iframe width="560" height="315" src="https://www.youtube.com/embed/902hi8J4aTo?si=efmH5cxoo1pd2dKz&amp;start=777" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></figure>
 
 <details markdown="0">
 <summary>この先の音源と、ドイツ語の歌詞について</summary>
-<p>記事中の♪をタップすると、Brilliant Classics がYouTubeで公開している全曲録音の該当箇所から聴けます。指揮は<strong class="nb-person">オトマール・スウィトナー</strong>、演奏はドレスデン国立歌劇場管弦楽団です。</p>
+<p>記事内の動画や♪のリンクでは、Brilliant Classics がYouTubeで公開している全曲録音の該当箇所を聴けます。指揮は<strong class="nb-person">オトマール・スウィトナー</strong>、演奏はドレスデン国立歌劇場管弦楽団です。</p>
 <p>歌詞は<a href="https://www.brilliantclassics.com/media/1212666/95121-Humperdinck-COMPLETE-Liner-notes-Download.pdf">こちらのドイツ語の台本（PDF）</a>で読めます。記事中の日本語は、やり取りが伝わるように意訳しています。</p>
 </details>
 
@@ -103,7 +103,7 @@ tags: [年の瀬のクラシック, オペラ, ヘンゼルとグレーテル]
 
 いよいよ、冒頭の曲です。
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/902hi8J4aTo?si=V5JCxhNQXhi8zman&amp;start=2105" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<figure class="nb-embedded-video" markdown="0"><figcaption><strong>グレーテルの『森の小人』を聴く</strong><small>35分05秒から</small></figcaption><iframe width="560" height="315" src="https://www.youtube.com/embed/902hi8J4aTo?si=V5JCxhNQXhi8zman&amp;start=2105" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></figure>
 
 もともとドイツで親しまれてきた童謡『**Ein Männlein steht im Walde**』。日本で『**池の雨**』として知られるメロディーに乗せて、グレーテルは、こんな**なぞなぞ**を歌っています。
 
@@ -136,7 +136,7 @@ tags: [年の瀬のクラシック, オペラ, ヘンゼルとグレーテル]
 
 さっきまで二人であんなに楽しそうに歌っていた森です。帰れないとわかった途端、遠くから自分の声がこだましてくるだけでも怖い。
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/902hi8J4aTo?si=_FXtC7qQap80Q_pj&amp;start=2443" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<figure class="nb-embedded-video" markdown="0"><figcaption><strong>「グレーテル、帰り道がわからないんだ」</strong><small>40分43秒から</small></figcaption><iframe width="560" height="315" src="https://www.youtube.com/embed/902hi8J4aTo?si=_FXtC7qQap80Q_pj&amp;start=2443" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></figure>
 
 そこへ、子供たちの目に砂をまいて眠りを誘う、砂男がやってきます。眠くなった二人は、いつものように、寝る前のお祈りをします。
 
@@ -158,7 +158,7 @@ tags: [年の瀬のクラシック, オペラ, ヘンゼルとグレーテル]
 
 しかし、**ここから、二人が今しがた歌ったことが、本当に舞台の上で起こります。**
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/902hi8J4aTo?si=_zA8JokoHtbLaEJd&amp;start=2941" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<figure class="nb-embedded-video" markdown="0"><figcaption><strong>そのまま続きを聴く『夢のパントマイム』</strong><small>49分01秒から</small></figcaption><iframe width="560" height="315" src="https://www.youtube.com/embed/902hi8J4aTo?si=_zA8JokoHtbLaEJd&amp;start=2941" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></figure>
 
 二人は抱き合って、苔の上で眠っています。霧の中に光が差し、階段が現れ、小さな天使を先頭に、14人の天使が降りてきます。台本には、そう書いてあります。
 
@@ -168,7 +168,7 @@ tags: [年の瀬のクラシック, オペラ, ヘンゼルとグレーテル]
 
 ところで、先ほどの『**夕べの祈り**』、どこかで一度聴いたような気がしませんか。
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/902hi8J4aTo?si=K8LPISZjXvcwwebn" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<figure class="nb-embedded-video" markdown="0"><figcaption><strong>オペラのいちばん最初に戻る</strong><small>冒頭から</small></figcaption><iframe width="560" height="315" src="https://www.youtube.com/embed/902hi8J4aTo?si=K8LPISZjXvcwwebn" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></figure>
 
 そうなんです。**幕が開いて、二人がおなかがすいたと騒ぎ始めるよりも前に、ホルンが、二人の寝る前のお祈りを演奏している**んですよね。
 
@@ -182,9 +182,9 @@ tags: [年の瀬のクラシック, オペラ, ヘンゼルとグレーテル]
 
 さあ、いよいよ魔女の登場です。その前に、少しだけ第1幕に戻って、お父さんがほうきを売って、上機嫌で帰ってくるところを聴いてみてください。
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/902hi8J4aTo?si=CCfQJdogwOs7nmtV&amp;start=1162" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<figure class="nb-embedded-video" markdown="0"><figcaption><strong>お父さんが帰ってくる</strong><small>19分22秒から</small></figcaption><iframe width="560" height="315" src="https://www.youtube.com/embed/902hi8J4aTo?si=CCfQJdogwOs7nmtV&amp;start=1162" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></figure>
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/902hi8J4aTo?si=8QW37RteoMIXLCjW&amp;start=4854" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<figure class="nb-embedded-video" markdown="0"><figcaption><strong>魔女がほうきに乗ってご機嫌になる</strong><small>1時間20分54秒から</small></figcaption><iframe width="560" height="315" src="https://www.youtube.com/embed/902hi8J4aTo?si=8QW37RteoMIXLCjW&amp;start=4854" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></figure>
 
 同じほうきでも、お父さんは売る方、魔女は乗る方です笑
 
@@ -213,7 +213,7 @@ tags: [年の瀬のクラシック, オペラ, ヘンゼルとグレーテル]
 
 すると、お菓子の家をぐるっと囲んでいたお菓子の人形が、子供の姿に戻ります。かつて、ヘンゼルとグレーテルのようにここへ迷い込んで、**魔女にお菓子にされてしまった子供たち**です。
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/902hi8J4aTo?si=NbvHs_Vrx5bYp4PG&amp;start=5333" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<figure class="nb-embedded-video" markdown="0"><figcaption><strong>子供たちが歌い始めます</strong><small>1時間28分53秒から</small></figcaption><iframe width="560" height="315" src="https://www.youtube.com/embed/902hi8J4aTo?si=NbvHs_Vrx5bYp4PG&amp;start=5333" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></figure>
 
 > ああ、助かった。もう、ずっと自由だ！
 
@@ -262,7 +262,7 @@ tags: [年の瀬のクラシック, オペラ, ヘンゼルとグレーテル]
 **お兄ちゃん、習っておいてよかったですね笑**
 
 <details markdown="0"><summary>この子供たちの声をもう一度聴く</summary>
-<p>この録音の児童合唱は、ドレスデン聖十字架合唱団のメンバーです。</p><iframe width="560" height="315" src="https://www.youtube.com/embed/902hi8J4aTo?si=NbvHs_Vrx5bYp4PG&amp;start=5333" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><p>最初の小さな声から、みんなで踊り始めるところまで続けて聴くと、同じ子供たちの声がだんだん賑やかになっていくのがよくわかります。</p></details>
+<p>この録音の児童合唱は、ドレスデン聖十字架合唱団のメンバーです。</p><figure class="nb-embedded-video" markdown="0"><figcaption><strong>終幕の児童合唱</strong><small>1時間28分53秒から</small></figcaption><iframe width="560" height="315" src="https://www.youtube.com/embed/902hi8J4aTo?si=NbvHs_Vrx5bYp4PG&amp;start=5333" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></figure><p>最初の小さな声から、みんなで踊り始めるところまで続けて聴くと、同じ子供たちの声がだんだん賑やかになっていくのがよくわかります。</p></details>
 
 ## 客席から、ひと言だけ
 
