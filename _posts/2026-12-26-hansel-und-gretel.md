@@ -103,7 +103,7 @@ tags: [年の瀬のクラシック, オペラ, ヘンゼルとグレーテル]
 
 いよいよ、冒頭の曲です。
 
-[♪ グレーテルの『森の小人』を聴く（35分05秒から）](https://www.youtube.com/watch?v=902hi8J4aTo&t=2105s)
+<iframe width="560" height="315" src="https://www.youtube.com/embed/902hi8J4aTo?si=V5JCxhNQXhi8zman&amp;start=2105" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 もともとドイツで親しまれてきた童謡『**Ein Männlein steht im Walde**』。日本で『**池の雨**』として知られるメロディーに乗せて、グレーテルは、こんな**なぞなぞ**を歌っています。
 
