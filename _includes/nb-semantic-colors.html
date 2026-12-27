@@ -1,0 +1,152 @@
+<style>
+/* Semantic colors: distinct from emphasis, links, and the existing person/date/place colors. */
+.post-content {
+  --nb-work-ink:#344287; --nb-work-mark:#dae0fb;
+  --nb-term-ink:#176b32; --nb-term-mark:#d7eddb;
+  --nb-organization-ink:#155b96; --nb-organization-mark:#d5e8f8;
+  --nb-quantity-ink:#96450f; --nb-quantity-mark:#fbe0bf;
+  --nb-quote-surface:#f4eff8; --nb-quote-edge:#9b7eb7;
+  --nb-caution-surface:#fff1df; --nb-caution-edge:#d2a470; --nb-caution-accent:#a15a25; --nb-caution-rule:#e5c7a4;
+  --nb-reflection-surface:#fdf0f3; --nb-reflection-edge:#b57d89;
+}
+.post-content .nb-work {
+  color:var(--nb-work-ink);font-weight:700;
+}
+.post-content .nb-term,.post-content .term-tip.nb-tip-ready.nb-term {
+  color:var(--nb-term-ink); 
+}
+.post-content .nb-organization,.post-content .term-tip.nb-tip-ready.nb-organization {
+  color:var(--nb-organization-ink)!important;font-weight:700;
+  background:linear-gradient(transparent 81%,var(--nb-organization-mark) 81%);
+}
+.post-content .nb-quantity {
+  color:var(--nb-quantity-ink);font-weight:700;
+}
+.post-content a :is(.nb-work,.nb-term,.nb-organization,.nb-quantity) {
+  text-decoration:underline;text-underline-offset:.16em;
+}
+.post-content :is(blockquote,.nb-quotation):not(.nb-reflection) {
+  background:#f4eff8; /* fallback for older browsers */
+  background:var(--nb-quote-surface);border-inline-start:3px solid var(--nb-quote-edge);
+  min-inline-size:0;
+}
+.post-content .nb-quotation:not(blockquote) {padding:.65em 1em;border-radius:0 .25rem .25rem 0}
+.post-content :is(.poem-full,.lyric-pair) {background:var(--nb-quote-surface);border-inline-start-color:var(--nb-quote-edge)}
+.post-content .nb-reflection {
+  background:var(--nb-reflection-surface);border-inline-start:3px solid var(--nb-reflection-edge);
+  padding:.65em 1em;min-inline-size:0;
+}
+.post-content details.nb-caution[open] {
+  --nb-fold-surface:var(--nb-caution-surface);--nb-fold-edge:var(--nb-caution-edge);
+  --nb-fold-accent:var(--nb-caution-accent);--nb-fold-rule:var(--nb-caution-rule);
+}
+.post-content details.nb-caution>summary {color:#8a441b!important}
+.post-content .tip-text .nb-work {color:#c3d0ff!important;background:none!important}
+.post-content .tip-text .nb-term {color:#a0e6aa!important;background:none!important}
+.post-content .tip-text .nb-organization {color:#a7d8ff!important;background:none!important}
+.post-content .tip-text .nb-quantity {color:#ffd09e!important;background:none!important}
+@media(forced-colors:active){
+  .post-content :is(.nb-work,.nb-term,.nb-organization,.nb-quantity) {color:CanvasText!important;background:none!important}
+  .post-content :is(.nb-quotation,blockquote,.nb-reflection) {background:Canvas;border-color:CanvasText}
+  .post-content details.nb-caution[open] {--nb-fold-surface:Canvas;--nb-fold-edge:CanvasText;--nb-fold-accent:Highlight;--nb-fold-rule:CanvasText}
+  .post-content details.nb-caution>summary {color:CanvasText!important}
+}
+</style>
+<script>
+(() => {
+  'use strict';
+  // Only unambiguous title delimiters, curated institution names, and quantities
+  // with units are automatically marked. Everything else uses explicit nb-* classes.
+  const organizations = [
+    "フランクフルト放送交響楽団","ドイツ歴史博物館","オランダ・バッハ協会","シンガポール交響楽団","ウィーン・ヨハン・シュトラウス管弦楽団","ヨハン・シュトラウス管弦楽団","リーフマンス醸造所","シューバルト協会","ウィーン楽友協会合唱団","ウィーン市立図書館","ウィーン市図書館","ヨーロッパ社","ベルリン楽器博物館","モーガン図書館","オープン大学","東京外国語大学","ショパン研究所","国立国会図書館","グラーツ大学","英国シューベルト協会","国際ヴィルヘルム・ミュラー協会","バイエルン州立図書館","ウィーンシュタイナー社","ウィーン少女合唱団","オーストリア放送協会","ウィーン・シュトラウス研究所","ロチェスター大学","シブリー音楽図書館","アーカンソー交響楽団","ドレスデン国立歌劇場管弦楽団","ドイツ国立博物館","国立音楽研究所","タフツ大学","イリノイ大学","オックスフォード大学","フォルクヴァング芸術大学","国立音楽大学附属図書館","ヘンレ出版社","ポーランド放送協会","聖トーマス教会少年合唱団","J・S・バッハ財団","ベルリン国立図書館","出版法","英国オープン大学","クリーヴランド管弦楽団","ミュステル社","ヘンデル・ハイドン協会","キャンベラ交響楽団","ブリガムヤング大学","ファウンドリング博物館","王立造幣局博物館","イングランド銀行","欧州中央銀行","日本伝統文化振興財団","帝京科学大学","家族留学","manma","GENEX","ジェンダー次世代フォーラム",
+    'ワルシャワ国立フィルハーモニー管弦楽団','ワルシャワ・フィルハーモニー管弦楽団','ベルリン・ドイツ交響楽団','ベルリン放送交響楽団','ベルリン・フィルハーモニー管弦楽団','東京フィルハーモニー交響楽団','NHK交響楽団','ライプツィヒ・ゲヴァントハウス管弦楽団',
+    '国際ショパンピアノコンクール','ショパン国際ピアノコンクール','ショパンコンクール','ショパン国立研究所','フレデリック・ショパン研究所','国立ショパン研究所',
+    '国際連合','国連総会','国連女性機関','女子差別撤廃条約','女性差別撤廃条約','カールスバート決議','メッテルニヒ体制','神聖ローマ帝国','ドイツ連邦','ハプスブルク帝国','オーストリア帝国','ウィーン会議','ウィーン体制','秘密警察',
+    '米国議会図書館','オーストリア国立図書館','ドイツ国立図書館','ベートーヴェン・ハウス','ベートーヴェンハウス','ウィーン楽友協会','ライプツィヒ・バッハ資料館','バッハ博物館','バッハ・アルヒーフ',
+    '東京科学大学','東京工業大学','ベルリン工科大学','ベルリン自由大学','美作大学','国立音楽大学','東京藝術大学','文部科学省','こども家庭庁','外務省','内閣府','厚生労働省','毎日新聞取材班','毎日新聞出版','毎日新聞','ドレスデン聖十字架合唱団','ウィーン少年合唱団',
+    'ワルシャワ国立フィル','ベルリン・フィル','ベルリンフィル','ゲヴァントハウス管弦楽団','ゲヴァントハウス管','日本放送協会','日本ビール検定','ビール検定','NHK','DSO','ORF','BBC','ユネスコ','UNESCO','UN Women','CEDAW','EU'
+  ].sort((a,b)=>b.length-a.length);
+  const technical = [
+    '接続法Ⅱ式','接続法II式','接続法第2式','ビーダーマイヤー文化','ビーダーマイヤー','ヤングケアラー','ジェンダー主流化','ジェンダー平等','シューベルティアーデ','プログラムノート','ピアノ三重奏曲','ピアノ五重奏曲','ヴァイオリンソナタ','ピアノソナタ','ピアノ協奏曲','歌曲集','歌曲','長調','短調','転調','三連符','付点','ダクテュロス','ダクデュロス','ダクティルス','対位法','ハ短調','ニ短調','ニ長調','ヘ長調','和音','内声','リズム','テンポ','ルバート','レチタティーヴォ','アリア','コラール','オブリガート','サハティ','ケーヴィク','クヴァイク','ジュニパー','酵母','ピルスナー','麦芽','ホップ','プファント','ボトルデポジット'
+  ].sort((a,b)=>b.length-a.length);
+  // Explicit terms should be used for new posts; legacy automatic term colors are
+  // applied only to the first standalone occurrence, not every repeated word.
+  const esc=s=>[...s].map(c=>'\\^$.*+?()[]{}|'.includes(c)?'\\'+c:c).join('');
+  const orgRE = new RegExp(organizations.map(esc).join('|'),'gu');
+  const termRE = new RegExp(technical.map(esc).join('|'),'gu');
+  const qtyRE = /(?:[¥￥€£$]\s*(?:\d{1,3}(?:[,.]\d{3})+|\d+)(?:[.,]\d+)?|(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?(?:億|万|千)?(?:\d{1,4})?(?:円|ユーロ|ドル|ポンド|グルデン|セント|パーセント|[％%]|倍|割|人|名|曲|件|枚|冊|本|席|個|脚|台|時間|分間|秒間|℃|°C|mL|ml|L|kg|km|cm|mm|g|Hz|kHz))(?![ァ-ヺーA-Za-z\d])/gu;
+  const knownWorks = new Set(["2001年宇宙の旅","Ein Männlein steht im Walde","Fate Now Conquers","Feminine Endings: Music, Gender, and Sexuality","Hänsel und Gretel","Mein Traum","Opera's Second Death","The Cambridge Companion to Schubert’s Winterreise","あふれる涙","うわごと","おやすみ","およげ！たいやきくん","きよしこの夜","きらきら星","くるみ割り人形","くるみ割り人形とねずみの王さま","こうもり","さすらい人","どうぞお願い！","のだめカンタービレ","わが人生は愛と喜び","アトラス","ウェリントンの勝利","ウラニア","エウリディーチェ","エグモント","エリーゼのために","オルフェオ","カリロエ","カリロエ（バレエの調べ）","カルメン","カヴァティーナ","キリエ","クリスマス・オラトリオ","クレド","コウノトリ","シューベルトの変容","シューベルトの歌曲","シューベルト作品全集","ジングル・ベル","ジークフリート","セビリアの理髪師","セルセ","ゾフィー・カドリール","ツァラトゥストラはかく語りき","テレーゼのために","ドン・カルロ","ハイリゲンシュタットの遺書","ハンガリー人万歳！","ハンマークラヴィーア","パルジファル","ピアノの森","ピアノソナタ第31番","ピアノ三重奏曲 変ロ長調 WoO 39","ピアノ協奏曲第1番","ピアノ協奏曲第2番","ピチカート・ポルカ","フィガロの結婚","ヘンゼルとグレーテル","マノン","ミサ・ソレムニス","ミュンヘン一般音楽新聞","メサイア","メリー・ウィドウ","ヤングケアラー　介護する子どもたち","ユグノー教徒","ラコッツィ行進曲","ラデツキー行進曲","レ・ミゼラブル","ローレライ","ヴァイオリンソナタ第8番","ヴィルヘルム・マイスター","ヴェルサイユのばら","上機嫌","世界子供白書","交響曲第4番","交響曲第8番","交響曲第九番","交響曲第９番","休息","休暇旅行で","冗談ポルカ","冬の旅","凍てつき","凍れる涙","労働経済の分析","勇気！","回想","国立国会図書館月報","声楽の形式","夕べの祈り","夢のパントマイム","大フーガ","大公","天地創造","孤独","宝のワルツ","宿屋","川の上で","常動曲","幻の太陽","幻想ポロネーズ","弦楽四重奏曲第13番","心うきうき","悪魔のダンス","悪魔の踊り","悲愴","旅するホルン奏者の遺稿詩集","春の夢","春の海","月光","村にて","森の小人","歌から絵へ","歌の本","死と乙女","池の雨","白髪","白鳥の歌","百科全書","眠れる森の美女","祖国行進曲","神統記","私の夢","種まきと収穫","第九","糸を紡ぐグレートヒェン","美しき水車小屋の娘","美しく青きドナウ","芸術家の生活","荘厳ミサ曲","菩提樹","観光列車","辻音楽師","運命","道しるべ","郵便馬車","雨の念仏","風見鶏","高地ドイツ語文法批判辞典","鬼火","魔弾の射手","魔王","魔笛","鱒","鴉"]);
+  const workRE = /『[^『』\n]{1,80}』/gu;
+  const skip='h1,h2,h3,h4,h5,h6,summary,[role="heading"],nav,script,style,code,pre,svg,textarea,time,a,button,input,select,option,figure,table,.tip-text,.nb-sources,.nb-ref,.nb-time,.nb-person,.person,.nb-date,.nb-place,.nb-work,.nb-term,.nb-organization,.nb-quantity,[data-person],[data-nb-no-color]';
+  const block='p,li,td,th,dd,dt,div,section,article,blockquote';
+  const katakana=/[ァ-ヺー]/u;
+  const latin=/[A-Za-z0-9_]/;
+  function boundary(text, match) {
+    const start=match.index,end=start+match[0].length;
+    const s=match[0],prev=text[start-1]||'',next=text[end]||'';
+    if(/^[A-Za-z0-9]/.test(s)&&latin.test(prev))return false;
+    if(/[A-Za-z0-9]$/.test(s)&&latin.test(next))return false;
+    if(katakana.test(s[0])&&katakana.test(prev))return false;
+    if(katakana.test(s[s.length-1])&&katakana.test(next))return false;
+    return true;
+  }
+  for (const root of document.querySelectorAll('article.post .post-content')) {
+    for(const el of root.querySelectorAll('details:not(.nb-sources)')) {
+      const summary=el.querySelector(':scope > summary');
+      if (!summary) continue;
+      if(/^(?:注意事項|注意点|ご注意|注意|例外|但し書き|留意点)(?:[：:、。]|$)/.test(summary.textContent.trim())) el.classList.add('nb-caution');
+    }
+    const seenTerms=new Set(), seenQuantities=new Set();
+    for (const tip of root.querySelectorAll('.term-tip:not(.nb-place):not(.nb-person):not(.nb-date)')) {
+      if(tip.closest('a,button,.nb-sources,[data-nb-no-color]'))continue;
+      const word=[...tip.childNodes].filter(n=>!(n.nodeType===1&&n.matches('.tip-text'))).map(n=>n.textContent).join('').trim();
+      if(organizations.includes(word))tip.classList.add('nb-organization');
+      else if(word) {if(technical.includes(word))tip.classList.add('nb-term'); seenTerms.add(word);}
+    }
+    // Block groups preserve inline formatting (e.g. 『<strong>作品名</strong>』).
+    // Skipped elements break groups, so titles never accidentally absorb links or tips.
+    const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);
+    const groups=[]; let current=null;
+    while(walker.nextNode()){
+      const n=walker.currentNode,p=n.parentElement;
+      if(!p||p.closest(skip) ) {if(n.data.trim())current=null;continue;}
+      if(p.closest('[style*="color:"]') && !p.closest('blockquote')){current=null;continue;}
+      const b=p.closest(block)||root;
+      if(!current||current.block!==b){current={block:b,text:'',nodes:[]};groups.push(current);}
+      current.nodes.push({node:n,offset:current.text.length});current.text+=n.data;
+    }
+    for(const g of groups){
+      const ranges=[];
+      const add=(m,cls)=>{
+        const start=m.index,end=start+m[0].length;
+        if(ranges.some(r=>start<r.end&&end>r.start))return false;
+        ranges.push({start,end,cls});return true;
+      };
+      // Avoid marking quoted speech as works, and preserve the quotation itself.
+      if(!g.block.closest('blockquote,.nb-quotation,.nb-reflection'))for(const m of g.text.matchAll(workRE)){
+        if(knownWorks.has(m[0].slice(1,-1)))add(m,'nb-work');
+      }
+      for(const m of g.text.matchAll(orgRE))if(boundary(g.text,m))add(m,'nb-organization');
+      for(const m of g.text.matchAll(qtyRE)){
+        const prev=g.text[m.index-1]||'', next=g.text[m.index+m[0].length]||'';
+        if(/[\d第.,月]/.test(prev)||/^[目号]/.test(next))continue;
+        if(seenQuantities.has(m[0]))continue;
+        if(add(m,'nb-quantity'))seenQuantities.add(m[0]);
+      }
+      for(const m of g.text.matchAll(termRE))if(!seenTerms.has(m[0])&&boundary(g.text,m)&&add(m,'nb-term'))seenTerms.add(m[0]);
+      for(const item of g.nodes){
+        const n=item.node, start=item.offset,end=start+n.data.length;
+        const rs=ranges.filter(r=>r.start<end&&r.end>start).sort((a,b)=>a.start-b.start);
+        if(!rs.length)continue;
+        const f=document.createDocumentFragment();let p=0;
+        for(const r of rs){
+          const a=Math.max(r.start-start,0),b=Math.min(r.end-start,n.data.length);
+          if(p<a)f.append(n.data.slice(p,a));
+          const s=document.createElement('span');s.className=r.cls;s.textContent=n.data.slice(a,b);f.append(s);p=b;
+        }
+        if(p<n.data.length)f.append(n.data.slice(p));n.replaceWith(f);
+      }
+    }
+  }
+})();
+</script>

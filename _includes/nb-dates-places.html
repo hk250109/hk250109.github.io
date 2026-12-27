@@ -14,7 +14,8 @@
     const nodes = [];
     while (walker.nextNode()) nodes.push(walker.currentNode);
     for (const node of nodes) {
-      if (node.parentElement.closest('h1,h2,h3,h4,h5,h6,summary,[role="heading"],nav,script,style,code,pre,svg,textarea,time,.nb-time,.nb-person,.person,.nb-date,.nb-place')) continue;
+      if (node.parentElement.closest('h1,h2,h3,h4,h5,h6,summary,[role="heading"],nav,script,style,code,pre,svg,textarea,time,.nb-time,.nb-person,.person,.nb-date,.nb-place,[data-nb-no-color]')) continue;
+      if (!node.parentElement.closest('.tip-text') && node.parentElement.closest('.nb-work,.nb-term,.nb-organization,.nb-quantity')) continue;
       const text = node.data;
       let end = 0;
       const fragment = document.createDocumentFragment();

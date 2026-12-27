@@ -644,6 +644,7 @@
     </div>
   </footer>
 
+{% if page.layout == 'post' %}{% include nb-semantic-colors.html %}{% endif %}
 {% if page.layout == 'post' or page.url == '/beethoven/' %}{% include nb-dates-places.html %}{% endif %}
 </body>
 </html>
