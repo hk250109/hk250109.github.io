@@ -1,0 +1,149 @@
+---
+layout: post
+title: 泡がすぐ消えるビールは失敗なのか。フィンランドのサハティを知って
+description: サハティの泡持ちを実測した論文を基に、炭酸とタンパク質、ホップ、発酵によって変わるビールの泡を知る。
+excerpt: サハティの泡持ちを実測した論文を基に、炭酸とタンパク質、ホップ、発酵によって変わるビールの泡を知る。
+date: 2027-01-22 10:00:00 +0900
+published: true
+permalink: /beer/sahti-foam/
+categories:
+- エッセイ
+tags:
+- ビール
+- フィンランド
+- サハティ
+- 醸造
+magazines:
+- beer
+---
+<style>
+.post-content .nb-beer .beer-photo{margin:1.35em auto;max-width:570px;text-align:center;}
+.post-content .nb-beer .beer-photo img{display:block;width:100%;max-width:100%;height:auto;margin:auto;border:1px solid #d0c2a8;border-radius:4px}
+.post-content .nb-beer .beer-photo figcaption{font-weight:400;text-align:left;font-size:.84em;line-height:1.65;margin:.6em 0;color:#554a3d}
+.post-content .nb-beer .beer-photo .photo-credit{display:block;color:#61584a;font-size:.89em;margin-top:.3em;overflow-wrap:anywhere}
+.nb-beer .beer-visual .scientific-diagram{display:block;width:100%;max-width:420px;margin:0 auto .65em;height:auto}
+.post-content .nb-beer .beer-visual{margin:1.45rem 0 1.55rem;border:1px solid #b5a38e;background:#f8f3ea;border-radius:6px;padding:1rem;color:#383838}
+.nb-beer .beer-visual figcaption{font-weight:700;font-size:1.03em;color:#332d24;margin-bottom:.8em}
+.nb-beer .beer-visual .mini{display:block;font-size:.84em;color:#5c5145;line-height:1.65;margin-top:.7em}
+.nb-beer .beer-visual .stack{display:grid;gap:.5rem}
+.nb-beer .beer-visual .layer{padding:.6rem .8rem;border:1px solid #d0c2a8;background:#fffdf8;min-width:0;line-height:1.6}
+.nb-beer .beer-visual .layer b{color:#765100;display:block;font-size:.9em}
+.nb-beer .beer-visual .layer.branch{border-left:5px solid #71815b;background:#f5f5e8}
+.nb-beer .beer-visual .layer.straw{border-left:5px solid #c9a367;background:#fff8e8}
+.nb-beer .beer-visual .layer.liquid{border-left:5px solid #bb7a22;background:#fff9e8}
+.nb-beer .beer-visual .down{text-align:center;color:#87634f;line-height:1;font-weight:bold;font-size:1.05em}
+.nb-beer .beer-visual .cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem}
+.nb-beer .beer-visual .card{border:1px solid #d0c2a8;background:#fffdf8;padding:.75rem;min-width:0;line-height:1.6}
+.nb-beer .beer-visual .card b{display:block;color:#765100;font-size:.9em}
+.nb-beer .beer-visual .card strong.metric{display:block;font-size:1.6em;line-height:1.45;color:#6c4021!important}
+.nb-beer .beer-visual .bar{margin:.45rem 0;background:#e3d9cc;height:12px;border-radius:3px;overflow:hidden}
+.nb-beer .beer-visual .bar span{display:block;height:100%;background:#946c38}
+.nb-beer .beer-visual .bar-note{font-size:.84em;color:#5c5145}
+.nb-beer .beer-visual table{font-size:.91em;table-layout:fixed;width:100%;background:#fffdf8;margin:.45em 0;overflow-wrap:anywhere}
+.nb-beer .beer-visual th{background:#e9dfcd;color:#453729}
+.nb-beer .beer-visual td,.nb-beer .beer-visual th{border-color:#cdbda8;padding:.5em .6em}
+.nb-beer .beer-visual .timeline{list-style:none;display:grid;gap:.45rem;margin:.5em 0;padding:0}
+.nb-beer .beer-visual .timeline li{display:grid;grid-template-columns:6.4em minmax(0,1fr);gap:.7rem;padding:.55em .65em;background:#fffdf8;border-left:3px solid #b5946e;line-height:1.65}
+.nb-beer .beer-visual .timeline b{font-size:.85em;color:#765100}
+.nb-beer .beer-visual .timeline span{min-width:0}
+.nb-beer .beer-visual .timeline li.key{background:#fff5e2;border-color:#87634f}
+.post-content .nb-beer .nb-detail{border:1px solid #b5a38e;background:#f8f3ea;border-left:3px solid #87634f;border-radius:5px;margin:1.35em 0;padding:0 .8em}
+.post-content .nb-beer .nb-detail summary{font-weight:700;cursor:pointer;padding:.65em 0;color:#43382b}
+.post-content .nb-beer .nb-detail[open] summary{border-bottom:1px solid #cdbca6}
+.post-content .nb-beer .nb-detail p{margin:.8em 0;line-height:1.8}
+.post-content .nb-beer .nb-sources{border:1px solid #b5a38e;background:#f8f3ea;border-left:3px solid #87634f}
+.post-content .nb-beer p{overflow-wrap:anywhere}
+.post-content .nb-beer .beer-note{margin:.7em 0;font-size:.88em;line-height:1.7;color:#554a3d}
+@media(max-width:450px){.nb-beer .beer-visual{padding:.72rem!important}.nb-beer .beer-visual .cards{grid-template-columns:1fr}.nb-beer .beer-visual .timeline li{grid-template-columns:1fr;gap:.15rem}.nb-beer .beer-visual table{font-size:.85em}.nb-beer .beer-visual td,.nb-beer .beer-visual th{padding:.4em .35em}}
+
+/* Editorial illustrations: no decorated panels; use typographic hierarchy and rules. */
+.post-content .nb-beer .beer-visual{margin:2.1rem 0;border:0;border-top:1.5px solid #484b43;border-bottom:1px solid #b9b9ae;background:#fff;border-radius:0;padding:.8rem 0 1rem;color:#292c28}
+.post-content .nb-beer .beer-visual figcaption{font-size:1.02em;margin:0 0 1rem;color:#292c28;letter-spacing:.02em}
+.post-content .nb-beer .beer-visual .mini{color:#66665f;font-size:.82em;margin:.75rem 0 0;line-height:1.65}
+.nb-beer .beer-visual .scientific-diagram{max-width:580px;margin:.7rem auto 1rem}
+.post-content .nb-beer .beer-photo img{border:0;border-radius:0}
+.post-content .nb-beer .beer-photo figcaption{color:#626259;border-bottom:1px solid #dddcd4;padding-bottom:.6rem}
+.nb-beer .beer-visual .edit-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem 1.4rem}
+.nb-beer .beer-visual .edit-steps li{border-top:1px solid #b6b8aa;padding:.55rem 0;line-height:1.6}
+.nb-beer .beer-visual .edit-steps .num{display:block;color:#66715b;font:600 1em Georgia,serif;letter-spacing:.08em}
+.nb-beer .beer-visual .edit-steps b{color:#292c28;display:block;margin:.15rem 0}
+.nb-beer .beer-visual .edit-steps .focus{border-top:3px solid #446950}
+.nb-beer .beer-visual .edit-steps .focus b{color:#446950}
+.nb-beer .beer-visual .chart{max-width:580px;margin:.6rem auto}
+.nb-beer .beer-visual .chart-row{margin:0 0 .9rem}
+.nb-beer .beer-visual .chart-label{display:flex;justify-content:space-between;gap:.5rem;align-items:baseline;font-size:.88em}
+.nb-beer .beer-visual .chart-label strong{font-weight:700;color:#30342e}
+.nb-beer .beer-visual .track{height:19px;border-left:1px solid #3f443b;background:repeating-linear-gradient(to right,#e2e2d9 0,#e2e2d9 1px,transparent 1px,transparent 25%);border-right:1px solid #d6d7ce;position:relative}
+.nb-beer .beer-visual .track span{height:100%;display:block;background:#466b56}
+.nb-beer .beer-visual .track .compare{background:#87959e}
+.nb-beer .beer-visual .axis{border-top:1px solid #9e9f97;display:flex;justify-content:space-between;font-size:.77em;color:#555b53;padding-top:.28em}
+.nb-beer .beer-visual .editorial-table{border-collapse:collapse;background:white;font-size:.89em;table-layout:auto}
+.nb-beer .beer-visual .editorial-table td,.nb-beer .beer-visual .editorial-table th{border:0;border-bottom:1px solid #d2d4c9;background:#fff;text-align:left;color:#292c28;padding:.55em .2em}
+.nb-beer .beer-visual .editorial-table thead th{background:#fff;border-bottom:1.5px solid #61665c}
+.nb-beer .beer-visual .editorial-table{width:100%;table-layout:fixed}.nb-beer .beer-visual .editorial-table th:first-child{width:56%}.nb-beer .beer-visual .editorial-table td:last-child,.nb-beer .beer-visual .editorial-table th:last-child{text-align:right;white-space:nowrap;padding-left:.35em}
+@media(max-width:450px){.post-content .nb-beer .beer-visual{padding:.7rem 0!important}.nb-beer .beer-visual .scientific-diagram{margin:.35rem auto}.nb-beer .beer-visual .edit-steps{gap:.6rem .8rem}.nb-beer .beer-visual .edit-steps li{font-size:.87em}}
+
+.post-content .nb-beer>p{margin:.9em 0 1.05em;line-height:1.85}
+.post-content .nb-beer>h2{margin-top:2.15em;margin-bottom:.85em}
+.post-content .nb-beer>ol{margin:1em 0 1.2em;padding-left:1.6em}
+.post-content .nb-beer>ol li{margin:.4em 0;line-height:1.75}
+.post-content .nb-beer .nb-detail p{line-height:1.8;margin:.75em 0}
+.post-content .nb-beer .beer-photo figcaption{line-height:1.65}
+.post-content .nb-beer strong.nb-person{color:#941b32}
+@media(max-width:450px){.post-content .nb-beer>p{margin:.85em 0 1em;line-height:1.85}.post-content .nb-beer>h2{margin-top:1.85em}}
+
+/* Illustrated narrative style: warm editorial palette, no card frames. */
+.post-content .nb-beer .beer-visual{border-top:2px solid #bc965d;border-bottom:1px solid #dfd4c2;background:linear-gradient(180deg,#fbf8f2 0,#fff 100%);padding:.95rem .65rem 1rem;border-radius:0}
+.post-content .nb-beer .beer-visual figcaption{font-size:1.04em;color:#5e482e;margin-bottom:1rem;letter-spacing:0}
+.post-content .nb-beer .beer-visual .mini{color:#656158;line-height:1.6;font-size:.83em}
+.nb-beer .beer-visual .edit-steps{gap:1rem 1.35rem}
+.nb-beer .beer-visual .edit-steps li{border-top:1px solid #d9cbb8}
+.nb-beer .beer-visual .edit-steps .num{color:#996f3e;font-size:1.16em;font-weight:700;font-family:inherit}
+.nb-beer .beer-visual .edit-steps .focus{border-top:3px solid #8a9a6d}
+.nb-beer .beer-visual .edit-steps .focus b{color:#516342}
+.nb-beer .beer-visual .chart-label strong{color:#694b2b;font-size:1.06em}
+.nb-beer .beer-visual .track{height:23px;background:repeating-linear-gradient(to right,#e4ddcd 0,#e4ddcd 1px,transparent 1px,transparent 25%)}
+.nb-beer .beer-visual .track span{background:#aa7b42}
+.nb-beer .beer-visual .track .compare{background:#8a9d88}
+.nb-beer .beer-visual .chart-row{margin-bottom:1.15rem}
+.nb-beer .beer-visual .axis{border-color:#baad98}
+.nb-beer .beer-visual .editorial-table{background:transparent}
+.nb-beer .beer-visual .editorial-table td,.nb-beer .beer-visual .editorial-table th{background:transparent;border-bottom-color:#dfd4c2}
+.nb-beer .beer-visual .editorial-table thead th{background:transparent;border-bottom-color:#b4a387;font-weight:700;color:#5e482e}
+.nb-beer .beer-visual .money-table tbody tr:last-child td{background:#f8f0df}
+.nb-beer .beer-visual .money-table tbody tr:last-child td:last-child{font-weight:700;color:#765127}
+.nb-beer .beer-visual .editorial-table .money-return{font-weight:700;color:#765127}
+@media(max-width:450px){.post-content .nb-beer .beer-visual{padding:.8rem .35rem!important}.nb-beer .beer-visual .edit-steps{gap:.8rem .7rem}}
+</style>
+<div class="nb-beer">
+
+<p>こんにちは、<strong class="nb-person">さかた</strong>です！</p>
+<p>ビールをグラスに注ぐと、液面に泡の層ができますよね。<span class="term-tip" aria-describedby="tip-foam">泡持ち<span class="tip-text" id="tip-foam">ビールを注いだ後、泡がどの程度長く保たれるかという性質です。</span></span>のよさも、ビールの品質を考える上で大切な要素の一つです。</p>
+<p>しかし、<span class="term-tip nb-place" aria-describedby="tip-berlin">ベルリン<span class="tip-text" id="tip-berlin">ドイツの首都。国の北東部にあります。</span></span>工科大学のビール醸造の授業で知った、<span class="term-tip nb-place" aria-describedby="tip-finland">フィンランド<span class="tip-text" id="tip-finland">北ヨーロッパの国です。西にスウェーデン、北にノルウェーがあります。</span></span>の<span class="term-tip" aria-describedby="tip-sahti">サハティ（Sahti）<span class="tip-text" id="tip-sahti">フィンランドの農家が受け継いできた伝統的なビール。麦芽を原料にしています。</span></span>というビールには、<strong>泡がほとんど残らないという特徴</strong>があります。</p>
+<p>なぜサハティは、ほかのビールほど泡が長持ちしないのでしょうか。</p>
+<h2>ビールの泡を、時間で比べてみる</h2>
+<p><mark class="nb-date">2015年</mark>に発表された研究では、フィンランドの農家が造ったサハティ12点を、市販のサハティ1点と、<span class="term-tip" aria-describedby="tip-lager">ラガー<span class="tip-text" id="tip-lager">一般に低めの温度で発酵させるタイプのビールで、日本でも広く飲まれています。</span></span>や小麦ビール、<span class="term-tip" aria-describedby="tip-porter">ポーター<span class="tip-text" id="tip-porter">ロンドンに起源を持つ、色の濃いビールのスタイル。</span></span>など6点の市販ビールと比較しました。</p>
+<p>実験では、泡を測定する専用の装置（NIBEM）を使い、<strong>泡の表面が3cm下がるまでにどれくらい時間がかかるか</strong>を調べています。</p>
+<p><strong>農家のサハティは泡がほぼ瞬時に崩れ、サハティ以外の市販ビールでは泡の高さが3cm下がるのに約4分以上かかりました。</strong><sup class="nb-ref" id="r1"><a href="#s1" aria-label="参考資料1">1</a></sup></p>
+<figure class="beer-visual"><figcaption>泡が3cm下がるまで、何分かかる？</figcaption><svg class="scientific-diagram" viewBox="0 0 320 155" role="img" aria-label="測定開始から泡の表面が3cm下がるまでの時間を測定する。" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="bubble" width="9" height="8" patternUnits="userSpaceOnUse"><circle cx="3" cy="4" r="2" stroke="#d4b984" stroke-width=".55" fill="none"/><circle cx="8" cy="7" r="1.3" stroke="#aaa895" stroke-width=".45" fill="none"/></pattern></defs><g fill="none" stroke="#9b8b72" stroke-width="1.3"><path d="M26 28L34 128H108L116 28M176 28L184 128H258L266 28"/></g><path d="M32 92H110L108 127H35Z M182 92H260L258 127H185Z" fill="#d19a4d"/><path d="M27 37H115L110 92H32Z M180 69H263L260 92H182Z" fill="#fff5d9"/><path d="M27 37H115L110 92H32Z M180 69H263L260 92H182Z" fill="url(#bubble)"/><path d="M115 37H293M263 69H293" stroke="#70776c" stroke-dasharray="3 3" stroke-width=".9"/><path d="M289 37V69M285 37H293M285 69H293" stroke="#456c56" stroke-width="1.6"/><g fill="#343b32" font-size="12" text-anchor="middle"><text x="71" y="146">測定開始</text><text x="221" y="146">3cm下がった時</text><text x="278" y="57" text-anchor="end" fill="#456c56" font-weight="700">3cm</text></g></svg><table class="editorial-table"><thead><tr><th>試料</th><th>泡が3cm下がるまで</th></tr></thead><tbody><tr><td>農家のサハティ（12）</td><td>ほぼ瞬時</td></tr><tr><td>市販サハティ（1）</td><td>1分未満</td></tr><tr><td>比較用市販ビール（6）</td><td>約4分〜5分超</td></tr></tbody></table><small class="mini">農家のサハティは泡がすぐに崩れ、時間を測れませんでした。Ekbergほか（2015）の結果。グラスの絵は測り方を示しています。</small></figure>
+<h2>泡ができることと、泡が残ること</h2>
+<p>ビールの泡持ちを考える時、まず、<strong>泡を作ることと、その泡が残ることは別の問題である</strong>ことを押さえておきたいです。</p>
+<p>液体に溶けた二酸化炭素が気体になると泡ができます。できた気泡を包む薄い液体の膜を、<strong>麦由来のタンパク質や<span class="term-tip" aria-describedby="tip-hop">ホップ<span class="tip-text" id="tip-hop">ビールの苦みと香りに用いる植物。泡を安定させる成分も含みます。</span></span>の苦み成分が安定させます。</strong></p>
+<h2>サハティで泡が消えやすい理由</h2>
+<p>授業では<span class="term-tip" aria-describedby="tip-malt">モルト（麦芽）<span class="tip-text" id="tip-malt">麦を発芽させて乾燥したもの。デンプンを糖に変える酵素を含みます。</span></span>の違いにも注目しました。先ほどの研究で用いられたサハティでは、主に大麦の麦芽が使われ、ライ麦の麦芽を約1割混ぜることが一般的でした。大麦とライ麦ではタンパク質などの成分が異なるので、麦の違いも泡持ちを考えるきっかけになります。</p>
+<p><strong>しかし、使用する麦だけで泡持ちが決まるわけではありません。</strong> 先ほどの研究では、炭酸の量やホップの使用量、麦から糖を取り出した液体（<span class="term-tip" aria-describedby="tip-wort">麦汁<span class="tip-text" id="tip-wort">麦芽などから糖や成分を溶かし出した液体。酵母が発酵する前の液です。</span></span>）を煮る工程がないこと、<span class="term-tip" aria-describedby="tip-yeast">酵母<span class="tip-text" id="tip-yeast">糖を利用してアルコールと二酸化炭素を作る微生物です。</span></span>の働きなどが重なっている可能性を指摘しています。</p>
+<ol><li>二酸化炭素が少ないと泡が立ちにくい。</li><li>ホップが少ないと、泡の膜を安定させる成分も少ない。</li><li>麦汁を煮沸しないため、加熱によって泡を安定させるタンパク質の働きが強まらない可能性がある。</li><li>酵母に負担がかかると、泡を支えるタンパク質を分解する酵素が出やすくなる可能性がある。</li></ol><p class="beer-note">研究者が示した可能性で、各要因の影響を個別に測定した実験ではありません。</p>
+<details class="nb-detail"><summary>もう少し詳しく：タンパク質と泡持ち</summary><p>麦由来のタンパク質の一つに、LTP1というものがあります。麦汁を加熱するとその構造が変わり、泡の安定に働きやすくなると考えられています。</p><p>一方、酵母から放出されるプロテイナーゼAというタンパク質分解酵素は、泡を支えるタンパク質を分解する可能性があります。研究者は、煮沸をしない製法や酵母にかかる負担が泡持ちに関係しているのではないかと考察しています。授業では、とりわけ酵母にかかる負担と、酵母の細胞が壊れて内部の成分が外へ出る<span class="term-tip" aria-describedby="tip-autolysis">自己分解（オートリシス）<span class="tip-text" id="tip-autolysis">細胞内の酵素などにより、細胞の成分が分解される現象。</span></span>が注目されました。酵母を再利用しないサハティでは、酵母の状態が泡に表れている可能性があるという指摘です。</p>
+<p>また、調査したサハティのうち、泡持ちを測定できた唯一の試料は、ホップを使った市販のサハティでした。ただし、ホップを使ったことだけが原因とは断定できません。<sup class="nb-ref" id="r2"><a href="#s2" aria-label="参考資料2">2</a></sup></p></details>
+<details class="nb-detail"><summary>同じ原料でも、造り方を変えると泡持ちは変わる？</summary><p>サハティとは別の醸造研究で、麦のデンプンを糖に変える工程の温度や時間を変える実験が行われました。泡の高さが3cm下がるまでの時間をこちらも測定すると、次のような結果になりました。</p>
+<figure class="beer-visual"><figcaption>造り方を変えると、泡の残る時間も変わる</figcaption><div class="chart"><div class="chart-row"><div class="chart-label"><span>従来の工程</span><strong>191秒</strong></div><div class="track"><span class="compare" style="width:63.66666666666667%"></span></div></div><div class="chart-row"><div class="chart-label"><span>新しい工程</span><strong>265秒</strong></div><div class="track"><span class="" style="width:88.33333333333333%"></span></div></div><div class="axis"><span>0</span><span>75</span><span>150</span><span>225</span><span>300秒</span></div></div><small class="mini">平均値：191±7秒、265±8秒（NIBEM、30mm低下、炭酸量を約2.5 volに調整）。Parés Viaderほか（2021）表4、§4.2。</small></figure>
+<p>糖やアルコールの量には大きな違いがないまま、泡持ちが変わっています。研究者は、タンパク質を分解する酵素が働く条件の違いが関係している可能性を考えていますが、この説明を別に実証したわけではありません。<sup class="nb-ref" id="r3"><a href="#s3" aria-label="参考資料3">3</a></sup></p></details>
+<p><strong>サハティの泡がすぐ消えるのは失敗とは限りません。伝統的な醸造方法そのものが、泡を残りにくくしている可能性もあるのです。</strong> いつも何気なく見ている泡にも、麦やホップ、酵母など、ビールを造る工夫が表れているのですね。</p><details class="nb-sources" id="beer-sources"><summary>参考資料</summary><ol>
+<li id="s1"><a href="https://doi.org/10.1002/jib.246">Ekbergほか（2015年）Physicochemical characterization of sahti, 図4</a>。NIBEM法による泡の高さ30mm低下までの時間と比較試料。講義資料：Brian Gibson, Farmhouse ales and brewing yeasts（250107 Farmhouse ale and brewing yeasts lecture.pdf、PDF pp.16–19）。<a class="return" href="#r1">本文へ戻る</a></li>
+<li id="s2"><a href="https://onlinelibrary.wiley.com/doi/full/10.1002/jib.246">同論文 Discussion（泡の安定性に関する考察）</a>。低炭酸、ホップ、麦汁の煮沸、LTP1、プロテイナーゼA、高濃度発酵の複合的可能性。講義資料同 p.19 は酵母のストレスと自己分解に着目。<a class="return" href="#r2">本文へ戻る</a></li>
+<li id="s3"><a href="https://doi.org/10.3390/beverages7010013">Parés Viaderほか（2021年）Optimization of Beer Brewing by Monitoring α-Amylase and β-Amylase Activities during Mashing</a>。表4、§4.2。授業資料 Pagenstecher博士論文収録 Paper IV（PDF pp.123、128–129）。<a class="return" href="#r3">本文へ戻る</a></li>
+</ol></details>
+</div>
+<script>
+(function(){function show(hash){if(!/^#[sr][0-9]+$/.test(hash))return;const node=document.getElementById(hash.slice(1));if(node){for(let a=node.parentElement;a;a=a.parentElement){if(a.tagName==='DETAILS')a.open=true}}}document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a)show(a.getAttribute('href'))});window.addEventListener('hashchange',()=>show(location.hash));show(location.hash);})();
+</script>
