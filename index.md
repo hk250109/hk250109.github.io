@@ -94,6 +94,47 @@ description: "クラシック音楽やビールを入り口に、作品を聴い
     letter-spacing: 0.12em;
   }
 
+  /* 初めて訪れた読者が、自分の関心から選べる三つの入口 */
+  .first-reads {
+    padding: 18px 0 16px;
+    border-bottom: 1px solid #e5e5e5;
+  }
+  .first-reads h2 {
+    margin: 0 0 10px;
+    color: #242424;
+    font-size: 1.04rem;
+    font-weight: 600;
+    line-height: 1.5;
+  }
+  .first-reads ul {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0 1.2rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .first-reads li { min-width: 0; line-height: 1.55; }
+  .first-reads-genre { display: block; color: #555; font: 500 .78rem/1.55 sans-serif; }
+  .first-reads a {
+    display: inline-block;
+    padding: 3px 0;
+    color: #693944;
+    font-size: .94rem;
+    text-decoration: underline;
+    text-underline-offset: .2em;
+    overflow-wrap: anywhere;
+  }
+  .first-reads a:hover { color: #382128; }
+  .first-reads a:focus-visible { outline: 2px solid #693944; outline-offset: 3px; }
+  @media screen and (max-width: 600px) {
+    .first-reads { padding: 14px 0; }
+    .first-reads h2 { margin-bottom: 5px; }
+    .first-reads ul { grid-template-columns: 1fr; gap: .2rem; }
+    .first-reads li { display: grid; grid-template-columns: 5.6em minmax(0, 1fr); gap: .35rem; align-items: baseline; }
+    .first-reads a { padding: 5px 0; }
+  }
+
   /* 特集と連載・ランダム記事 */
   .featured-article {
     padding: 20px 22px;
@@ -323,6 +364,15 @@ description: "クラシック音楽やビールを入り口に、作品を聴い
     </div>
 
   </section>
+
+  <nav class="first-reads" aria-labelledby="first-reads-title">
+    <h2 id="first-reads-title">はじめての方へ</h2>
+    <ul>
+      <li><span class="first-reads-genre">クラシック</span><a href="{% post_url 2026-12-25-beethoven-01 %}">ベートーヴェンの恋文を、曜日から読み解く</a></li>
+      <li><span class="first-reads-genre">ビール</span><a href="{% post_url 2026-12-20-diary17 %}">チェコで飲んだブドヴァル。麦の甘みを日本でも</a></li>
+      <li><span class="first-reads-genre">暮らしと社会</span><a href="{% post_url 2026-12-21-young-carers %}">祖母を介護した年月は、履歴書にどう書く？</a></li>
+    </ul>
+  </nav>
 
   <!-- 公開済みの記事から一つだけ選ぶ -->
   {% assign nb_pool = '' | split: '' %}
