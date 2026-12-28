@@ -26,6 +26,14 @@ layout: default
     
   </div>
 
+  {% include nb-cover-info.html entry=page %}
+  {% if nb_cover != '' %}
+  <figure class="nb-article-cover">
+    <img src="{{ nb_cover | relative_url }}" alt="{{ nb_cover_alt | escape }}" fetchpriority="high" decoding="async">
+    {% if nb_cover_caption %}<figcaption>{{ nb_cover_caption | escape }}</figcaption>{% endif %}
+    {% if nb_cover_source %}<details><summary>写真の出典</summary><p><a href="{{ nb_cover_source | escape }}">{{ nb_cover_credit | escape }}</a>{% if nb_cover_license %} ／ <a href="{{ nb_cover_license | escape }}">ライセンス</a>{% endif %}</p></details>{% endif %}
+  </figure>
+  {% endif %}
   <div class="post-content">
     
 <style>
@@ -170,13 +178,19 @@ layout: default
   <a href="https://www.facebook.com/sharer/sharer.php?u={{ page.url | absolute_url }}" target="_blank" rel="nofollow" style="background: #3b5998; color: #fff; padding: 10px 20px; text-decoration: none; border-radius: 5px; font-weight: bold;">Facebook</a>
 </div>
 
-<div id="disqus_thread"></div>
-<script>
-    (function() {
-    var d = document, s = d.createElement('script');
-    s.src = 'https://hk250109.disqus.com/embed.js';
-    s.setAttribute('data-timestamp', +new Date());
-    (d.head || d.body).appendChild(s);
-    })();
-</script>
-<noscript>Please enable JavaScript to view the <a href="https://disqus.com/?ref_noscript">comments powered by Disqus.</a></noscript>
+<section class="nb-response" aria-labelledby="nb-response-title">
+  <h2 id="nb-response-title">読んでみて、どうでしたか？</h2>
+  <div class="nb-reactions" data-article="{{ page.url | relative_url | escape }}">
+    <button type="button" data-reaction="interesting" aria-pressed="false">おもしろかった</button>
+    <button type="button" data-reaction="new" aria-pressed="false">初めて知った</button>
+  </div>
+  <p id="nb-reaction-note">反応はこのブラウザーにだけ保存されます。サイト全体の集計には使われません。</p>
+  <details class="nb-comments" id="nb-comments">
+    <summary>感想を書く・コメントを読む</summary>
+    <p>コメントを表示するとDisqusに接続します。これまでのコメントもここから読めます。</p>
+    <button type="button" class="nb-load-comments">コメントを表示する</button>
+    <div id="disqus_thread"></div>
+    <p id="nb-disc-status" role="status" aria-live="polite"></p>
+    <noscript><p>コメントの表示にはJavaScriptが必要です。</p></noscript>
+  </details>
+</section>

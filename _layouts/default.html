@@ -567,22 +567,28 @@
       document.addEventListener("scroll",refresh,{passive:true,capture:true});
     });
   </script>
+<link rel="stylesheet" href="{{ '/assets/css/nb-reader.css' | relative_url }}">
+<script defer src="{{ '/assets/js/nb-reader.js' | relative_url }}"></script>
 </head>
 
 <body>
 
-  <!-- ヘッダー：ブログ名のみ -->
-  <header class="site-header">
-    {% if nb_path == '/' %}{% assign nb_site_heading = 'h1' %}{% else %}{% assign nb_site_heading = 'p' %}{% endif %}
-    <{{ nb_site_heading }} class="site-title">
-      <a href="{{ '/' | relative_url }}">
-        {{ site.title | default: site.github.repository_name }}
-      </a>
-    </{{ nb_site_heading }}>
-  </header>
+  {% if nb_path == '/' %}{% assign nb_site_heading = 'h1' %}{% else %}{% assign nb_site_heading = 'p' %}{% endif %}
+<header class="site-header nb-reader-header">
+  <div class="nb-shell nb-brand-row">
+    <{{ nb_site_heading }} class="site-title"><a class="nb-brand" href="{{ '/' | relative_url }}"><img src="{{ '/images/icon.jpg' | relative_url }}" alt="" width="40" height="40"><span>{{ site.title | default: site.github.repository_name }}<small lang="de">NEBENBUCH</small></span></a></{{ nb_site_heading }}>
+    <span class="nb-brand-sub"><span>クラシック音楽とビール、<br>暮らしをめぐる個人誌。</span><span class="nb-brand-short">クラシックとビールの<br>個人誌。</span></span>
+  </div>
+  <div class="nb-menubar"><nav class="nb-shell nb-menu" aria-label="主要メニュー">
+    <a href="{{ '/' | relative_url }}"{% if nb_path == '/' %} aria-current="page"{% endif %}>トップ</a>
+    <a href="{{ '/archive/' | relative_url }}"{% if page.url == '/archive/' %} aria-current="page"{% endif %}>記事一覧</a>
+    <a href="{{ '/series/' | relative_url }}"{% if page.url == '/series/' %} aria-current="page"{% endif %}>特集・連載</a>
+    <a class="nb-search-link" href="{{ '/archive/' | relative_url }}#nb-search"><span aria-hidden="true" class="nb-search-icon"></span>検索</a>
+  </nav></div>
+</header>
 
   <!-- 記事本文 -->
-  <main class="article-main">
+  <main class="article-main{% if nb_path == '/' or page.url == '/archive/' %} nb-wide{% endif %}">
     <section>
       {{ content }}
     </section>

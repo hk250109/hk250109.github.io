@@ -1,0 +1,18 @@
+{%- assign item = include.entry -%}
+{%- assign nb_group = 'エッセイ' -%}
+{%- if item.magazines contains 'beer' or item.tags contains 'ビール' -%}{%- assign nb_group = 'ビール' -%}
+{%- elsif item.tags contains 'ヤングケアラー' or item.tags contains 'ケア' or item.path contains '-social-' -%}{%- assign nb_group = '暮らしと社会' -%}
+{%- elsif item.magazines contains 'classical' or item.categories contains '音楽' or item.categories contains 'クラシック音楽' or item.categories contains 'music' or item.path contains '-schubert-' -%}{%- assign nb_group = 'クラシック' -%}
+{%- elsif item.magazines contains 'germany-diary' or item.path contains '-chopin-competition-' -%}{%- assign nb_group = '留学日記' -%}
+{%- endif -%}
+{% include nb-cover-info.html entry=item %}
+<li class="nb-reader-item" data-category="{{ nb_group }}" data-keywords="{{ item.title | append: ' ' | append: item.seo_title | append: ' ' | append: item.series | escape }}" data-tags="{{ item.tags | join: ' ' | escape }}">
+  <a class="nb-row" href="{{ item.url | relative_url }}">
+    {% if nb_cover != '' %}<img class="nb-thumb{% if nb_cover_source %} nb-thumb-credit{% endif %}" src="{{ nb_cover | relative_url }}" alt="" width="116" height="79" loading="lazy" decoding="async">{% endif %}
+    <div class="nb-row-copy">
+      <div class="nb-row-meta"><span class="nb-cat" data-group="{{ nb_group }}">{{ nb_group }}</span><time datetime="{{ item.date | date_to_xmlschema }}">{{ item.date | date: "%Y.%m.%d" }}</time></div>
+      <h3>{% include nb-reader-title.html entry=item %}</h3>
+      <p>{{ item.description | default: item.excerpt | strip_html | normalize_whitespace | truncate: 155 | escape_once }}</p>
+    </div><span class="nb-edge" aria-hidden="true">›</span>
+  </a>
+</li>

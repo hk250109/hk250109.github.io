@@ -1,0 +1,16 @@
+{%- assign nb_cover = '' -%}
+{%- assign nb_cover_alt = '' -%}
+{%- assign nb_cover_caption = nil -%}
+{%- assign nb_cover_source = nil -%}
+{%- assign nb_cover_credit = nil -%}
+{%- assign nb_cover_license = nil -%}
+{%- assign nb_cover_file = include.entry.path | split: '/' | last -%}
+{%- assign nb_image = site.data.nb_covers[nb_cover_file] -%}
+{%- if nb_image -%}
+  {%- assign nb_cover = nb_image.src -%}
+  {%- assign nb_cover_alt = nb_image.alt -%}
+  {%- assign nb_cover_caption = nb_image.caption -%}
+  {%- assign nb_cover_source = nb_image.source -%}
+  {%- assign nb_cover_credit = nb_image.credit -%}
+  {%- assign nb_cover_license = nb_image.license -%}
+{%- endif -%}
