@@ -568,6 +568,7 @@
     });
   </script>
 <link rel="stylesheet" href="{{ '/assets/css/nb-reader.css' | relative_url }}">
+{% if page.url == '/series/' %}<link rel="stylesheet" href="{{ '/assets/css/nb-collections.css' | relative_url }}">{% endif %}
 <script defer src="{{ '/assets/js/nb-reader.js' | relative_url }}"></script>
 </head>
 
@@ -588,7 +589,7 @@
 </header>
 
   <!-- 記事本文 -->
-  <main class="article-main{% if nb_path == '/' or page.url == '/archive/' %} nb-wide{% endif %}">
+  <main class="article-main{% if nb_path == '/' or page.url == '/archive/' or page.url == '/series/' %} nb-wide{% endif %}">
     <section>
       {{ content }}
     </section>

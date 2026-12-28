@@ -1,0 +1,145 @@
+/* Collection landing page. Header, article body and analytics remain in the shared layout. */
+.nb-collections{--paper:#fffdf8;--ink:#262722;--wine:#723448;--rule:#d5cfc2;--muted:#5b5b53;--serif:"Hiragino Mincho ProN","Yu Mincho",YuMincho,"Noto Serif CJK JP","Noto Serif JP",Georgia,serif;--sans:"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,"Noto Sans CJK JP",sans-serif;font:16px/1.75 var(--sans);color:var(--ink);overflow-wrap:anywhere;max-width:none}
+.nb-collections *{box-sizing:border-box}
+.nb-collections :where(h1,h2,h3,p,figure,ol,ul){margin:0}
+.nb-collections h1,.nb-collections h2,.nb-collections h3{color:var(--ink)}
+.nb-collections a{color:var(--wine);text-decoration-thickness:1px;text-underline-offset:.22em}
+.nb-collections a:focus-visible,.nb-collections summary:focus-visible{outline:3px solid #216b8d;outline-offset:3px}
+.nb-collections img{max-width:100%;display:block;margin:0}
+.nb-collections .intro{margin-bottom:22px}
+.nb-collections .kicker,.nb-collections .badge{font:600 11px/1.4 var(--sans);letter-spacing:.12em;color:var(--wine)}
+.nb-collections .intro h1{font:700 clamp(30px,4vw,44px)/1.45 var(--serif);letter-spacing:.025em;margin:5px 0}
+.nb-collections .intro p{font-size:14px;color:var(--muted);line-height:1.7}
+.nb-collections .jump{display:flex;flex-wrap:wrap;gap:0 24px;border-block:1px solid var(--rule);padding:7px 0;margin-bottom:27px}
+.nb-collections .jump a{font-size:13px;font-weight:600;padding:5px 0;text-decoration:none;color:var(--wine);white-space:nowrap}
+.nb-collections .jump a:hover{text-decoration:underline}
+.nb-collections .heading{display:flex;align-items:baseline;justify-content:space-between;gap:10px;border-bottom:2px solid var(--ink);padding-bottom:8px;margin:0 0 13px}
+.nb-collections .heading h2{font:700 clamp(19px,2.5vw,27px)/1.5 var(--serif);letter-spacing:.015em}
+.nb-collections .heading span{font:italic 13px/1.4 Georgia,serif;color:var(--muted)}
+.nb-collections .feature-grid{display:grid;grid-template-columns:minmax(0,1.47fr) minmax(0,1fr);gap:18px;align-items:start}
+.nb-collections .feature-grid>*{min-width:0}
+.nb-collections .card{border:1px solid var(--rule);background:var(--paper);overflow:hidden}
+.nb-collections .beeth{background:#f6f1e7;--accent:#71394b}
+.nb-collections .cover-beeth{height:230px;display:grid;grid-template-columns:1.25fr 1fr;background:#e7deca;position:relative;overflow:hidden;border-bottom:1px solid #cfc4ad}
+.nb-collections .cover-beeth .letter{display:block;align-self:stretch;padding:14px 12px 14px 14px;overflow:hidden}
+.nb-collections .cover-beeth .letter img{width:100%;height:100%;object-fit:contain;object-position:center center;filter:drop-shadow(2px 3px 4px #725a3b28)}
+.nb-collections .cover-beeth .coverwords{align-self:center;padding:12px 17px 12px 0;color:#493e32;min-width:0}
+.nb-collections .cover-beeth .coverwords strong{font:italic 600 clamp(21px,3vw,37px)/1.15 Georgia,serif;display:block}
+.nb-collections .cover-beeth .coverwords span{font:500 11px/1.6 var(--sans);display:block;margin:10px 0 4px;color:#694e49}
+.nb-collections .cover-beeth .coverwords small{display:block;font:500 12px/1.45 Georgia,serif;letter-spacing:.12em}
+.nb-collections .cardbody{padding:19px 21px 18px}
+.nb-collections .title{font:700 clamp(22px,2.5vw,30px)/1.47 var(--serif);margin:8px 0 10px;letter-spacing:.005em;text-wrap:pretty}
+.nb-collections .cardbody p{font:400 14px/1.85 var(--sans);color:#4e4c44;margin:0 0 13px}
+.nb-collections .meta{display:flex;align-items:center;flex-wrap:wrap;gap:6px 12px;font:600 11px/1.5 var(--sans);color:var(--muted)}
+.nb-collections .meta .type{color:var(--accent,var(--wine));letter-spacing:.08em}
+.nb-collections .meta .count{border-left:3px solid var(--accent,var(--wine));padding-left:7px}
+.nb-collections .buttons{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin:13px 0 9px}
+.nb-collections .cta{min-height:39px;display:inline-flex;align-items:center;justify-content:center;padding:7px 13px;background:var(--accent,var(--wine));color:#fff!important;text-decoration:none!important;font-weight:600;font-size:13px;border:1px solid transparent}
+.nb-collections .cta:hover{filter:brightness(.89)}
+.nb-collections .subcta{font-size:13px;font-weight:650;display:inline-flex;min-height:38px;align-items:center;color:var(--accent,var(--wine))}
+.nb-collections .latest{border-top:1px solid var(--rule);padding-top:10px;margin:12px 0 0;font-size:13px;color:var(--muted)}
+.nb-collections .latest span{font-size:10px;font-weight:650;display:block;line-height:1.5;margin-bottom:4px}
+.nb-collections .latest a{color:var(--ink);text-decoration:underline}
+.nb-collections .mozart{--accent:#334c6b;background:#fffdf9}
+.nb-collections .cover-mozart{height:230px;background:#25374a;color:#f5ebd3;border-bottom:1px solid #354c64;display:flex;align-items:center;justify-content:center;text-align:center;position:relative;overflow:hidden}
+.nb-collections .playbill{width:calc(100% - 28px);height:calc(100% - 28px);border:1px solid #bba06d;display:flex;align-items:center;justify-content:center;flex-direction:column;position:relative;padding:12px}
+.nb-collections .playbill:before,.nb-collections .playbill:after{content:"";position:absolute;left:12px;right:12px;border-top:1px solid #94835e}
+.nb-collections .playbill:before{top:12px}
+.nb-collections .playbill:after{bottom:12px}
+.nb-collections .playbill small{font:500 10px/1.4 Georgia,serif;letter-spacing:.2em;color:#eddeb9}
+.nb-collections .playbill h3{font:italic 600 clamp(29px,3.1vw,39px)/1.12 Georgia,serif;margin:12px 0 8px;color:#fff6e5}
+.nb-collections .playbill .stamp{font-family:var(--serif);font-size:15px;color:#eddeb9;letter-spacing:.2em}
+.nb-collections .progress{display:flex;gap:4px;align-items:center;color:#334c6b;margin:0 0 9px;font-size:11px}
+.nb-collections .progress .segments{display:grid;grid-template-columns:repeat(9,1fr);max-width:110px;width:100%;gap:3px}
+.nb-collections .progress i{height:4px;background:#526c86;display:block}
+.nb-collections .disclosure{border-top:1px solid var(--rule);margin-top:14px;background:#f4efe5;color:var(--ink);padding:0 12px;min-width:0}
+.nb-collections .disclosure summary{font-size:13px;line-height:1.5;font-weight:650;color:var(--accent,var(--wine));padding:11px 0;cursor:pointer;min-height:42px}
+.nb-collections .disclosure[open] summary{border-bottom:1px solid var(--rule);margin-bottom:3px}
+.nb-collections .disclosure[open]{padding-bottom:9px}
+.nb-collections .story-list{list-style:none;padding:0}
+.nb-collections .story-list li{display:grid;grid-template-columns:minmax(2.4em,auto) minmax(0,1fr);align-items:start;gap:7px 11px;border-top:1px solid var(--rule);padding:10px 0}
+.nb-collections .story-list li:first-child{border:0}
+.nb-collections .story-list .ep{font:600 11px/1.65 var(--sans);color:var(--accent,var(--wine));white-space:nowrap;padding-top:2px}
+.nb-collections .story-list time{display:block;font:400 10px/1.5 var(--sans);color:var(--muted);margin-bottom:3px}
+.nb-collections .story-list a{font:650 13px/1.65 var(--sans);color:var(--ink)}
+.nb-collections section.group{margin-top:32px;scroll-margin-top:12px}
+.nb-collections .season{display:grid;grid-template-columns:minmax(0,0.93fr) minmax(0,1.15fr);border:1px solid var(--rule);background:#f4efe4;--accent:#684832}
+.nb-collections .seasonpic{position:relative;min-height:300px;overflow:hidden}
+.nb-collections .seasonpic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 46%}
+.nb-collections .seasonpic figcaption{position:absolute;bottom:0;left:0;background:#292724df;color:white;font-size:10px;padding:4px 8px}
+.nb-collections .season .cardbody{min-width:0}
+.nb-collections .season .story-list{margin-top:11px;border-top:1px solid var(--rule)}
+.nb-collections .mag-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}
+.nb-collections .magazine{--accent:#875820;background:var(--paper)}
+.nb-collections .magazine.travel{--accent:#485969}
+.nb-collections .magcover{height:165px;position:relative;overflow:hidden;background:#f3e8cc}
+.nb-collections .magcover img{width:100%;height:100%;object-fit:cover}
+.nb-collections .magcover.beerpic{display:grid;grid-template-columns:1fr 1fr;align-items:stretch}
+.nb-collections .magcover.beerpic img{object-fit:contain;min-height:0;padding:12px 0;max-height:165px}
+.nb-collections .beerpic .label{font:italic 28px/1.15 Georgia,serif;color:#74501e;align-self:center;padding:9px;line-height:1.1}
+.nb-collections .beerpic small{display:block;font:600 10px/1.5 var(--sans);margin-top:5px;letter-spacing:.11em}
+.nb-collections .magcover.travelpic img{object-position:center 45%}
+.nb-collections .magcover figcaption{position:absolute;bottom:0;left:0;background:#292724df;color:white;padding:3px 7px;font-size:10px;line-height:1.5}
+.nb-collections .magazine .title{font-size:24px}
+.nb-collections .theme-list{display:grid;grid-template-columns:1fr 1fr;gap:0 25px}
+.nb-collections .theme{border-bottom:1px solid var(--rule);padding:13px 0;min-width:0}
+.nb-collections .theme h3{font:700 19px/1.6 var(--serif);margin-bottom:4px}
+.nb-collections .theme p{font-size:13px;color:var(--muted);line-height:1.8}
+.nb-collections .theme a{font-size:13px;font-weight:650;display:inline-block;margin:7px 0 0}
+.nb-collections .sources{font-size:11px;color:var(--muted);margin-top:24px}
+.nb-collections .sources summary{cursor:pointer}
+.nb-collections .sources p{line-height:1.7;margin-top:7px}
+@media(max-width:760px){.nb-collections .feature-grid{grid-template-columns:1fr 1fr;gap:12px}
+.nb-collections .cardbody{padding:16px}
+.nb-collections .cover-beeth,.nb-collections .cover-mozart{height:195px}
+.nb-collections .cover-beeth .coverwords strong{font-size:23px}
+.nb-collections .seasonpic{min-height:230px}
+}
+@media(max-width:560px){.nb-collections .intro{margin-bottom:15px}
+.nb-collections .intro h1{font-size:31px}
+.nb-collections .intro p{font-size:13px}
+.nb-collections .jump{gap:0 16px;margin-bottom:22px;padding:5px 0}
+.nb-collections .jump a{font-size:12px}
+.nb-collections .heading{margin-bottom:11px}
+.nb-collections .feature-grid,.nb-collections .season,.nb-collections .mag-grid,.nb-collections .theme-list{grid-template-columns:1fr;gap:14px}
+.nb-collections .cover-beeth,.nb-collections .cover-mozart{height:172px}
+.nb-collections .cover-beeth .coverwords strong{font-size:30px}
+.nb-collections .playbill h3{font-size:32px}
+.nb-collections .cardbody{padding:15px 16px}
+.nb-collections .title{font-size:24px}
+.nb-collections .cardbody p{font-size:13px;line-height:1.75}
+.nb-collections .season{gap:0}
+.nb-collections .seasonpic{min-height:0;aspect-ratio:2.15}
+.nb-collections .season .cardbody{padding-top:17px}
+.nb-collections section.group{margin-top:27px}
+.nb-collections .magcover{height:146px}
+.nb-collections .magcover.beerpic img{max-height:146px}
+.nb-collections .theme-list{gap:0}
+.nb-collections .theme h3{font-size:18px}
+}
+@media(max-width:350px){.nb-collections .cover-beeth .coverwords strong{font-size:24px}
+.nb-collections .jump{gap:0 10px}
+.nb-collections .title{font-size:22px}
+.nb-collections .cardbody{padding:13px}
+}
+.nb-collections .card[id]{scroll-margin-top:12px}
+
+.nb-collections .card[id],.nb-collections .group{scroll-margin-top:12px}
+.nb-collections .playbill .cover-title{font:italic 600 clamp(29px,3.1vw,39px)/1.12 Georgia,serif;margin:12px 0 8px;color:#fff6e5}
+.nb-collections .schubert{--accent:#355c4c}
+.nb-collections .cover-schubert{background:#2e5146;border-color:#496457}
+.nb-collections .chopin{--accent:#70434b}
+.nb-collections .cover-chopin{background:#64434b;border-color:#785661}
+.nb-collections .collection-photo{height:230px;position:relative;overflow:hidden}
+.nb-collections .collection-photo img{height:100%;width:100%;object-fit:cover}
+.nb-collections .collection-photo figcaption{position:absolute;bottom:0;left:0;background:#292724df;color:white;padding:4px 7px;font-size:10px}
+.nb-collections .related-topics ul{padding-left:1.2em;margin-top:4px;font-size:13px}
+.nb-collections .related-topics a{color:var(--ink);font-weight:500}
+.nb-collections .collections-back{margin-top:20px;color:var(--muted);font-size:13px}
+.nb-collections .sources a{color:#5f524c}
+@media(max-width:760px){.nb-collections .collection-photo{height:195px}}
+@media(max-width:560px){.nb-collections .collection-photo{height:172px}.nb-collections .playbill .cover-title{font-size:32px}}
+
+/* Keep the typographic cover's border clear of its lettering, and preserve link affordances. */
+.nb-collections .playbill:before,.nb-collections .playbill:after{display:none}
+.nb-collections .story-list a,.nb-collections .latest a,.nb-collections .theme>a,.nb-collections .collections-back a,.nb-collections .subcta,.nb-collections .sources a,.nb-collections .related-topics a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.22em}

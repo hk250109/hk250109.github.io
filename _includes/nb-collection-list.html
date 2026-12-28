@@ -1,0 +1,18 @@
+{% if include.posts.size > 0 %}
+<ol class="story-list">
+  {% for entry in include.posts %}
+  <li>
+    {% if include.kind == 'schubert' %}
+      {% assign nb_sch_label = entry.title | split: '｜' | first | remove: 'シューベルト生誕230年特集' %}
+      <span class="ep">{{ nb_sch_label | default: forloop.index | escape }}</span>
+    {% elsif include.kind == 'episode' %}
+      {% assign nb_col_no = entry.series_order | default: entry.nb_episode | default: forloop.index %}
+      <span class="ep">第{{ nb_col_no }}回</span>
+    {% else %}
+      <span class="ep">{{ forloop.index | prepend: '0' | slice: -2, 2 }}</span>
+    {% endif %}
+    <div><time datetime="{{ entry.date | date_to_xmlschema }}">{{ entry.date | date: '%Y.%m.%d' }}</time><a href="{{ entry.url | relative_url }}">{% include nb-collection-title.html item=entry %}</a></div>
+  </li>
+  {% endfor %}
+</ol>
+{% endif %}

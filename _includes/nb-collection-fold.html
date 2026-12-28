@@ -1,0 +1,6 @@
+{% if include.posts.size > 0 %}
+<details class="disclosure">
+  <summary>{{ include.label | escape }}</summary>
+  {% include nb-collection-list.html posts=include.posts kind=include.kind %}
+</details>
+{% endif %}

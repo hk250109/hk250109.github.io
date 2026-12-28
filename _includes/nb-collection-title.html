@@ -1,0 +1,7 @@
+{%- assign nb_col_parts = include.item.title | split: '｜' -%}
+{%- assign nb_col_prefix = nb_col_parts | first -%}
+{%- if nb_col_parts.size > 1 -%}
+  {%- if nb_col_prefix contains '年の瀬のクラシック' or nb_col_prefix == 'ビール小噺' or nb_col_prefix contains 'シューベルト生誕230年特集' -%}
+    {{- nb_col_parts | shift | join: '｜' | escape -}}
+  {%- else -%}{{- include.item.title | escape -}}{%- endif -%}
+{%- else -%}{{- include.item.title | escape -}}{%- endif -%}

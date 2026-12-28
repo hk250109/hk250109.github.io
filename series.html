@@ -4,27 +4,217 @@ title: 連載から読む
 permalink: /series/
 sitemap: false
 ---
-{% assign nb_first = site.posts | where: "nb_episode", 1 | first %}
-{% if nb_first %}
-<h1>連載から読む</h1>
-<p><a href="{{ '/beethoven/letters/' | relative_url }}">{% include nb-heading.html entry=nb_first %}</a></p>
-{% for row in site.data.nb_series %}
-{% assign count = 0 %}
-{% capture links %}
-{% for item in site.posts %}
-{% if item.series == row[0] or item.tags contains row[1] or item.title contains row[0] %}
-<li><a href="{{ item.url | relative_url }}">{% include nb-heading.html entry=item %}</a></li>
-{% assign count = count | plus: 1 %}
-{% endif %}
+{% comment %}
+  The collection navigation is derived only from published site.posts.
+  A future-dated, unpublished, draft or redirect post must not create even a title or counter on this page.
+{% endcomment %}
+{% assign nb_published = '' | split: '' %}
+{% assign nb_beethoven = '' | split: '' %}
+{% assign nb_mozart = '' | split: '' %}
+{% assign nb_yearend = '' | split: '' %}
+{% assign nb_beer = '' | split: '' %}
+{% assign nb_travel = '' | split: '' %}
+{% assign nb_society = '' | split: '' %}
+{% assign nb_listen = '' | split: '' %}
+{% assign nb_schubert = '' | split: '' %}
+{% assign nb_chopin = '' | split: '' %}
+{% assign nb_now = site.time | date: '%s' | plus: 0 %}
+{% assign nb_ordered = site.posts | reverse %}
+{% for post in nb_ordered %}
+  {% assign nb_when = post.date | date: '%s' | plus: 0 %}
+  {% if post.published != false and post.draft != true and nb_when <= nb_now %}
+    {% unless post.redirect_to or post.path contains '_drafts/' %}
+      {% assign nb_published = nb_published | push: post %}
+      {% if post.url contains '/beethoven/' or post.nb_special == true or post.series == 'ベートーヴェンの「不滅の恋人」を追って' %}
+        {% assign nb_beethoven = nb_beethoven | push: post %}
+      {% endif %}
+      {% if post.series == 'magic-flute' %}{% assign nb_mozart = nb_mozart | push: post %}{% endif %}
+      {% if post.tags contains '年の瀬のクラシック' %}{% assign nb_yearend = nb_yearend | push: post %}{% endif %}
+      {% if post.magazines contains 'beer' or post.tags contains 'ビール' %}{% assign nb_beer = nb_beer | push: post %}{% endif %}
+      {% if post.magazines contains 'germany-diary' %}{% assign nb_travel = nb_travel | push: post %}{% endif %}
+      {% if post.url contains '/society/' or post.path contains '-social-' or post.tags contains 'ヤングケアラー' or post.tags contains 'ケア' %}{% assign nb_society = nb_society | push: post %}{% endif %}
+      {% if post.tags contains '聴き比べ' %}{% assign nb_listen = nb_listen | push: post %}{% endif %}
+      {% if post.tags contains 'シューベルト生誕230年特集' %}{% assign nb_schubert = nb_schubert | push: post %}{% endif %}
+      {% if post.series == 'ショパンコンクールを現地で聴いて' %}{% assign nb_chopin = nb_chopin | push: post %}{% endif %}
+    {% endunless %}
+  {% endif %}
 {% endfor %}
-{% endcapture %}
-<section style="border-top:1px solid #ddd;padding:1.3rem 0">
-<h2>{{ row[0] }}</h2><p>{{ row[2] }}</p>
-{% if row[3] %}<a href="{{ '/beethoven/' | relative_url }}#{{ row[3] }}">ベートーヴェン特集から読む →</a>{% elsif count == 0 %}<small>準備中</small>{% endif %}
-{% if count > 0 %}<ul>{{ links }}</ul>{% endif %}
-</section>
-{% endfor %}
-<a href="{{ '/' | relative_url }}">トップへ戻る</a>
-{% else %}
-<p><a href="{{ '/' | relative_url }}">ネーベンブッフのトップへ</a></p>
-{% endif %}
+{% assign nb_mozart = nb_mozart | sort: 'series_order' %}
+{% assign nb_chopin = nb_chopin | sort: 'nb_episode' %}
+{% assign nb_series_groups = nb_published | group_by: 'series' %}
+{% assign nb_beethoven_cover = nb_beethoven | first %}
+{% assign nb_mozart_label = '全' | append: nb_mozart.size | append: '回' %}
+<div class="nb-collections">
+  <div class="intro"><span class="kicker" lang="en">COLLECTIONS</span><h1>特集・連載</h1><p>特集や連載、テーマごとの記事をまとめました。</p></div>
+  <nav class="jump" aria-label="ページ内のテーマ">
+    {% if nb_beethoven.size > 0 %}<a href="#beethoven">ベートーヴェン ↓</a>{% endif %}
+    {% if nb_mozart.size > 0 %}<a href="#magic-flute">魔笛 ↓</a>{% endif %}
+    {% if nb_schubert.size > 0 %}<a href="#schubert">シューベルト ↓</a>{% endif %}
+    {% if nb_chopin.size > 0 %}<a href="#chopin">ショパンコンクール ↓</a>{% endif %}
+    {% if nb_yearend.size > 0 %}<a href="#season">年の瀬 ↓</a>{% endif %}
+    {% if nb_beer.size > 0 %}<a href="#beer">ビール ↓</a>{% endif %}
+    {% if nb_travel.size > 0 %}<a href="#travel">留学日記 ↓</a>{% endif %}
+    <a href="#themes">テーマ別 ↓</a>
+  </nav>
+  {% if nb_beethoven.size > 0 or nb_mozart.size > 0 or nb_schubert.size > 0 or nb_chopin.size > 0 %}
+  <section id="music" aria-label="音楽の特集">
+    <div class="heading"><h2>音楽の特集</h2><span lang="en">Music features</span></div>
+    <div class="feature-grid">
+      {% if nb_beethoven.size > 0 %}
+      <article class="card beeth" id="beethoven">
+        <figure class="cover-beeth">
+          <div class="letter"><img src="{{ '/assets/images/beethoven/Immortal_beloved_letter_1.jpg' | relative_url }}" alt="ベートーヴェンの不滅の恋人への手紙の1ページ目" width="944" height="1582" decoding="async"></div>
+          <div class="coverwords"><small>1770 — 1827</small><strong lang="de">Beethoven</strong><span>没後200年へ</span></div>
+        </figure>
+        <div class="cardbody">
+          <div class="meta"><span class="type">特集</span><span class="count">公開中 {{ nb_beethoven.size }}本</span></div>
+          <h2 class="title">ベートーヴェンを、<br>もう少し好きになる。</h2>
+          <p>恋人の名を明かさない一通の手紙。ベートーヴェンの暮らしや作品を手がかりに、教科書の肖像画だけではわからない人柄に近づきます。</p>
+          {% include nb-collection-buttons.html posts=nb_beethoven feature='/beethoven/' kind='episode' %}
+          {% if nb_beethoven.size == 1 %}
+            <div class="latest"><span>公開中の第1回</span><a href="{{ nb_beethoven_cover.url | relative_url }}">{% include nb-collection-title.html item=nb_beethoven_cover %}</a></div>
+          {% else %}
+            {% assign nb_b_label = '公開中の' | append: nb_beethoven.size | append: '記事を見る' %}
+            {% include nb-collection-fold.html posts=nb_beethoven label=nb_b_label kind='article' %}
+          {% endif %}
+        </div>
+      </article>
+      {% endif %}
+      {% if nb_mozart.size > 0 %}
+      <article class="card mozart" id="magic-flute">
+        <div class="cover-mozart" role="img" aria-label="魔笛をイメージした活字の扉"><div class="playbill"><small lang="de">W. A. MOZART</small><span class="cover-title" lang="de">Die<br>Zauberflöte</span><span class="stamp">魔 笛</span></div></div>
+        <div class="cardbody">
+          <div class="meta"><span class="type">連載</span><span class="count">{% if nb_mozart.size == 9 %}{{ nb_mozart_label }}{% else %}公開中 {{ nb_mozart.size }}本{% endif %}</span></div>
+          <h2 class="title">モーツァルト晩年のオペラ<br>『魔笛』をめぐる覚書</h2>
+          {% if nb_mozart.size == 9 %}<div class="progress"><span class="segments" aria-hidden="true">{% for episode in nb_mozart %}<i></i>{% endfor %}</span><span>公開済み</span></div>{% endif %}
+          <p>あらすじから、夜の女王とザラストロの対立へ。パミーナやパパゲーノの選択もたどり、『魔笛』で描かれる善悪を考えます。</p>
+          {% include nb-collection-buttons.html posts=nb_mozart kind='episode' %}
+          {% assign nb_m_label = nb_mozart_label | append: 'の目次を見る' %}
+          {% if nb_mozart.size != 9 %}{% assign nb_m_label = '公開中の' | append: nb_mozart.size | append: '記事を見る' %}{% endif %}
+          {% include nb-collection-fold.html posts=nb_mozart label=nb_m_label kind='episode' %}
+        </div>
+      </article>
+      {% endif %}
+      {% if nb_schubert.size > 0 %}
+      <article class="card schubert" id="schubert">
+        <div class="cover-mozart cover-schubert" role="img" aria-label="シューベルトの名前を組んだ活字の扉"><div class="playbill"><small>1797 — 1828</small><span class="cover-title" lang="de">Franz<br>Schubert</span><span class="stamp">歌曲をめぐる旅</span></div></div>
+        <div class="cardbody">
+          <div class="meta"><span class="type">特集</span><span class="count">公開中 {{ nb_schubert.size }}本</span></div>
+          <h2 class="title">シューベルト生誕230年特集</h2>
+          <p>シューベルトの歌曲を、詩に描かれた場面や作曲家が生きた時代から読み解きます。</p>
+          {% include nb-collection-buttons.html posts=nb_schubert kind='episode' %}
+          {% assign nb_s_label = '公開中の' | append: nb_schubert.size | append: '記事を見る' %}
+          {% include nb-collection-fold.html posts=nb_schubert label=nb_s_label kind='schubert' %}
+        </div>
+      </article>
+      {% endif %}
+      {% if nb_chopin.size > 0 %}
+      {% assign nb_chopin_photo = '' %}
+      {% assign nb_chopin_alt = '' %}
+      {% assign nb_chopin_caption = '' %}
+      {% for entry in nb_chopin %}
+        {% include nb-cover-info.html entry=entry %}
+        {% if nb_cover != '' %}{% assign nb_chopin_photo = nb_cover %}{% assign nb_chopin_alt = nb_cover_alt %}{% assign nb_chopin_caption = nb_cover_caption %}{% break %}{% endif %}
+      {% endfor %}
+      <article class="card chopin" id="chopin">
+        {% if nb_chopin_photo != '' %}<figure class="collection-photo"><img src="{{ nb_chopin_photo | relative_url }}" alt="{{ nb_chopin_alt | escape }}" loading="lazy" decoding="async">{% if nb_chopin_caption %}<figcaption>{{ nb_chopin_caption | escape }}</figcaption>{% endif %}</figure>
+        {% else %}<div class="cover-mozart cover-chopin" role="img" aria-label="ワルシャワとショパンの名前を組んだ活字の扉"><div class="playbill"><small>WARSZAWA</small><span class="cover-title" lang="en">Chopin<br>Competition</span><span class="stamp">ショパンコンクール</span></div></div>{% endif %}
+        <div class="cardbody">
+          <div class="meta"><span class="type">連載</span><span class="count">公開中 {{ nb_chopin.size }}本</span></div>
+          <h2 class="title">ショパンコンクールを現地で聴いて</h2>
+          <p>ショパンコンクールを追いかけて、実際にワルシャワへ。現地の演奏会と旅の記録です。</p>
+          {% include nb-collection-buttons.html posts=nb_chopin kind='episode' %}
+          {% assign nb_c_label = '公開中の' | append: nb_chopin.size | append: '記事を見る' %}
+          {% include nb-collection-fold.html posts=nb_chopin label=nb_c_label kind='episode' %}
+        </div>
+      </article>
+      {% endif %}
+    </div>
+  </section>
+  {% endif %}
+  {% if nb_yearend.size > 0 %}
+  <section class="group" id="season">
+    <div class="heading"><h2>季節の特集</h2><span lang="en">Seasonal</span></div>
+    <article class="season">
+      <figure class="seasonpic"><img src="{{ '/assets/images/reader-covers/bach-thomas.webp' | relative_url }}" alt="ライプツィヒの聖トーマス教会の礼拝堂" loading="lazy" decoding="async"><figcaption>ライプツィヒ　聖トーマス教会</figcaption></figure>
+      <div class="cardbody">
+        <div class="meta"><span class="type">季節の特集</span><span class="count">公開中 {{ nb_yearend.size }}本</span></div>
+        <h2 class="title">年の瀬のクラシック</h2>
+        <p>『ヘンゼルとグレーテル』から『くるみ割り人形』、バッハのクリスマス・オラトリオへ。年末ならではの音楽を、物語をたどりながら聴きます。</p>
+        {% include nb-collection-buttons.html posts=nb_yearend kind='episode' %}
+        {% include nb-collection-list.html posts=nb_yearend kind='episode' %}
+      </div>
+    </article>
+  </section>
+  {% endif %}
+  {% if nb_beer.size > 0 or nb_travel.size > 0 %}
+  <section class="group" id="magazines">
+    <div class="heading"><h2>マガジン</h2><span lang="en">Magazines</span></div>
+    <div class="mag-grid">
+      {% if nb_beer.size > 0 %}
+      <article class="card magazine" id="beer">
+        <figure class="magcover beerpic"><img src="{{ '/images/budvar-can.webp' | relative_url }}" alt="白い缶に赤い文字のブドヴァル" width="620" height="853" loading="lazy" decoding="async"><div class="label" lang="en">Beer<br>Notes<small lang="ja">一杯の向こう側</small></div></figure>
+        <div class="cardbody">
+          <div class="meta"><span class="type">マガジン</span><span class="count">公開中 {{ nb_beer.size }}本</span></div>
+          <h3 class="title">ビール備忘録</h3>
+          <p>飲んでみた味の違いから、土地の食文化やビールの背景まで。</p>
+          {% include nb-collection-buttons.html posts=nb_beer magazine='/magazines/beer/' kind='article' %}
+          {% assign nb_beer_label = '全' | append: nb_beer.size | append: '記事を見る' %}
+          {% include nb-collection-fold.html posts=nb_beer label=nb_beer_label kind='article' %}
+        </div>
+      </article>
+      {% endif %}
+      {% if nb_travel.size > 0 %}
+      <article class="card magazine travel" id="travel">
+        <figure class="magcover travelpic"><img src="{{ '/images/berlin_aurora.jpg' | relative_url }}" alt="ベルリンの夜空を撮った写真" width="4032" height="3024" loading="lazy" decoding="async"><figcaption>ベルリンの冬</figcaption></figure>
+        <div class="cardbody">
+          <div class="meta"><span class="type">マガジン</span><span class="count">公開中 {{ nb_travel.size }}本</span></div>
+          <h3 class="title">ドイツ留学日記</h3>
+          <p>冬のベルリン、演奏会、紅茶、大学の試験。交換留学の日々から。</p>
+          {% include nb-collection-buttons.html posts=nb_travel magazine='/magazines/germany-diary/' kind='article' %}
+          {% assign nb_travel_label = '全' | append: nb_travel.size | append: '記事を見る' %}
+          {% include nb-collection-fold.html posts=nb_travel label=nb_travel_label kind='article' %}
+        </div>
+      </article>
+      {% endif %}
+    </div>
+  </section>
+  {% endif %}
+  <section class="group" id="themes">
+    <div class="heading"><h2>テーマから読む</h2><span lang="en">More topics</span></div>
+    <div class="theme-list">
+      {% if nb_society.size > 0 %}
+      <article class="theme"><h3>暮らしと社会</h3><p>{% if nb_society.size > 2 %}家庭や学校、地域の暮らしを支える仕組みについて。{% else %}家族のケアと、それを支える仕組みについて。{% endif %}</p>
+        {% assign nb_society_label = '公開中の' | append: nb_society.size | append: '記事を見る' %}
+        {% include nb-collection-fold.html posts=nb_society label=nb_society_label kind='article' %}
+      </article>
+      {% endif %}
+      {% if nb_listen.size > 0 %}
+      <article class="theme"><h3>同じ曲、違う演奏</h3><p>編曲や演奏によって変わる聴こえ方。</p>
+        {% if nb_listen.size == 1 %}{% assign first_listen = nb_listen | first %}<a href="{{ first_listen.url | relative_url }}">{{ first_listen.title | escape }}</a>
+        {% else %}{% assign nb_listen_label = '公開中の' | append: nb_listen.size | append: '記事を見る' %}{% include nb-collection-fold.html posts=nb_listen label=nb_listen_label kind='article' %}{% endif %}
+      </article>
+      {% endif %}
+      <article class="theme"><h3>クラシック音楽小噺</h3><p>作曲家、作品、演奏会の記録をまとめて。</p><a href="{{ '/magazines/classical/' | relative_url }}">記事一覧へ →</a></article>
+      {% if nb_beethoven.size > 0 %}<article class="theme"><h3>作曲家の手紙を読む</h3><p>書簡から作曲家の思いをたどります。</p><a href="{{ nb_beethoven_cover.url | relative_url }}">「不滅の恋人」を追って →</a></article>{% endif %}
+      {% for group in nb_series_groups %}
+        {% if group.name and group.name != '' and group.name != 'magic-flute' and group.name != 'ベートーヴェンの「不滅の恋人」を追って' and group.name != 'ショパンコンクールを現地で聴いて' %}
+          {% assign nb_group_first = group.items | first %}
+          {% assign nb_group_label = '公開中の' | append: group.items.size | append: '記事を見る' %}
+          <article class="theme"><h3>{{ nb_group_first.series_title | default: group.name | escape }}</h3>
+            {% include nb-collection-fold.html posts=group.items label=nb_group_label kind='episode' %}
+          </article>
+        {% endif %}
+      {% endfor %}
+    </div>
+    {% if nb_beethoven.size > 0 %}
+    <details class="disclosure related-topics"><summary>ベートーヴェン特集の関連テーマ</summary><ul>
+      {% for row in site.data.nb_series %}{% if row[3] %}<li><a href="{{ '/beethoven/' | relative_url }}#{{ row[3] | escape }}">{{ row[0] | escape }}</a></li>{% endif %}{% endfor %}
+    </ul></details>
+    {% endif %}
+  </section>
+  {% if nb_beethoven.size > 0 %}
+  <details class="sources"><summary>写真の出典</summary><p>不滅の恋人への手紙：<a href="https://commons.wikimedia.org/wiki/File:Immortal_beloved_letter_1.jpg">Wikimedia Commons（Dmitrismirnov）</a> ／ <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>。ほかの写真は各記事で使用しているものです。</p></details>
+  {% endif %}
+  <p class="collections-back"><a href="{{ '/' | relative_url }}">トップへ戻る ↑</a></p>
+</div>

@@ -1,0 +1,17 @@
+{% assign nb_first_article = include.posts | first %}
+{% assign nb_last_article = include.posts | last %}
+{% if nb_first_article %}
+<div class="buttons">
+  {% if include.magazine %}
+    <a class="cta" href="{{ include.magazine | relative_url }}">マガジンを読む →</a>
+    {% if include.posts.size > 1 %}<a class="subcta" href="{{ nb_first_article.url | relative_url }}">最初から読む</a>{% endif %}
+    <a class="subcta" href="{{ nb_last_article.url | relative_url }}">最新記事</a>
+  {% elsif include.posts.size == 1 %}
+    <a class="cta" href="{{ nb_first_article.url | relative_url }}">{% if include.kind == 'article' %}記事を読む{% else %}第1回を読む{% endif %} →</a>
+  {% else %}
+    <a class="cta" href="{{ nb_first_article.url | relative_url }}">最初から読む →</a>
+    <a class="subcta" href="{{ nb_last_article.url | relative_url }}">最新{% if include.kind == 'article' %}記事{% else %}回{% endif %}を読む</a>
+  {% endif %}
+  {% if include.feature %}<a class="subcta" href="{{ include.feature | relative_url }}">特集ページへ</a>{% endif %}
+</div>
+{% endif %}
