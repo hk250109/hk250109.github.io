@@ -1,0 +1,30 @@
+---
+layout: default
+title: 読者の掲示板
+permalink: /board/
+description: ネーベンブッフの読者同士で記事の感想や疑問を書き込める匿名掲示板。
+---
+{% if site.nebenbuch_board_url %}
+<div style="max-width:850px;margin:auto">
+  <iframe id="nb-board" title="ネーベンブッフ 読者の掲示板" src="{{ site.nebenbuch_board_url | escape }}" style="width:100%;border:0;min-height:700px;display:block;background:#fffdf8" referrerpolicy="strict-origin-when-cross-origin" data-board-origin="{{ site.nebenbuch_board_url | escape }}"></iframe>
+  <p style="font-size:14px;color:#595951"><a id="nb-board-direct" href="{{ site.nebenbuch_board_url | escape }}">掲示板が表示されない場合はこちら</a></p>
+</div>
+<script>
+(function(){
+  const frame=document.getElementById('nb-board'),direct=document.getElementById('nb-board-direct');
+  const url=new URL(frame.dataset.boardOrigin);
+  const article=new URL(location.href).searchParams.get('article');
+  if(article){try{const a=new URL(article,location.origin);if(a.origin===location.origin&&!a.search&&!a.hash)url.searchParams.set('article',a.pathname);}catch(_){}}
+  if(location.hash==='#compose')url.hash='compose';
+  frame.src=direct.href=url.href;
+  window.addEventListener('message',e=>{
+    if(e.origin!==url.origin||e.source!==frame.contentWindow||e.data?.type!=='nb-board-height')return;
+    const h=Number(e.data.height);
+    if(Number.isFinite(h)&&h>0)frame.style.height=Math.ceil(Math.min(15000,Math.max(450,h)))+'px';
+  });
+})();
+</script>
+{% else %}
+<h1>読者の掲示板</h1>
+<p>準備中です。</p>
+{% endif %}

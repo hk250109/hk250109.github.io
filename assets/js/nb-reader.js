@@ -48,19 +48,4 @@
     function localNote(){if(!storage)note.textContent='反応はこの画面だけに残ります。ブラウザーへの保存やサイト全体の集計は行われません。'}
     buttons.forEach(b=>b.addEventListener('click',()=>{const id=b.dataset.reaction;selected=selected.includes(id)?selected.filter(x=>x!==id):[...selected,id];draw();try{localStorage.setItem(key,JSON.stringify(selected))}catch(_){storage=false}localNote()}));draw();localNote();
   }
-  const comments=q('#nb-comments');
-  if(comments){
-    const btn=q('.nb-load-comments',comments),status=q('#nb-disc-status');
-    const load=()=>{
-      if(q('script[data-nb-disqus]'))return;
-      btn.disabled=true;status.textContent='コメントを読み込んでいます。';
-      const s=document.createElement('script');s.src='https://hk250109.disqus.com/embed.js';s.dataset.nbDisqus='1';s.dataset.timestamp=String(Date.now());
-      s.onerror=()=>{s.remove();btn.disabled=false;status.textContent='コメントを読み込めませんでした。もう一度お試しください。'};
-      s.onload=()=>{status.textContent='';btn.hidden=true};
-      (document.head||document.body).appendChild(s);
-    };
-    btn.addEventListener('click',load);
-    // Keep existing Disqus thread URLs and default identifier logic. Do not submit test comments.
-    if(location.hash.startsWith('#comment-')||location.hash==='#disqus_thread'){comments.open=true;comments.scrollIntoView({block:'center'})}
-  }
 })();

@@ -11,3 +11,5 @@ plugins:
 
 timezone: Asia/Tokyo
 future: false
+
+nebenbuch_board_url: "https://nebenbuch-board.titechorchestra22-r090n.workers.dev/"

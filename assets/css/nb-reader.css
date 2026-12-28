@@ -129,3 +129,8 @@ main.article-main{padding-top:15px!important}.nb-home .first-reads{margin-bottom
 
 .nb-reader-header .site-title,.nb-herocopy h2,.nb-home .home-section-heading h2,.nb-home .featured-article h3,.nb-home .magazine-title,.nb-row h3,.nb-archive-intro h1,.nb-response h2{font-family:"Hiragino Mincho ProN","Yu Mincho",YuMincho,"Noto Serif CJK JP","Noto Serif JP",Georgia,serif}
 .nb-herocopy h2 .nb-kicker{font:600 12px/1.4 sans-serif;color:var(--nb-wine);margin-bottom:11px;letter-spacing:.02em}
+
+/* Anonymous reader board. Keep the same brand styling and avoid narrow-screen overflow. */
+.nb-board-cta{display:inline-flex;align-items:center;min-height:44px;background:var(--nb-wine);color:white!important;padding:8px 13px;border-radius:2px;text-decoration:none!important;font:650 14px/1.5 sans-serif;margin-bottom:12px}
+.nb-board-cta:focus-visible{outline:3px solid #216b8d;outline-offset:3px}
+@media(max-width:420px){.nb-menu{gap:8px;flex-wrap:wrap}.nb-menu a{font-size:12px}.nb-search-icon{width:12px;height:12px}}

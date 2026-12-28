@@ -584,6 +584,7 @@
     <a href="{{ '/' | relative_url }}"{% if nb_path == '/' %} aria-current="page"{% endif %}>トップ</a>
     <a href="{{ '/archive/' | relative_url }}"{% if page.url == '/archive/' %} aria-current="page"{% endif %}>記事一覧</a>
     <a href="{{ '/series/' | relative_url }}"{% if page.url == '/series/' %} aria-current="page"{% endif %}>特集・連載</a>
+    {% if site.nebenbuch_board_url %}<a href="{{ '/board/' | relative_url }}"{% if page.url == '/board/' %} aria-current="page"{% endif %}>掲示板</a>{% endif %}
     <a class="nb-search-link" href="{{ '/archive/' | relative_url }}#nb-search"><span aria-hidden="true" class="nb-search-icon"></span>検索</a>
   </nav></div>
 </header>

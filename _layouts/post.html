@@ -185,12 +185,10 @@ layout: default
     <button type="button" data-reaction="new" aria-pressed="false">初めて知った</button>
   </div>
   <p id="nb-reaction-note">反応はこのブラウザーにだけ保存されます。サイト全体の集計には使われません。</p>
-  <details class="nb-comments" id="nb-comments">
-    <summary>感想を書く・コメントを読む</summary>
-    <p>コメントを表示するとDisqusに接続します。これまでのコメントもここから読めます。</p>
-    <button type="button" class="nb-load-comments">コメントを表示する</button>
-    <div id="disqus_thread"></div>
-    <p id="nb-disc-status" role="status" aria-live="polite"></p>
-    <noscript><p>コメントの表示にはJavaScriptが必要です。</p></noscript>
-  </details>
+  {% if site.nebenbuch_board_url %}
+  <div class="nb-comments">
+    <p>感想や質問を、読者同士で共有しませんか。名前を入力しなくても投稿できます。</p>
+    <a class="nb-board-cta" href="{{ '/board/' | relative_url }}?article={{ page.url | url_encode }}#compose">この記事の感想を掲示板に書く</a>
+  </div>
+  {% endif %}
 </section>
