@@ -49,9 +49,6 @@
 .nb-collections .playbill small{font:500 10px/1.4 Georgia,serif;letter-spacing:.2em;color:#eddeb9}
 .nb-collections .playbill h3{font:italic 600 clamp(29px,3.1vw,39px)/1.12 Georgia,serif;margin:12px 0 8px;color:#fff6e5}
 .nb-collections .playbill .stamp{font-family:var(--serif);font-size:15px;color:#eddeb9;letter-spacing:.2em}
-.nb-collections .progress{display:flex;gap:4px;align-items:center;color:#334c6b;margin:0 0 9px;font-size:11px}
-.nb-collections .progress .segments{display:grid;grid-template-columns:repeat(9,1fr);max-width:110px;width:100%;gap:3px}
-.nb-collections .progress i{height:4px;background:#526c86;display:block}
 .nb-collections .disclosure{border-top:1px solid var(--rule);margin-top:14px;background:#f4efe5;color:var(--ink);padding:0 12px;min-width:0}
 .nb-collections .disclosure summary{font-size:13px;line-height:1.5;font-weight:650;color:var(--accent,var(--wine));padding:11px 0;cursor:pointer;min-height:42px}
 .nb-collections .disclosure[open] summary{border-bottom:1px solid var(--rule);margin-bottom:3px}
