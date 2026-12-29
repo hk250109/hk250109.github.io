@@ -68,7 +68,7 @@ sitemap: false
         </figure>
         <div class="cardbody">
           <div class="meta"><span class="type">特集</span><span class="count">{{ nb_beethoven.size }}記事</span></div>
-          <h2 class="title">ベートーヴェンを、<br>もう少し好きになる。</h2>
+          <h2 class="title">ベートーヴェンの愛と喜び</h2>
           <p>恋人の名を明かさない一通の手紙。ベートーヴェンの暮らしや作品を手がかりに、教科書の肖像画だけではわからない人柄に近づきます。</p>
           {% include nb-collection-buttons.html posts=nb_beethoven feature='/beethoven/' kind='episode' %}
           {% if nb_beethoven.size == 1 %}
@@ -207,7 +207,7 @@ sitemap: false
       {% endfor %}
     </div>
     {% if nb_beethoven.size > 0 %}
-    <details class="disclosure related-topics"><summary>ベートーヴェン特集の関連テーマ</summary><ul>
+    <details class="disclosure related-topics"><summary>『ベートーヴェンの愛と喜び』の関連テーマ</summary><ul>
       {% for row in site.data.nb_series %}{% if row[3] %}<li><a href="{{ '/beethoven/' | relative_url }}#{{ row[3] | escape }}">{{ row[0] | escape }}</a></li>{% endif %}{% endfor %}
     </ul></details>
     {% endif %}
