@@ -35,6 +35,13 @@ music_sources:
 
 第1幕で、主人公の青年パルジファルは、森の中から聖杯をまつるお堂へと案内されます。
 
+<details id="parsifal-story" markdown="0">
+<summary>『パルジファル』はどんなオペラ？（結末まで）</summary>
+<p><strong class="nb-person">ワーグナー</strong>が最後に書いた、全3幕のオペラです。お堂で騎士たちが守る「聖杯」とは、キリストが最後の晩餐で使ったと伝えられる杯です。騎士たちの王アムフォルタスは、敵に奪われた聖なる槍で脇腹を刺され、その傷が今も治りません。</p>
+<p>森からお堂へ案内されるパルジファルは、自分の名前さえ知らない青年です。目の前で王が痛みにうめいても、パルジファルは何も言えないままお堂を去ります。転機は、かつて王を誘惑した女性クンドリがパルジファルに口づけする場面です。その瞬間、<strong>パルジファルは王の痛みを自分の胸に感じます。</strong></p>
+<p>王を救おうと決めたパルジファルは、奪われた槍を取り戻します。長い旅の末に再びお堂にたどり着き、その槍の先を王の傷に当てると、ようやく傷はふさがります。</p>
+</details>
+
 ところで、舞台の端から端まで歩いたところで、いくらもかかりませんよね。どうすれば、森の中をずいぶん歩いてきたように見えるでしょうか。
 
 そこで、風景を描いた大きな布を、オーケストラの演奏に合わせて少しずつ巻き取っていくことにしました。**人が歩く分、後ろの景色の方に動いてもらおう**というわけです。
@@ -140,6 +147,7 @@ music_sources:
 
 <details markdown="0"><summary>参考資料・公演記録</summary>
 <ul>
+<li><a href="https://www.nntt.jac.go.jp/opera/parsifal/introduction/index.html">新国立劇場｜『パルジファル』のあらすじ</a></li>
 <li><a href="https://renaissancesociety.org/publishing/91/the-song-remains-the-same/">The Renaissance Society｜『パルジファル』の舞台転換と補筆</a></li>
 <li><a href="{{ page.music_sources.wagner }}">ライン地方史ポータル｜<strong class="nb-person">フンパーディンク</strong>の生涯と師弟関係</a></li>
 <li><a href="https://www.metopera.org/globalassets/discover/education/educator-guides/hansel-and-gretel/hanselandgretel.07-08.guide.pdf#page=14">メトロポリタン歌劇場｜祈りの動機</a></li>
