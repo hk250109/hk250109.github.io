@@ -15,7 +15,18 @@
       else if(link.matches('.post-content .nb-neighbours a'))name='nb_post_article_select';
     }
     if(!navigationEvents.has(name))return;
-    try{window.gtag('event',name,{transport_type:'beacon'})}catch(_){}
+    try{
+      const destination=new URL(link.href,location.href);
+      if(destination.origin!==location.origin)return;
+      // Standard GA4 dimensions: the page and public destination, never an entered search word.
+      let linkUrl=destination.origin+destination.pathname;
+      if(name.endsWith('_category_select')){
+        const category=destination.searchParams.get('category');
+        if(!['クラシック','ビール','暮らしと社会','留学日記','エッセイ'].includes(category))return;
+        linkUrl+='?category='+encodeURIComponent(category);
+      }
+      window.gtag('event',name,{transport_type:'beacon',page_location:location.origin+location.pathname,link_url:linkUrl});
+    }catch(_){}
   }
   document.addEventListener('click',recordNavigation);
   document.addEventListener('auxclick',recordNavigation);
