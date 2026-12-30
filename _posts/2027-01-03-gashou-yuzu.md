@@ -125,7 +125,7 @@ article.post:has(.nb-yuzu) h1.post-title{font-size:1.75rem;font-weight:600;line-
 <h2>果物のように香るビールに、果物は入っている？</h2>
 <p>ビールの原材料を見ても、ちょっと意外なことがあります。同じ醸造所の「ヨコハマXPA」は、みかんの仲間を思わせる香りがすると造り手が紹介しています。ところが、<strong>ヨコハマXPAの原材料は麦芽とホップだけ。果物を使わなくても、果物のように香るビールはできるんです。</strong><sup class="y-fn nb-ref"><a id="yz-r4" href="#yz-s4" aria-label="資料4">4</a></sup></p>
 <details class="yz-more" id="yz-hops"><summary>ホップを足すと、どう香った？</summary><p>ビールの香りづけに使うホップを、もう1種類足したらどうなるでしょうか。ある研究では、2通りの作り方でビールを造り、それぞれに、別のホップを少し足したビールも用意しました。合わせて4種類です。香りを調べた約40〜50人が「みかんの仲間らしい香り」につけた点を平均すると、どちらの組でも、ホップを足したビールのほうが上でした。足したのは、果汁ではありません。</p></details>
-<p>では、お正月の一升瓶はどうでしょう。麦芽とホップの後に、もう二文字。<strong>賀正ビールの原材料欄の「柚子」は、香りのたとえではありません。醸造所の人たちが木から採って、輪切りにした実です。</strong></p>
+<p>では、お正月の一升瓶はどうでしょう。<strong>賀正ビールの原材料欄には、麦芽とホップのあとに「柚子」と書いてあります。ここでいう柚子は、香りのたとえではありません。醸造所の人たちが木から採って、輪切りにした実です。</strong></p>
 <aside class="yz-purchase" aria-label="一升瓶の購入先"><a href="https://shop.sanktgallenbrewery.com/?pid=147275624">賀正ビール 柚子（1.8L）公式通販</a><span class="yz-period">水引飾り付きの一升瓶は数量限定。醸造元の販売予定は、2026年12月3日から12月末までです。</span></aside>
 <details class="y-refs" id="yz-sources"><summary>参考資料と補足</summary>
 <ol><li id="yz-s1"><a href="https://www.sanktgallenbrewery.com/about/pressrelease/20261125.html">サンクトガーレン｜未のラベルと仕込みの写真</a>（2026年11月）。<a href="https://www.sanktgallenbrewery.com/about/pressrelease/20261127.html">水引飾り付き一升瓶の販売案内</a>には数量と期間が限られることも記されています。一升瓶は1.8リットル、小瓶は330ミリリットル、アルコール分は5％。20歳未満の方は飲めません。<a class="y-back" href="#yz-r1">ラベルへ戻る</a>・<a class="y-back" href="#yz-r1b">仕込みへ戻る</a></li>
