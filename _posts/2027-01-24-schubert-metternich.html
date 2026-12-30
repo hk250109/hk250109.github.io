@@ -169,7 +169,7 @@ html{color-scheme:only light !important;background-color:#fff;color:#312c29;}bod
 function reveal(hash){if(!hash)return;if(hash==='#top'){requestAnimationFrame(()=>window.scrollTo({top:0,left:0,behavior:'instant'}));return}const t=document.getElementById(hash.slice(1));if(!t)return;for(let a=t;a&&scope.contains(a);a=a.parentElement){if(a.tagName==='DETAILS')a.open=true};requestAnimationFrame(()=>t.scrollIntoView({block:'center'}))}
 scope.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',()=>reveal(a.hash)));window.addEventListener('hashchange',()=>reveal(location.hash));if(location.hash)reveal(location.hash);
 })()</script>
-<nav class="nb-series-nav" aria-label="シューベルト特集" style="margin:2rem 0;border-top:1px solid #ded6cf;padding-top:1rem;line-height:1.8"><a href="/schubert/wirtshaus/">← 前回　第7回　『宿屋』</a>{% assign nb_series_upcoming = site.posts | where: "permalink", "/schubert/winterreise-tempo/" | first %}{% if nb_series_upcoming %}<br><a href="/schubert/winterreise-tempo/">次回　第8回後編　二つの壁とテンポの意味 →</a>{% endif %}</nav>
+<nav class="nb-series-nav" aria-label="シューベルト特集" style="margin:2rem 0;border-top:1px solid #ded6cf;padding-top:1rem;line-height:1.8"><a href="/schubert/wirtshaus/">← 前回　第7回　『宿屋』</a>{% assign nb_series_upcoming = site.posts | where: "permalink", "/schubert/winterreise-tempo/" | first %}{% if nb_series_upcoming %}<br><a href="/schubert/winterreise-tempo/">次回　第8回後編　『冬の旅』の政治的な意味とテンポ →</a>{% endif %}</nav>
 
 <style id="nb-series-consistency-v1">
 #article .nb-person{color:#941b32!important;font-weight:700!important}
