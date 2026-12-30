@@ -47,10 +47,15 @@ layout: default
       {% include magic-flute-footer.html %}
     {% endif %}
 
+    {% include nb-reader-group.html entry=page %}
+    <nav class="nb-topic-next" aria-label="同じ分野の記事を探す">
+      <a href="{{ '/archive/' | relative_url }}?category={{ nb_group | url_encode }}" data-nb-event="nb_post_category_select">{{ nb_group }}の記事をもっと読む <span aria-hidden="true">→</span></a>
+    </nav>
+
     <nav class="nb-neighbours" aria-label="公開日順に読む">
       {% if page.previous.url %}
         <div>
-          <span>← 前の記事</span>
+          <span>← 前の記事{% if page.slug == 'hansel-und-gretel' and page.previous.slug == 'humperdinck' %}（同じ作曲家）{% endif %}</span>
           <a href="{{ page.previous.url | relative_url }}">
             {% include nb-reader-title.html entry=page.previous %}
           </a>
@@ -59,7 +64,7 @@ layout: default
 
       {% if page.next.url %}
         <div class="nb-newer">
-          <span>次の記事 →</span>
+          <span>次の記事{% if page.slug == 'humperdinck' and page.next.slug == 'hansel-und-gretel' %}（同じ作曲家）{% endif %} →</span>
           <a href="{{ page.next.url | relative_url }}">
             {% include nb-reader-title.html entry=page.next %}
           </a>

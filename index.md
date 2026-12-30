@@ -10,8 +10,17 @@ description: "クラシック音楽やビールを入り口に、作品を聴い
     <h2 id="first-reads-title">はじめての方へ</h2>
     <ul>
       <li><span class="first-reads-genre">クラシック</span><a href="{% post_url 2026-12-25-beethoven-01 %}">ベートーヴェンの恋文を、曜日から読み解く</a></li>
-      <li><span class="first-reads-genre">ビール</span><a href="{% post_url 2026-12-20-diary17 %}">チェコで飲んだブドヴァル。麦の甘みを日本でも</a></li>
+      <li><span class="first-reads-genre">ビール</span><a href="{% post_url 2026-12-20-diary17 %}">ブドヴァルはどんな味？ チェコで出会ったビール</a></li>
       <li><span class="first-reads-genre">暮らしと社会</span><a href="{% post_url 2026-12-21-young-carers %}">祖母を介護した年月は、履歴書にどう書く？</a></li>
+    </ul>
+  </nav>
+  <nav class="nb-topic-nav" aria-label="分野別の記事一覧">
+    <h2>分野から探す</h2>
+    <ul>
+      {% assign nb_home_groups = 'クラシック,ビール,暮らしと社会,留学日記,エッセイ' | split: ',' %}
+      {% for group in nb_home_groups %}
+        <li><a href="{{ '/archive/' | relative_url }}?category={{ group | url_encode }}" data-nb-event="nb_home_category_select">{{ group }}</a></li>
+      {% endfor %}
     </ul>
   </nav>
 {% assign featured = site.posts | first %}

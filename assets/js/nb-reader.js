@@ -1,5 +1,24 @@
 (() => {
   'use strict';
+  // Count only navigation selections, not words typed in search or any reader identity.
+  // Owner mode remains authoritative; normal links never wait for Analytics.
+  const navigationEvents=new Set(['nb_home_article_select','nb_home_category_select','nb_archive_article_select','nb_post_article_select','nb_post_category_select']);
+  function recordNavigation(event){
+    if(event.defaultPrevented||(event.type==='auxclick'&&event.button!==1))return;
+    if(window['ga-disable-G-ES29SR5VKE']||typeof window.gtag!=='function')return;
+    const link=event.target instanceof Element?event.target.closest('a[href]'):null;
+    if(!link)return;
+    let name=link.dataset.nbEvent;
+    if(!name){
+      if(link.matches('.nb-home .first-reads a,.nb-home .nb-hero,.nb-home .nb-row,.nb-home #random-read'))name='nb_home_article_select';
+      else if(link.matches('.nb-archive .nb-row'))name='nb_archive_article_select';
+      else if(link.matches('.post-content .nb-neighbours a'))name='nb_post_article_select';
+    }
+    if(!navigationEvents.has(name))return;
+    try{window.gtag('event',name,{transport_type:'beacon'})}catch(_){}
+  }
+  document.addEventListener('click',recordNavigation);
+  document.addEventListener('auxclick',recordNavigation);
   const q = (s,e=document)=>e.querySelector(s), qa=(s,e=document)=>Array.from(e.querySelectorAll(s));
   const archive=q('.nb-archive');
   if(archive){

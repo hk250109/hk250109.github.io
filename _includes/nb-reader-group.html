@@ -1,0 +1,6 @@
+{%- assign nb_group = 'エッセイ' -%}
+{%- if include.entry.magazines contains 'beer' or include.entry.tags contains 'ビール' -%}{%- assign nb_group = 'ビール' -%}
+{%- elsif include.entry.tags contains 'ヤングケアラー' or include.entry.tags contains 'ケア' or include.entry.path contains '-social-' -%}{%- assign nb_group = '暮らしと社会' -%}
+{%- elsif include.entry.magazines contains 'classical' or include.entry.categories contains '音楽' or include.entry.categories contains 'クラシック音楽' or include.entry.categories contains 'music' or include.entry.path contains '-schubert-' -%}{%- assign nb_group = 'クラシック' -%}
+{%- elsif include.entry.magazines contains 'germany-diary' or include.entry.path contains '-chopin-competition-' -%}{%- assign nb_group = '留学日記' -%}
+{%- endif -%}

@@ -35,9 +35,11 @@ tags: [年の瀬のクラシック, オペラ, ヘンゼルとグレーテル]
 
 ## クリスマスに、お菓子の家へ
 
-今日ご紹介するのは、{% assign related_music = site.posts | where: "slug", "humperdinck" | first %}{% if related_music %}<a href="{{ related_music.url | relative_url }}" style="color:#941b32;text-decoration:underline;text-underline-offset:.18em"><strong class="nb-person">フンパーディンク</strong></a>{% else %}<strong class="nb-person">フンパーディンク</strong>{% endif %}のオペラ『<strong class="nb-work">ヘンゼルとグレーテル</strong>』です。
+今日ご紹介するのは、<strong class="nb-person">フンパーディンク</strong>のオペラ『<strong class="nb-work">ヘンゼルとグレーテル</strong>』です。
 
-森で道に迷った兄妹が、お菓子でできた家を見つけます。ところが、そこに住んでいる魔女の方も、二人をおいしそうだなと思っている。あのお話です。
+{% assign related_music = site.posts | where: "slug", "humperdinck" | first %}{% if related_music %}若いころ、フンパーディンクはワーグナーのオペラ『<strong class="nb-work">パルジファル</strong>』の初演を手伝いました。舞台の景色が変わる前に演奏が終わってしまい、<a href="{{ related_music.url | relative_url }}" data-nb-event="nb_post_article_select">フンパーディンクがワーグナーの楽譜に数小節を書き足した</a>という話も残っています。
+
+{% endif %}森で道に迷った兄妹が、お菓子でできた家を見つけます。ところが、そこに住んでいる魔女の方も、二人をおいしそうだなと思っている。あのお話です。
 
 ドイツでは、**クリスマスの時期に家族で観に行くオペラの定番**です。今年も、ちょうど今日、12月26日に、{% include tip.html word="フランクフルト" desc="ドイツ中西部、マイン川沿いの都市です。ここではフランクフルト・アム・マインを指します。" %}の歌劇場で上演が予定されています。
 
