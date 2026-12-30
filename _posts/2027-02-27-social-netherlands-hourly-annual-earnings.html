@@ -1,0 +1,108 @@
+---
+layout: post
+title: 時給だけでは見えない、働く時間と一年の収入
+description: 時給が同じでも、年収まで同じとは限りません。オランダの統計から、給料の支払い対象になる時間と、働く人の割合の違いを見ます。
+excerpt: 時給が同じでも、年収まで同じとは限りません。オランダの統計から、給料の支払い対象になる時間と、働く人の割合の違いを見ます。
+date: 2027-02-27 17:00:00 +0900
+published: true
+permalink: /society/netherlands-hourly-annual-earnings/
+categories:
+- エッセイ
+tags:
+- 賃金格差
+- オランダ
+- 働き方
+---
+{% include nb-social-style.html %}
+<style>
+#nb-feb-a12{min-width:0} #nb-feb-a12 figure img{max-width:100%;height:auto}
+#nb-feb-a12 table{width: 100%; border-collapse: collapse; margin: 14px 0px; font-size: 0.92em; line-height: 1.5;}
+#nb-feb-a12 th,#nb-feb-a12 td{border: 1px solid rgb(208, 215, 222); padding: 8px 10px; text-align: left; vertical-align: top;}
+#nb-feb-a12 th{background-color: rgb(238, 245, 253); color: rgb(21, 101, 192); font-weight: bold;}
+#nb-feb-a12 .term-tip.nb-tip-ready > .tip-text{z-index: 1000; inset: auto; width: min(15rem, -24px + 100vw); max-height: calc(-24px + 100dvh); overflow-y: auto; white-space: normal; overflow-wrap: anywhere; line-height: 1.6; position: fixed !important; transform: none !important;}
+@media (forced-colors: active){
+#nb-feb-a12 .term-tip.nb-tip-ready > .tip-text{border: 1px solid canvastext;}
+}
+@media screen and (max-width: 600px){
+#nb-feb-a12 table{display: block; overflow-x: auto; white-space: normal; overflow-wrap: anywhere; font-size: 14px; text-size-adjust: 100%;}
+#nb-feb-a12 th,#nb-feb-a12 td{padding: 6px 8px; font-size: 14px;}
+}
+#nb-feb-a12 table{max-width: 100%;}
+#nb-feb-a12 img{height: auto;}
+#nb-feb-a12 .term-tip.nb-tip-ready:not(.nb-place):not(.nb-person):not(.nb-date){color: rgb(23, 107, 50);}
+#nb-feb-a12 .term-tip.nb-tip-ready.nb-term{color: var(--nb-term-ink);}
+#nb-feb-a12 .museum-outer,#nb-feb-a12 .datafig{margin: 1.6rem 0px; padding: 0.9rem 0px 1rem; border-top: 1px solid rgb(203, 188, 173); border-bottom: 1px solid rgb(203, 188, 173);}
+#nb-feb-a12 .museum-outer img{display: block; width: 100%; height: auto; margin: 0px auto 0.65em; border-radius: 0.12rem;}
+#nb-feb-a12 .museum-outer figcaption,#nb-feb-a12 .datafig figcaption,#nb-feb-a12 .datanote{line-height: 1.65; text-align: left; display: block; color: rgb(84, 72, 60);}
+#nb-feb-a12 .museum-outer figcaption,#nb-feb-a12 .datanote{font-size: 0.85rem;}
+#nb-feb-a12 .datafig figcaption{font-weight: 700; font-size: 1rem; margin: 0px 0px 0.8rem;}
+#nb-feb-a12 .datafig{container: nb-data / inline-size;}
+#nb-feb-a12 .datafig table{width: 100%; max-width: 100%; table-layout: fixed; display: table; margin: 0px; background: transparent; border-collapse: collapse; line-height: 1.65; font-size: 0.91rem;}
+#nb-feb-a12 .datafig th,#nb-feb-a12 .datafig td{border-width: 0px 0px 1px; border-top-style: initial; border-right-style: initial; border-left-style: initial; border-top-color: initial; border-right-color: initial; border-left-color: initial; border-image: initial; border-bottom-style: solid; border-bottom-color: rgb(216, 205, 191); padding: 0.48rem 0.25rem; background: transparent; text-align: right; color: inherit; font-variant-numeric: tabular-nums;}
+#nb-feb-a12 .datafig thead th{border-bottom: 1.5px solid rgb(132, 112, 94);}
+#nb-feb-a12 .datafig th:first-child{width: 48%; text-align: left;}
+#nb-feb-a12 .datanote{margin-top: 0.65rem;}
+@media (max-width: 600px){
+#nb-feb-a12 .datafig th,#nb-feb-a12 .datafig td{font-size: 0.875rem;}
+}
+@media (max-width: 380px){
+#nb-feb-a12 .datafig table{font-size: 0.85rem;}
+}
+#nb-feb-a12 .nl-archive{margin: 1.1rem auto 1.25rem; max-width: 33rem;}
+#nb-feb-a12 .nl-care .nl-context{font-size: 0.87rem; margin: -0.35rem 0px 0.85rem; color: rgb(84, 72, 60);}
+#nb-feb-a12 .nl-bars{font-family: system-ui, "Noto Sans CJK JP", sans-serif; line-height: 1.4; letter-spacing: 0px;}
+#nb-feb-a12 .nl-row,#nb-feb-a12 .nl-axis{display: grid; grid-template-columns: 2.6rem minmax(0px, 1fr) 3.85rem; column-gap: 0.5rem; align-items: center;}
+#nb-feb-a12 .nl-row{margin: 0px 0px 0.58rem;}
+#nb-feb-a12 .nl-who{font-size: 0.9rem; font-weight: 600;}
+#nb-feb-a12 .nl-row b{text-align: right; white-space: nowrap; font-size: 0.92rem; font-variant-numeric: tabular-nums; color: rgb(59, 53, 50);}
+#nb-feb-a12 .nl-track{position: relative; display: block; height: 0.88rem; background: rgb(238, 233, 224); border-inline: 1px solid rgb(158, 149, 139); box-sizing: border-box;}
+#nb-feb-a12 .nl-track::after{content: ""; position: absolute; left: 50%; inset-block: -0.08rem; border-left: 1px dashed rgb(133, 121, 109);}
+#nb-feb-a12 .nl-track i{display: block; height: 100%; background: rgb(112, 80, 61);}
+#nb-feb-a12 .nl-axis{grid-template-rows: auto; color: rgb(81, 73, 65); font-size: 0.77rem; position: relative;}
+#nb-feb-a12 .nl-axis span{grid-area: 1 / 2; font-variant-numeric: tabular-nums;}
+#nb-feb-a12 .nl-axis span:first-child{justify-self: start;}
+#nb-feb-a12 .nl-axis span:nth-child(2){justify-self: center;}
+#nb-feb-a12 .nl-axis span:last-child{justify-self: end;}
+@media (max-width: 350px){
+#nb-feb-a12 .nl-row,#nb-feb-a12 .nl-axis{grid-template-columns: 2.25rem minmax(0px, 1fr) 3.1rem; column-gap: 0.35rem;}
+}
+</style>
+<div class="nb-social nb-feb-article" id="nb-feb-a12">
+<p>求人票に「時給<span class="nb-quantity">1,500円</span>」とあっても、その仕事を一年続けたときに得られる収入は、まだ分かりません。ひと月に何時間働けるでしょうか。毎月<span class="nb-quantity">160時間</span>なら、同じ条件で12か月働くと年<span class="nb-quantity">288万円</span>。毎月<span class="nb-quantity">120時間</span>なら年<span class="nb-quantity">216万円</span>です。税を引く前の単純な例で、賞与や手当は入れていません。<strong>この例では、時給が同じでも、働く時間の違いで一年の収入に72万円の差が生まれます。</strong></p>
+<p>男女の賃金の差についても、まず「何の差を見ているか」で話が変わります。<span class="term-tip nb-place" aria-describedby="loc-nl" aria-label="オランダ" tabindex="0">オランダ<span class="tip-text" id="loc-nl">ヨーロッパ北西部、ドイツとベルギーに接し、北海に面する国。</span></span>を例に、給料が支払われる時間と、仕事に就いている人の割合を順番に見てみます。</p>
+<h2>オランダで短時間の仕事が広まったわけ</h2>
+<p>第二次世界大戦後のオランダでは、夫が外で働き、妻が家事を担う家庭が多く、結婚を機に仕事を辞める女性も珍しくありませんでした。<span class="nb-date">1950～60年代</span>、人手不足に悩んだ電機メーカーの<span class="nb-organization">フィリップス</span>などが、結婚した女性を採用し始めます。家事を続けながら働けるように用意したのが、勤務時間の短い<span class="term-tip nb-term" aria-describedby="parttime-tip" aria-label="パートタイム" tabindex="0">パートタイム<span class="tip-text" id="parttime-tip">その職場でフルタイムとされる時間よりも短い時間で働くこと。</span></span>の仕事でした。</p>
+<p>その後、短時間勤務は、企業の人手不足とは別の理由でも広がります。<span class="nb-date">1980年代初め</span>には、逆に、仕事に就けない人が増えました。そこで労働組合と経営者団体は、賃上げを抑える代わりに、一人あたりの労働時間を短くする方針で合意しました。これが1982年の<span class="term-tip nb-term" aria-describedby="wa-tip" aria-label="ワッセナー合意" tabindex="0">ワッセナー合意<span class="tip-text" id="wa-tip">1982年にオランダの労働組合と経営者団体が結んだ合意。賃上げを抑えることと労働時間を短くすることを組み合わせ、雇用を増やそうとした。</span></span>です。<strong>一人が長く働くより、限られた仕事をもっと多くの人で分けようという考えでした。</strong></p>
+<figure class="museum-outer nl-archive"><img src="data:image/jpeg;base64,{% include feb-2027-media/a12-1.jpg.b64 %}" width="960" height="628" alt="机に書類を広げ、ワッセナー合意の署名の席に並ぶ二人の経営者団体代表。" loading="lazy" decoding="async"><figcaption>1982年11月24日、ワッセナー合意の署名に臨んだ経営者側の代表たち。</figcaption></figure>
+<p>折しもサービス業が成長し、店が混む時間帯などに人手を増やしたい企業では、短い勤務時間の求人が増えました。そうした求人に応じたのが、新たに働き始めた多くの女性たちです。<span class="nb-date">1996年</span>には、勤務時間の長さだけを理由に、賃金などの待遇に不当な差をつけることも法律で禁じられました。こうして、<strong>夫婦が二人とも働く家庭でも、夫はフルタイム、妻は短時間という組み合わせが広まりました。</strong>この違いは、収入の数字にどう表れるでしょうか。</p>
+<h2>時給の差と、働く時間の差</h2>
+<p><span class="nb-organization">欧州連合（EU）の統計局</span>が公表した<span class="nb-date">2022年</span>のデータによると、オランダで調査対象となった、会社などに雇われて働く人の税引き前の平均時給は、男性が22.5ユーロ、女性が19.4ユーロでした。職種や勤続年数の違いをそろえずに比べると、女性の平均時給は男性より<span class="nb-quantity">14.0%</span>低いという結果でした。同じ会社で同じ仕事をする二人の時給を比べた数字ではありません。</p>
+<figure class="datafig"><figcaption id="tbl-title">働いている人の賃金・時間と、就業している人の割合</figcaption><table aria-labelledby="tbl-title" aria-describedby="tbl-note"><thead><tr><th scope="col">オランダ・2022年</th><th scope="col">男性</th><th scope="col">女性</th></tr></thead><tbody><tr><th scope="row">平均時給（ユーロ）</th><td>22.5</td><td>19.4</td></tr><tr><th scope="row">賃金の支払対象時間<br>月平均（時間）</th><td>145</td><td>110</td></tr><tr><th scope="row">15～64歳の就業率</th><td>85.4%</td><td>78.1%</td></tr></tbody></table><small class="datanote" id="tbl-note">出典：EU統計局、表3。上の二行は雇われて働く人について、最後の一行は15～64歳の住民全体について調べたものです。</small></figure>
+<p>次に、賃金が支払われる時間を比べてみます。一か月あたり男性145時間、女性110時間でした。平均で35時間の開きがあります。同じ時給の二人であれば、賃金が支払われる時間の短いほうが、月々の収入は少なくなります。</p>
+<p>ここまでは、雇われて働く人の給料の話です。ところで、子育てのために仕事を辞めた人には、今の時給はありません。その人は「時給が低い人」として集計されるのではなく、時給を調べる相手から外れます。</p>
+<p>では、仕事に就いているのはそもそも何人でしょうか。表の最後の行、<span class="term-tip nb-term" aria-describedby="em-tip" aria-label="就業率" tabindex="0">就業率<span class="tip-text" id="em-tip">ここでは、15～64歳の人のうち、雇われて働く人や自営業者など、仕事に就いている人が占める割合。</span></span>を見ると、オランダの15～64歳の男性100人のうち約85人、同じ年齢層の女性100人のうち約78人が働いていました。ここでいう100人には、仕事をしていない人も入ります。フルタイムでも、週に数時間だけ働いていても、就業率では同じ「働いている一人」です。</p>
+<p><strong>一時間いくらか、月に何時間分の給料を受け取るか、そもそも何人が働いているか。</strong>この三つを合わせて、EU統計局は、働く年齢の男女の間で稼ぎにどれほど差があるかを推計しています。オランダでは、男性を100とすると女性は約60。時給だけなら<span class="nb-quantity">14.0%</span>だった差が、働く時間と就業率まで含めると<span class="nb-quantity">40.3%</span>になります。これは一人ひとりの年収を集計して比べた数字ではありません。</p>
+<h2>子どもが生まれたあと、誰の働く時間が変わるのか</h2>
+<p>勤務時間の男女差は、いつ広がるのでしょうか。<span class="nb-organization">オランダ統計局</span>は、第一子が生まれる前に働いていた人たちに注目しました。下の図は、その子が生まれたあとに働く時間を短くした人と、仕事を辞めた人を合わせた割合です。</p>
+<figure class="datafig nl-care" aria-labelledby="parent-chart-title"><figcaption id="parent-chart-title">第一子が生まれたあと、勤務時間を減らした、または仕事を辞めた人の割合</figcaption>
+<div class="nl-context">オランダ｜2019～2020年</div>
+<div class="nl-bars" role="img" aria-label="母親44.5パーセント、父親6.6パーセント。母親と父親をそれぞれ100パーセントとして比較。">
+<div class="nl-row" aria-hidden="true"><span class="nl-who">母親</span><span class="nl-track"><i style="width:44.5%"></i></span><b>44.5%</b></div>
+<div class="nl-row" aria-hidden="true"><span class="nl-who">父親</span><span class="nl-track"><i style="width:6.6%"></i></span><b>6.6%</b></div>
+<div aria-hidden="true" class="nl-axis"><span>0</span><span>50</span><span>100%</span></div></div>
+<small class="datanote">対象は第一子の誕生前に働いていた15～64歳の人。在学中の人を除きます。出典：オランダ統計局。</small></figure>
+<p>どの家庭でも同じように分担しているわけではありません。それでも、働く時間を減らすか仕事を離れたのは、母親では半数近く、父親では一割に届きませんでした。</p>
+<p>たとえば、夫婦の一方が仕事を早く切り上げて、保育園に迎えに行くとします。迎えの時間に給料は出ません。しかし、<strong>もう一人が夕方まで働けるのは、代わりに迎えに行く人がいるからです。</strong></p>
+<p>短時間で働くこと自体が問題なのではありません。子どもと過ごしたくて勤務を減らす人と、預け先が見つからず短い時間しか働けない人は、統計ではどちらも同じ短時間勤務です。オランダ統計局が、13歳未満の子を育てながら短時間で働く母親に尋ねたところ、5人に1人が、質のよい保育を手ごろな料金で利用できれば、働く時間を延ばしたいと答えました。</p>
+<h2>働く時間の差は、老後にも残るのか</h2>
+<p>夫婦の給与を合わせれば、いまの生活には十分かもしれません。けれども、子育てのために長く勤務時間を減らした人が、老後に自分で受け取る年金には、その間の働き方が影響するのでしょうか。</p>
+<p>オランダでは、国から受け取る基礎年金（AOW）は、原則として加入していた年数に応じて積み上がります。週に何時間働いたかで決まるわけではありません。一方、勤務先を通じて積み立てる年金では、給料や勤めた期間が将来受け取る額に関わります。勤務を減らして給料が下がれば、その影響は今月の家計だけでなく、将来自分が受け取る上乗せ分にも及びます。</p>
+<p>子どもと過ごしたい時期に、働く時間を減らせるのは短時間勤務のよさです。私は、子どもの手が離れたときに、希望すれば勤務時間を戻せることも、同じくらい大切だと思います。<strong>家計が回っているかどうかと、家族の世話を引き受けた人が自分の収入で老後まで暮らせるかどうかは、別の話です。</strong></p>
+<details class="nb-detail"><summary>関連記事｜家族の介護が進学や就職に影響するとき</summary><p>家族の世話に時間を割くため、自分の収入を得る機会が狭まることは、就職前にも起こります。<a href="https://hk250109.github.io/%E3%82%A8%E3%83%83%E3%82%BB%E3%82%A4/2026/12/21/young-carers.html">祖母の介護をしていたことは、履歴書のどこに書けばいいのでしょうか。</a>では、介護のために高校を辞めた男性について考えました。</p></details>
+<details class="nb-detail nb-caution"><summary>時給の差14.0%と、三つを合わせた差40.3%の読み方</summary><p>EU統計局は「平均時給 × 一か月あたりの平均支払時間 × 就業率」を男女別に計算し、女性の値が男性より何パーセント低いかを示しています。それぞれの差を足した数字ではありません。表の時給や時間は丸めた値なので、表だけで計算すると公表値とはわずかに異なります。</p><p>時給と支払時間は、原則として従業員10人以上の企業などを対象にした賃金構造調査の値です。農林漁業や公務などは含みません。就業率は別の労働力調査の値で、自営業者なども働いている人に含みます。冒頭の円で示した年収は、働く時間による違いを見るための架空の例です。</p></details>
+<details class="nb-detail nb-sources"><summary>参考資料・写真と図表の出典</summary>
+<p>短時間勤務の歴史：<a href="https://www.rijksfinancien.nl/sites/default/files/rapporten/deeltijdwerk/Rapport-IBO-Deeltijd.pdf#page=29">オランダ政府の調査報告書『De(el)tijd zal het leren』第3.1節「オランダの短時間勤務はどう広まったか」</a>、<a href="https://www.stvda.nl/nl/publicaties/akkoord-van-wassenaar">労働組合と経営者団体の協議機関・労働財団によるワッセナー合意の解説と原文</a>（オランダ語）。<a href="https://longreads.cbs.nl/dearbeidsmarktincijfers-2022/lonen-en-loonkosten/">オランダ統計局の2022年の集計</a>では、女性の仕事の77%、男性の仕事の36%がパートタイムでした。雇われて働く人の人数ではなく、仕事の件数を数えた割合です。</p>
+<p>写真：Rob C. Croes／Anefo撮影、オランダ国立公文書館所蔵、写真番号932-4155。<a href="https://commons.wikimedia.org/wiki/File:Van_Veen_(VNO)_links_en_Van_Eijkelenburg_(NCW)_tijdens_het_ondertekenen,_Bestanddeelnr_932-4155.jpg">所蔵情報と画像</a>（<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>）。縮小版を掲載しました。</p>
+<p>時給・時間・就業率の表：<a href="https://ec.europa.eu/eurostat/documents/3888793/23258284/KS-01-26-017-EN-N.pdf#page=24">EU統計局『EUの男女間賃金格差』表3・第4.3節</a>（英語、2026年改訂版）。© European Union, 2026、<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。オランダの2022年の値を抜粋し、日本語の表にしました。</p>
+<p>子どもの誕生と働き方の図：<a href="https://longreads.cbs.nl/emancipatiemonitor-2022/werken-en-zorgen/">オランダ統計局『Emancipatiemonitor 2022』表5.1.2</a>（オランダ語）。母親は「時間を減らした」39.3%と「仕事を辞めた」5.2%の合計、父親は同じ二項目を合わせた公表値です。表の数値をもとに作図しました（<a href="https://www.cbs.nl/en-gb/over-ons/website/copyright">統計局の利用条件</a>、CC BY 4.0）。保育については<a href="https://www.cbs.nl/en-gb/news/2023/10/division-of-work-and-care-between-parents-often-different-than-desired">同局の2022年の調査</a>（英語）。</p>
+<p>年金：オランダ政府による<a href="https://www.netherlandsworldwide.nl/aow-pension-abroad/what-is-aow">国の基礎年金の説明</a>、<a href="https://www.netherlandsworldwide.nl/retiring/how-much-pension">勤務先を通じて積み立てる年金との違い</a>（英語）と、<a href="https://www.rijksoverheid.nl/themas/werk/pensioen/vraag-en-antwoord/pensioen/hoeveel-pensioen-bouw-ik-op">年金額を左右する条件</a>（オランダ語）。</p></details></div>
