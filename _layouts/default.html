@@ -571,12 +571,12 @@
       document.addEventListener("scroll",refresh,{passive:true,capture:true});
     });
   </script>
-<link rel="stylesheet" href="{{ '/assets/css/nb-reader.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/nb-reader.css?v=' | append: site.github.build_revision | relative_url }}">
 {% if page.layout == 'post' or page.url == '/beethoven/' %}
 <link rel="stylesheet" href="{{ '/assets/css/nb-post.css' | relative_url }}">
 {% endif %}
 {% if page.url == '/series/' %}<link rel="stylesheet" href="{{ '/assets/css/nb-collections.css' | relative_url }}">{% endif %}
-<script defer src="{{ '/assets/js/nb-reader.js' | relative_url }}"></script>
+<script defer src="{{ '/assets/js/nb-reader.js?v=' | append: site.github.build_revision | relative_url }}"></script>
 </head>
 
 <body>
