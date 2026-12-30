@@ -1,7 +1,7 @@
 {%- assign nb_tt = include.entry.title | split: '｜' -%}
 {%- assign nb_tt_first = nb_tt | first -%}
 {%- if nb_tt.size > 1 -%}
-{%- if nb_tt_first contains '年の瀬のクラシック' or nb_tt_first == 'ビール小噺' -%}
+{%- if nb_tt_first contains '年の瀬のクラシック' or nb_tt_first == 'ビール小噺' or nb_tt_first contains 'シューベルト生誕230年特集' -%}
 <span class="nb-kicker">{{ nb_tt_first | escape }}</span>{{ nb_tt | shift | join: '｜' | escape }}
 {%- else -%}{% include nb-heading.html entry=include.entry %}{%- endif -%}
 {%- else -%}{% include nb-heading.html entry=include.entry %}{%- endif -%}

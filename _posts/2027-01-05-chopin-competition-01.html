@@ -13,12 +13,8 @@ tags: [ショパンコンクール, ショパン, ベルリン, 留学]
 series: ショパンコンクールを現地で聴いて
 nb_episode: 1
 ---
+{% include nb-chopin-style.html %}
 <style>
-.nb-chopin{font-size:1rem}
-.nb-chopin .nb-date{background:linear-gradient(transparent 81%,#ffdc74 81%);color:#765100;font-weight:700;padding:0}
-.nb-chopin .nb-place{background:linear-gradient(transparent 81%,#ead3ff 81%);color:#702599!important;font-weight:700;border-bottom-color:#702599}
-.nb-chopin .guide-box{border:1px solid #d9d0c3;background:#faf8f1;padding:clamp(.7rem,2.6vw,1.1rem);border-radius:.3rem;min-width:0}
-.nb-chopin .guide-box figcaption{font-weight:700;margin:0 0 .8rem;color:#312c29;line-height:1.65}
 .nb-chopin .guide-caption{display:block;line-height:1.7;font-size:.82rem;margin:.7em 0 0;color:#605853}
 .nb-chopin .clock-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,0.62fr) minmax(0,1fr);gap:.4rem;align-items:center;text-align:center}
 .nb-chopin .clock-card{background:#fff;border:1px solid #ded8ce;padding:.45em .3em;min-width:0;line-height:1.65}
@@ -47,10 +43,6 @@ nb_episode: 1
 .nb-chopin .rail-middle{color:#74553e;font-size:.8rem;font-weight:700;overflow-wrap:anywhere}
 .nb-chopin .rail-line{position:relative;height:2px;background:#a58c6e;margin:.5em .3em}
 .nb-chopin .rail-line::after{content:"";position:absolute;border-left:7px solid #a58c6e;border-top:5px solid transparent;border-bottom:5px solid transparent;right:-1px;top:-4px}
-.nb-chopin .nb-sources{border:1px solid #dbd2c4;border-radius:4px;padding:0 .75em;background:#faf8f1}
-.nb-chopin .nb-sources summary{padding:.6em 0}
-.nb-chopin .nb-sources ol{padding-left:1.45em}
-.nb-chopin .return{display:inline-block;margin-left:.5em;font-size:.8em}
 @media(max-width:430px){.nb-chopin .clock-row{gap:.2rem}
 .nb-chopin .clock-card{padding:.4em .25em}
 .nb-chopin .clock-card>span{font-size:.78rem}
@@ -60,10 +52,6 @@ nb_episode: 1
 .nb-chopin .rail-route{gap:.18em;padding:.55em .2em}
 .nb-chopin .rail-route b{font-size:.83rem}
 .nb-chopin .rail-route small,.nb-chopin .rail-middle{font-size:.72rem}}
-.nb-chopin .nb-series-nav{border-top:1px solid #d9d0c3;margin:2em 0 1em;padding-top:1em;line-height:1.65}
-.nb-chopin .nb-series-nav ol{padding-left:1.3rem;margin:.65em 0}.nb-chopin .nb-series-nav li{margin:.4em 0}.nb-chopin .nb-series-nav a{color:#185a96;text-decoration:underline;text-underline-offset:.15em}
-.nb-chopin .term-tip .tip-text{font-weight:400}
-
 </style>
 <div class="nb-chopin">
 
@@ -71,7 +59,7 @@ nb_episode: 1
 <p><mark class="nb-date">2025年10月</mark>から半年間、私はドイツの<span class="term-tip nb-place" aria-describedby="tip-berlin">ベルリン<span class="tip-text" id="tip-berlin">ドイツの首都。国の北東部にあります。</span></span>へ交換留学をしていました。</p>
 <p><strong>理系の学生である私が海外留学を考えるようになったきっかけは、意外にも、ポーランドで開催されるショパンコンクールでした。</strong></p>
 <h2>お風呂で聴いていたショパンコンクール</h2>
-<p>私は漫画やアニメの『<strong>ピアノの森</strong>』が好きで、その作品を通してショパンコンクールに憧れるようになりました。もちろん、出場する側ではなく、聴く側としての憧れです。</p>
+<p>私は漫画やアニメの『<strong class="nb-work">ピアノの森</strong>』が好きで、その作品を通してショパンコンクールに憧れるようになりました。もちろん、出場する側ではなく、聴く側としての憧れです。</p>
 <p>ポーランドの<span class="term-tip nb-place" aria-describedby="tip-warsaw">ワルシャワ<span class="tip-text" id="tip-warsaw">ポーランドの首都。国の中央よりやや東にあり、ショパンコンクールが開かれる街です。</span></span>で原則5年に一度開かれるこの大会では、世界中から集まったピアニストが<span class="nb-person">ショパン</span>の作品を演奏します。</p>
 <p><mark class="nb-date">2021年10月</mark>の第18回大会では、<span class="nb-person">反田恭平</span>さんが第2位、<span class="nb-person">小林愛実</span>さんが第4位に入賞しました。<sup class="nb-ref" id="r1"><a href="#s1" aria-label="参考資料1">1</a></sup> 友人と注目のピアニストについて話したり、YouTubeの配信を聴いたりして、私も日本にいながらコンクールを楽しんでいました。</p>
 <figure class="guide-box" aria-labelledby="clock-label">
@@ -147,4 +135,3 @@ nb_episode: 1
 </nav>
 {% endif %}
 </div>
-<script>(function(){const box=document.getElementById("chopin-sources");function show(hash){if(/^#s[1-2]$/.test(hash))box.open=true}document.addEventListener("click",e=>{const a=e.target.closest("a[href^='#']");if(a)show(a.getAttribute("href"))});window.addEventListener("hashchange",()=>show(location.hash));show(location.hash);})();</script>

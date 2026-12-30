@@ -13,17 +13,9 @@ tags: [ショパンコンクール, ショパン, ワルシャワ, ホール音�
 series: ショパンコンクールを現地で聴いて
 nb_episode: 3
 ---
+{% include nb-chopin-style.html %}
 <style>
-.nb-chopin{font-size:1rem}
-.nb-chopin .nb-date{background:linear-gradient(transparent 81%,#ffdc74 81%);color:#765100;font-weight:700;padding:0}
-.nb-chopin .nb-place{background:linear-gradient(transparent 81%,#ead3ff 81%);color:#702599!important;font-weight:700;border-bottom-color:#702599}
-.nb-chopin .guide-box{border:1px solid #d9d0c3;background:#faf8f1;padding:clamp(.7rem,2.6vw,1.1rem);border-radius:.3rem;min-width:0}
-.nb-chopin .guide-box figcaption{font-weight:700;margin:0 0 .8rem;color:#312c29;line-height:1.65}
 .nb-chopin .guide-caption{display:block;line-height:1.7;font-size:.82rem;margin:.7em 0 0;color:#605853}
-.nb-chopin .nb-sources{border:1px solid #dbd2c4;border-radius:4px;padding:0 .75em;background:#faf8f1}
-.nb-chopin .nb-sources summary{padding:.6em 0}
-.nb-chopin .nb-sources ol{padding-left:1.45em}
-.nb-chopin .return{display:inline-block;margin-left:.5em;font-size:.8em}
 .nb-chopin .nb-photo{margin:1.35em auto 1.7em;background:#f8f6f1;border:1px solid #dbd2c4;border-radius:4px;padding:.7rem;min-width:0;max-width:490px}
 .nb-chopin .nb-photo img{display:block;margin:0 auto;max-width:100%!important;width:100%;height:auto;border-radius:2px;box-sizing:border-box}
 .nb-chopin .nb-photo figcaption{font-size:.83rem;line-height:1.65;margin:.7em .2em .1em;color:#605853;text-align:left}
@@ -47,10 +39,6 @@ nb_episode: 3
 @media(max-width:350px){.nb-chopin .seat-step{padding:.4em .35em}
 .nb-chopin .seat-step b{font-size:.88em}
 .nb-chopin .seat-legend{grid-template-columns:1fr}}
-.nb-chopin .nb-series-nav{border-top:1px solid #d9d0c3;margin:2em 0 1em;padding-top:1em;line-height:1.65}
-.nb-chopin .nb-series-nav ol{padding-left:1.3rem;margin:.65em 0}.nb-chopin .nb-series-nav li{margin:.4em 0}.nb-chopin .nb-series-nav a{color:#185a96;text-decoration:underline;text-underline-offset:.15em}
-.nb-chopin .term-tip .tip-text{font-weight:400}
-
 </style>
 <div class="nb-chopin">
 
@@ -143,4 +131,3 @@ nb_episode: 3
 </nav>
 {% endif %}
 </div>
-<script>(function(){const box=document.getElementById("chopin-sources");function show(hash){if(/^#s[1-2]$/.test(hash))box.open=true}document.addEventListener("click",e=>{const a=e.target.closest("a[href^='#']");if(a)show(a.getAttribute("href"))});window.addEventListener("hashchange",()=>show(location.hash));show(location.hash);})();</script>

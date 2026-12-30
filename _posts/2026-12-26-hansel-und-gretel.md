@@ -27,7 +27,7 @@ tags: [年の瀬のクラシック, オペラ, ヘンゼルとグレーテル]
 
 ……歌詞をつけてくださいとお願いしたのに、**ドレミで歌ってしまった方**、いらっしゃいませんか笑
 
-そうです。ヤマハ音楽教室のCMでおなじみの『**池の雨**』です。
+そうです。ヤマハ音楽教室のCMでおなじみの『<strong class="nb-work">池の雨</strong>』です。
 
 さて、このメロディーを、森の中で、たった一人で歌い始める女の子がいます。
 
@@ -35,7 +35,7 @@ tags: [年の瀬のクラシック, オペラ, ヘンゼルとグレーテル]
 
 ## クリスマスに、お菓子の家へ
 
-今日ご紹介するのは、{% assign related_music = site.posts | where: "slug", "humperdinck" | first %}{% if related_music %}<a href="{{ related_music.url | relative_url }}" style="color:#941b32;text-decoration:underline;text-underline-offset:.18em"><strong class="nb-person">フンパーディンク</strong></a>{% else %}<strong class="nb-person">フンパーディンク</strong>{% endif %}のオペラ『**ヘンゼルとグレーテル**』です。
+今日ご紹介するのは、{% assign related_music = site.posts | where: "slug", "humperdinck" | first %}{% if related_music %}<a href="{{ related_music.url | relative_url }}" style="color:#941b32;text-decoration:underline;text-underline-offset:.18em"><strong class="nb-person">フンパーディンク</strong></a>{% else %}<strong class="nb-person">フンパーディンク</strong>{% endif %}のオペラ『<strong class="nb-work">ヘンゼルとグレーテル</strong>』です。
 
 森で道に迷った兄妹が、お菓子でできた家を見つけます。ところが、そこに住んでいる魔女の方も、二人をおいしそうだなと思っている。あのお話です。
 
@@ -103,9 +103,9 @@ tags: [年の瀬のクラシック, オペラ, ヘンゼルとグレーテル]
 
 いよいよ、冒頭の曲です。
 
-<figure class="nb-embedded-video" markdown="0"><figcaption><strong>グレーテルの『森の小人』を聴く</strong><small>35分05秒から</small></figcaption><iframe width="560" height="315" src="https://www.youtube.com/embed/902hi8J4aTo?si=V5JCxhNQXhi8zman&amp;start=2105" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></figure>
+<figure class="nb-embedded-video" markdown="0"><figcaption><strong>グレーテルの『<strong class="nb-work">森の小人</strong>』を聴く</strong><small>35分05秒から</small></figcaption><iframe width="560" height="315" src="https://www.youtube.com/embed/902hi8J4aTo?si=V5JCxhNQXhi8zman&amp;start=2105" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></figure>
 
-もともとドイツで親しまれてきた童謡『**Ein Männlein steht im Walde**』。日本で『**池の雨**』として知られるメロディーに乗せて、グレーテルは、こんな**なぞなぞ**を歌っています。
+もともとドイツで親しまれてきた童謡『<strong class="nb-work">Ein Männlein steht im Walde</strong>』。日本で『<strong class="nb-work">池の雨</strong>』として知られるメロディーに乗せて、グレーテルは、こんな**なぞなぞ**を歌っています。
 
 <div style="padding:1.15em;margin:1.5em 0;background:#f6f1df;border-radius:14px;color:#393221;line-height:1.95">
 森の中に、小さな男が一人。<br>
@@ -140,9 +140,9 @@ tags: [年の瀬のクラシック, オペラ, ヘンゼルとグレーテル]
 
 そこへ、子供たちの目に砂をまいて眠りを誘う、砂男がやってきます。眠くなった二人は、いつものように、寝る前のお祈りをします。
 
-**『夕べの祈り』です。**
+**『<strong class="nb-work">夕べの祈り</strong>』です。**
 
-[♪ 二人の『夕べの祈り』を聴く（46分30秒から）](https://www.youtube.com/watch?v=902hi8J4aTo&t=2790s)
+[♪ 二人の『<strong class="nb-work">夕べの祈り</strong>』を聴く（46分30秒から）](https://www.youtube.com/watch?v=902hi8J4aTo&t=2790s)
 
 夜、私が眠るときには、14人の天使が私を囲んでくれる。
 
@@ -158,7 +158,7 @@ tags: [年の瀬のクラシック, オペラ, ヘンゼルとグレーテル]
 
 しかし、**ここから、二人が今しがた歌ったことが、本当に舞台の上で起こります。**
 
-<figure class="nb-embedded-video" markdown="0"><figcaption><strong>そのまま続きを聴く『夢のパントマイム』</strong><small>49分01秒から</small></figcaption><iframe width="560" height="315" src="https://www.youtube.com/embed/902hi8J4aTo?si=_zA8JokoHtbLaEJd&amp;start=2941" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></figure>
+<figure class="nb-embedded-video" markdown="0"><figcaption><strong>そのまま続きを聴く『<strong class="nb-work">夢のパントマイム</strong>』</strong><small>49分01秒から</small></figcaption><iframe width="560" height="315" src="https://www.youtube.com/embed/902hi8J4aTo?si=_zA8JokoHtbLaEJd&amp;start=2941" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></figure>
 
 二人は抱き合って、苔の上で眠っています。霧の中に光が差し、階段が現れ、小さな天使を先頭に、14人の天使が降りてきます。台本には、そう書いてあります。
 
@@ -166,7 +166,7 @@ tags: [年の瀬のクラシック, オペラ, ヘンゼルとグレーテル]
 
 第2幕は、オペラにしては随分と歌が少ないように思います。しかし、ここで二人に「天使が来たよ！」などと歌われては困りますよね。せっかく寝ついたところですから笑
 
-ところで、先ほどの『**夕べの祈り**』、どこかで一度聴いたような気がしませんか。
+ところで、先ほどの『<strong class="nb-work">夕べの祈り</strong>』、どこかで一度聴いたような気がしませんか。
 
 <figure class="nb-embedded-video" markdown="0"><figcaption><strong>オペラのいちばん最初に戻る</strong><small>冒頭から</small></figcaption><iframe width="560" height="315" src="https://www.youtube.com/embed/902hi8J4aTo?si=K8LPISZjXvcwwebn" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></figure>
 
@@ -281,9 +281,9 @@ tags: [年の瀬のクラシック, オペラ, ヘンゼルとグレーテル]
 <details markdown="0">
 <summary>全曲を聴く・参考資料</summary>
 <ul>
-<li><a href="https://www.youtube.com/watch?v=902hi8J4aTo&t=0s">Brilliant Classics『Hänsel und Gretel』全曲録音</a> ／ <a href="https://www.brilliantclassics.com/media/1212666/95121-Humperdinck-COMPLETE-Liner-notes-Download.pdf">ドイツ語台本と配役（PDF）</a>。天使などの舞台の描写は台本に基づきます。演出によって変わります。</li>
+<li><a href="https://www.youtube.com/watch?v=902hi8J4aTo&t=0s">Brilliant Classics『<strong class="nb-work">Hänsel und Gretel</strong>』全曲録音</a> ／ <a href="https://www.brilliantclassics.com/media/1212666/95121-Humperdinck-COMPLETE-Liner-notes-Download.pdf">ドイツ語台本と配役（PDF）</a>。天使などの舞台の描写は台本に基づきます。演出によって変わります。</li>
 <li><a href="https://www.staatsoperette.de/spielplan/a-z/haensel-und-gretel/">ドレスデン国立オペレッタ劇場の作品紹介</a> ／ <a href="https://oper-frankfurt.de/de/spielplan/haensel-und-gretel_5/?id_datum=4841">フランクフルト歌劇場の公演日程</a></li>
 <li><a href="https://www.schott-music.com/de/haensel-und-gretel-no152946.html">楽譜出版社ショットの配役表</a></li>
-<li><a href="https://www.yamaha.com/ja/about/experience/innovation-road/information/2022/00030/">ヤマハによるCM曲の紹介</a> ／ <a href="https://www.worldfolksong.com/songbook/germany/mannlein-steht-walde.html">『池の雨』とドイツの童謡</a> ／ <a href="https://www.singkinderlieder.de/fileadmin/Noten_PDF_mit_Grafik/009-Sing-Kinderlieder-Ein-Maennlein-steht-im-Walde-Noten.pdf">童謡の楽譜（PDF）</a></li>
+<li><a href="https://www.yamaha.com/ja/about/experience/innovation-road/information/2022/00030/">ヤマハによるCM曲の紹介</a> ／ <a href="https://www.worldfolksong.com/songbook/germany/mannlein-steht-walde.html">『<strong class="nb-work">池の雨</strong>』とドイツの童謡</a> ／ <a href="https://www.singkinderlieder.de/fileadmin/Noten_PDF_mit_Grafik/009-Sing-Kinderlieder-Ein-Maennlein-steht-im-Walde-Noten.pdf">童謡の楽譜（PDF）</a></li>
 </ul>
 </details>

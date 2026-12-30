@@ -25,18 +25,18 @@ music_sources:
 
 こんにちは、<strong class="nb-person">さかた</strong>です！
 
-オペラ『**パルジファル**』の稽古中、ちょっと困ったことが起こりました。
+オペラ『<strong class="nb-work">パルジファル</strong>』の稽古中、ちょっと困ったことが起こりました。
 
 **主人公がお堂に着くところで、ちょうど音楽が終わる**はずでした。ところが、オーケストラが演奏を終えても、**舞台の上はまだ森の中**です。
 
 ## お堂の方から来てもらいましょう。
 
-1882年、{% include tip.html word="<span class='nb-place'>バイロイト</span>" desc="ドイツ南部、バイエルン州の北部にある町。ワーグナーが自作を上演するために建てた祝祭劇場があります。" color="#702599" %}で、作曲家の<strong class="nb-person">ワーグナー</strong>が『**パルジファル**』の初演を準備していたときのことです。
+1882年、{% include tip.html word="<span class='nb-place'>バイロイト</span>" desc="ドイツ南部、バイエルン州の北部にある町。ワーグナーが自作を上演するために建てた祝祭劇場があります。" color="#702599" %}で、作曲家の<strong class="nb-person">ワーグナー</strong>が『<strong class="nb-work">パルジファル</strong>』の初演を準備していたときのことです。
 
 第1幕で、主人公の青年パルジファルは、森の中から聖杯をまつるお堂へと案内されます。
 
 <details id="parsifal-story" markdown="0">
-<summary>『パルジファル』はどんなオペラ？（結末まで）</summary>
+<summary>『<strong class="nb-work">パルジファル</strong>』はどんなオペラ？（結末まで）</summary>
 <p><strong class="nb-person">ワーグナー</strong>が最後に書いた、全3幕のオペラです。お堂で騎士たちが守る「聖杯」とは、キリストが最後の晩餐で使ったと伝えられる杯です。騎士たちの王アムフォルタスは、敵に奪われた聖なる槍で脇腹を刺され、その傷が今も治りません。</p>
 <p>森からお堂へ案内されるパルジファルは、自分の名前さえ知らない青年です。目の前で王が痛みにうめいても、パルジファルは何も言えないままお堂を去ります。転機は、かつて王を誘惑した女性クンドリがパルジファルに口づけする場面です。その瞬間、<strong>パルジファルは王の痛みを自分の胸に感じます。</strong></p>
 <p>王を救おうと決めたパルジファルは、奪われた槍を取り戻します。長い旅の末に再びお堂にたどり着き、その槍の先を王の傷に当てると、ようやく傷はふさがります。</p>
@@ -58,7 +58,7 @@ music_sources:
 
 そこで、<strong class="nb-person">ワーグナー</strong>の曲に、ほんの数小節、音楽を書き足した人がいます。初演の準備を手伝っていた、<strong class="nb-person">エンゲルベルト・フンパーディンク</strong>です。
 
-そうです。あの『**ヘンゼルとグレーテル**』の作曲家です。
+そうです。あの『<strong class="nb-work">ヘンゼルとグレーテル</strong>』の作曲家です。
 
 ## 弟子の、そのまた弟子は？
 
@@ -68,16 +68,16 @@ music_sources:
 
 <details markdown="0"><summary>生徒の名前は、ジークフリート。お父さんは誰でしょうか。</summary>
 <p><strong class="nb-person">リヒャルト・ワーグナー</strong>です。</p>
-<p>『<strong>ジークフリート</strong>』というオペラを書いた人が、息子にも<strong class="nb-person">ジークフリート</strong>と名付けたんですよね。こちらの<strong class="nb-person">ジークフリート・ワーグナー</strong>も作曲家になりました。</p>
+<p>『<strong class="nb-work">ジークフリート</strong>』というオペラを書いた人が、息子にも<strong class="nb-person">ジークフリート</strong>と名付けたんですよね。こちらの<strong class="nb-person">ジークフリート・ワーグナー</strong>も作曲家になりました。</p>
 </details>
 
 ## このお祈り、いつ覚えたのでしょうか。
 
-では、<strong class="nb-person">フンパーディンク</strong>がオペラを書くにあたって、先生の<strong class="nb-person">ワーグナー</strong>から何を学んだのか。私は、『**ヘンゼルとグレーテル**』の、お祈りの場面がわかりやすいと思います。
+では、<strong class="nb-person">フンパーディンク</strong>がオペラを書くにあたって、先生の<strong class="nb-person">ワーグナー</strong>から何を学んだのか。私は、『<strong class="nb-work">ヘンゼルとグレーテル</strong>』の、お祈りの場面がわかりやすいと思います。
 
 森で道に迷った兄妹は、とうとう森の中で一晩を過ごすことになります。眠くなった二人は、寝る前にひざまずいて、手を合わせます。
 
-そこで二人が歌うのが『**夕べの祈り**』です。まずは、**二人が歌い出す、最初のひと節だけ**覚えておいてください。
+そこで二人が歌うのが『<strong class="nb-work">夕べの祈り</strong>』です。まずは、**二人が歌い出す、最初のひと節だけ**覚えておいてください。
 
 <figure class="nb-embedded-video" markdown="0"><figcaption><strong>第2幕｜眠る前の兄妹の歌を聴く</strong><small>46分30秒から</small></figcaption><iframe width="560" height="315" src="https://www.youtube.com/embed/902hi8J4aTo?si=Qim3iX8z6UsSlC7u&amp;start=2790" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></figure>
 
@@ -115,7 +115,7 @@ music_sources:
 
 ## 妹が兄に頼んだのは、たったの4曲
 
-ところで、そもそも誰が、この人に『**ヘンゼルとグレーテル**』を作曲してほしいと頼んだのでしょうか。
+ところで、そもそも誰が、この人に『<strong class="nb-work">ヘンゼルとグレーテル</strong>』を作曲してほしいと頼んだのでしょうか。
 
 妹の<strong class="nb-person">アーデルハイト・ヴェッテ</strong>です。
 
@@ -143,12 +143,12 @@ music_sources:
 
 **舞台の上でも、楽譜の上でも、先にお兄ちゃんを誘ったのは妹の方だったんですね。**
 
-{% assign related_music = site.posts | where: "slug", "hansel-und-gretel" | first %}{% if related_music %}<p><a href="{{ related_music.url | relative_url }}">♪ 『ヘンゼルとグレーテル』を第1幕から聴く｜年の瀬のクラシック①</a></p>{% endif %}
+{% assign related_music = site.posts | where: "slug", "hansel-und-gretel" | first %}{% if related_music %}<p><a href="{{ related_music.url | relative_url }}">♪ 『<strong class="nb-work">ヘンゼルとグレーテル</strong>』を第1幕から聴く｜年の瀬のクラシック①</a></p>{% endif %}
 
 <details markdown="0"><summary>参考資料・公演記録</summary>
 <ul>
-<li><a href="https://www.nntt.jac.go.jp/opera/parsifal/introduction/index.html">新国立劇場｜『パルジファル』のあらすじ</a></li>
-<li><a href="https://renaissancesociety.org/publishing/91/the-song-remains-the-same/">The Renaissance Society｜『パルジファル』の舞台転換と補筆</a></li>
+<li><a href="https://www.nntt.jac.go.jp/opera/parsifal/introduction/index.html">新国立劇場｜『<strong class="nb-work">パルジファル</strong>』のあらすじ</a></li>
+<li><a href="https://renaissancesociety.org/publishing/91/the-song-remains-the-same/">The Renaissance Society｜『<strong class="nb-work">パルジファル</strong>』の舞台転換と補筆</a></li>
 <li><a href="{{ page.music_sources.wagner }}">ライン地方史ポータル｜<strong class="nb-person">フンパーディンク</strong>の生涯と師弟関係</a></li>
 <li><a href="https://www.metopera.org/globalassets/discover/education/educator-guides/hansel-and-gretel/hanselandgretel.07-08.guide.pdf#page=14">メトロポリタン歌劇場｜祈りの動機</a></li>
 <li><a href="{{ page.music_sources.family }}#page=16">ワイマールのドイツ国民劇場｜兄妹の合作の経緯</a> ／ <a href="{{ page.music_sources.premiere }}">フンパーディンク音楽学校｜初演</a></li>

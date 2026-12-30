@@ -13,45 +13,7 @@ tags:
 - 家族留学
 - 育児
 ---
-<style>
-.post-content .nb-social .nb-photo{margin:1.35em auto 1.7em;background:#f8f6f1;border:1px solid #dbd2c4;border-radius:4px;padding:.7rem;min-width:0;max-width:490px}
-.post-content .nb-social .nb-photo img{display:block;margin:0 auto;max-width:100%!important;width:100%;height:auto;border-radius:2px;box-sizing:border-box}
-.post-content .nb-social .nb-photo figcaption{font-size:.83rem;line-height:1.65;margin:.7em .2em .1em;color:#605853;text-align:left}
-.post-content .nb-social .nb-photo.ticket{max-width:560px}
-.post-content .nb-social .nb-photo.sandwich{max-width:360px}
-@media(max-width:430px){.post-content .nb-social .nb-photo{padding:.52rem}}
-.post-content .nb-social>p{margin:.9em 0 1.05em;line-height:1.85}
-.post-content .nb-social>h2{margin:2.1em 0 .85em}
-.post-content .nb-social .nb-detail{border:1px solid #b5a38e;background:#f8f3ea;border-left:3px solid #87634f;border-radius:5px;margin:1.35em 0;padding:0 .8em}
-.post-content .nb-social .nb-detail summary{font-weight:700;cursor:pointer;padding:.65em 0;color:#43382b}
-.post-content .nb-social .nb-detail[open] summary{border-bottom:1px solid #cdbca6}
-.post-content .nb-social .nb-detail p{margin:.8em 0;line-height:1.8}
-.post-content .nb-social .nb-sources{border:1px solid #b5a38e;background:#f8f3ea;border-left:3px solid #87634f}
-.post-content .nb-social .social-figure{margin:1.8em 0;padding:.85em .65em 1em;background:linear-gradient(180deg,#faf5eb,#fff);border-top:2px solid #bba071;border-bottom:1px solid #e0d3bd}
-.post-content .nb-social .social-figure figcaption{font-size:1em;font-weight:700;line-height:1.6;color:#634d30;margin:0 0 .75em;letter-spacing:.01em}
-.post-content .nb-social .social-figure .note{display:block;line-height:1.65;color:#625d54;font-size:.81em;margin:.65em 0 0}
-.post-content .nb-social .social-timeline{list-style:none;padding:0;margin:0 0 0 .25em;position:relative}
-.post-content .nb-social .social-timeline li{display:grid;grid-template-columns:4.9em minmax(0,1fr);gap:.65em;align-items:start;padding:.65em 0 .65em .9em;margin:0;border-left:2px solid #c7b796;position:relative;line-height:1.65}
-.post-content .nb-social .social-timeline li::before{content:"";width:.63em;height:.63em;border-radius:50%;position:absolute;left:-.37em;top:1.15em;background:#a68958;border:2px solid #faf5eb;box-sizing:border-box}
-.post-content .nb-social .social-timeline li.focus::before{background:#607d5c;width:.8em;height:.8em;left:-.45em}
-.post-content .nb-social .social-timeline .year{font-size:1.05em;font-weight:700;color:#795a30;font-variant-numeric:tabular-nums;white-space:nowrap}
-.post-content .nb-social .social-timeline .event{font-size:.91em;min-width:0;overflow-wrap:anywhere}
-.post-content .nb-social .social-timeline .focus .year{color:#416239}
-.post-content .nb-social .social-figure .compare{margin:0;width:100%;table-layout:fixed;border-collapse:collapse;font-size:.91em;background:transparent;line-height:1.55}
-.post-content .nb-social .compare th,.post-content .nb-social .compare td{border:0;border-bottom:1px solid #e0d3bd;text-align:left;padding:.5em .32em;color:#443a2d;background:transparent;vertical-align:middle}
-.post-content .nb-social .compare th:first-child{width:4.5em}
-.post-content .nb-social .compare thead th{color:#634d30;border-bottom:1.5px solid #aa9878}
-.post-content .nb-social .compare .taught{color:#476841;font-weight:700}
-.post-content .nb-social .compare .part{font-weight:400;color:#655849}
-.post-content .nb-social .compare .arrow{font-size:.9em}
-.post-content .nb-social .compare .group-label{display:block;font-weight:700}
-.post-content .nb-social .compare .sub{display:block;font-size:.86em;color:#625d54}
-.post-content .nb-social .effect-note{border-left:3px solid #899c79;padding:.3em 0 .3em .75em;color:#374c30;margin:1.2em 0}
-.post-content .nb-social .effect-note b{font-size:1.3em;color:#416239}
-.post-content .nb-social .effect-note span{display:block;font-size:.83em;color:#665e53;margin:.15em 0 0}
-@media(max-width:450px){.post-content .nb-social>h2{margin-top:1.85em}.post-content .nb-social .social-figure{padding:.75em .35em}.post-content .nb-social .social-timeline li{grid-template-columns:4.25em minmax(0,1fr);gap:.45em;padding-left:.62em}.post-content .nb-social .social-timeline .event{font-size:.88em}.post-content .nb-social .compare{font-size:.84em}.post-content .nb-social .compare th:first-child{width:3.8em}}
-.visit-flow li{grid-template-columns:6.1em minmax(0,1fr)!important}.visit-flow .year{font-size:.89em!important}@media(max-width:450px){.visit-flow li{grid-template-columns:5.6em minmax(0,1fr)!important}}
-</style>
+{% include nb-social-style.html %}
 <div class="nb-social">
 
 <p>こんにちは、<strong class="nb-person">さかた</strong>です！</p>
@@ -59,10 +21,10 @@ tags:
 <p>昨年の<mark class="nb-date">11月7日</mark>、私が外務省の「ジェンダー次世代フォーラム」で聞いた話です。紹介してくださったのは、若者が子育て中の家庭を訪ねる「家族留学」を運営するNPO法人manmaの代表理事、<strong class="nb-person">越智未空</strong>さんでした。<sup class="nb-ref" id="r1"><a href="#s1" aria-label="参考資料1">1</a></sup></p>
 <p>お父さんが焼きそばを作ることは、ある家では珍しく、別の家ではごく自然なことなのです。<strong>一つの家庭で育つ中で当たり前だと思ってきたことが、ほかの家庭でも当たり前とは限りません。</strong></p>
 <h2>一日、ほかの家庭の暮らしを体験する</h2>
-<p>家族留学は、学生や若い社会人が子育て中の家庭を訪れ、家族と時間を過ごす取り組みです。子供と遊んだり、家事を一緒にしたり、仕事と育児について話を聞いたりします。</p>
-<p>たとえば<span class="term-tip nb-place" aria-describedby="tip-okayama">岡山県<span class="tip-text" id="tip-okayama">中国地方の東部に位置する県。県庁所在地は岡山市です。</span></span>がmanmaに運営を委託している事業では、受け入れ先を事務局が探し、双方の希望を調整してから、訪問の日を迎えます。<sup class="nb-ref" id="r2"><a href="#s2" aria-label="参考資料2">2</a></sup></p>
+<p><strong>家族留学は、学生や若い社会人が子育て中の家庭を訪れ、家族と時間を過ごす取り組みです。</strong>子供と遊んだり、家事を一緒にしたり、仕事と育児について話を聞いたりします。</p>
+<p>たとえば<span class="term-tip nb-place" aria-describedby="tip-okayama">岡山県<span class="tip-text" id="tip-okayama">中国地方の東部に位置する県。県庁所在地は岡山市です。</span></span>がmanmaに運営を委託している「子育て家庭留学プログラム」では、受け入れ先を事務局が探し、双方の希望を調整してから、訪問の日を迎えます。<sup class="nb-ref" id="r2"><a href="#s2" aria-label="参考資料2">2</a></sup></p>
 <figure class="social-figure">
-<figcaption>家庭留学までの流れ</figcaption>
+<figcaption>岡山県の子育て家庭留学に参加するまで</figcaption>
 <ol class="social-timeline visit-flow">
 <li><span class="year">申し込み</span><span class="event">参加したい人が申請する</span></li>
 <li><span class="year">事前面談</span><span class="event">希望する家庭について事務局と相談する</span></li>
@@ -71,14 +33,14 @@ tags:
 </ol>
 <small class="note">岡山県の事業案内に基づき作成。オンライン参加も可能です。</small>
 </figure>
-<p>越智さん自身、テレビ局で働く父親と、起業家として働く母親のもとで育ったそうです。保育園のお迎えはいつも最後でしたが、それだけで自分の家庭がかわいそうだと言えるのか。こうした自身の経験も紹介していました。</p>
+<p><strong class="nb-person">越智</strong>さん自身、テレビ局で働く父親と、起業家として働く母親のもとで育ったそうです。保育園のお迎えはいつも最後でしたが、それだけで自分の家庭がかわいそうだと言えるのか。こうした自身の経験も紹介していました。</p>
 <p>両親がフルタイムで働きながら、食事づくりを分担する家庭もあります。そうした生活に触れれば、自分の将来の暮らしを考える際に、身近な家族の例だけでは思いつかなかった選択肢が見えてくるのではないでしょうか。</p>
-<h2>家庭留学を必要としている人に、どう届ける？</h2>
-<p>この話を聞いて、家庭留学は家庭内の<span class="term-tip" aria-describedby="tip-care">ケア<span class="tip-text" id="tip-care">子育てや介護、身の回りの世話など、人の暮らしを支える営みです。</span></span>の偏りや、家事・育児の異なる分担の仕方を知ることができる貴重な機会だと感じました。</p>
-<p>しかし、同時に一つ疑問が浮かびました。自分から家族留学に申し込むのは、すでに関心を持っている人が多いのではないでしょうか。これは参加者の実態を調査した結果ではなく、私自身が当日感じた疑問です。</p>
+<h2>家族留学を必要としている人に、どう届ける？</h2>
+<p>この話を聞いて、家族留学は家庭内の<span class="term-tip" aria-describedby="tip-care">ケア<span class="tip-text" id="tip-care">子育てや介護、身の回りの世話など、人の暮らしを支える営みです。</span></span>の偏りや、家事・育児の異なる分担の仕方を知ることができる貴重な機会だと感じました。</p>
+<p>しかし、同時に一つ疑問が浮かびました。<strong>自分から家族留学に申し込むのは、すでに関心を持っている人が多いのではないでしょうか。</strong>これは参加者の実態を調査した結果ではなく、私自身が当日感じた疑問です。</p>
 <p><strong>家事や育児の役割分担について考える機会がこれまでなかった人にこそ、異なる家庭の姿を知ってほしい。</strong> そのためには、自分から申し込むこと以外にも、大学の授業や就職を考える授業など、身近なところに入口を設けられないかと思いました。</p>
 <h2>岡山県では、大学の授業にも</h2>
-<p>実は、岡山県では、すでにそれに近い取り組みが行われています。<mark class="nb-date">2026年7月</mark>、同県は家庭留学を経験した若者や受け入れ家庭との交流会を、従来の1回から3回に増やすと発表しました。大学2校と企業で開催する計画です。<sup class="nb-ref" id="r3"><a href="#s3" aria-label="参考資料3">3</a></sup></p>
+<p>実は、岡山県では、すでにそれに近い取り組みが行われています。<mark class="nb-date">2026年7月</mark>、同県は子育て家庭留学を経験した若者や受け入れ家庭との交流会を、従来の1回から3回に増やすと発表しました。大学2校と企業で開催する計画です。<sup class="nb-ref" id="r3"><a href="#s3" aria-label="参考資料3">3</a></sup></p>
 <p>同年<mark class="nb-date">7月28日</mark>には、<span class="term-tip nb-place" aria-describedby="tip-mimasaka">美作大学<span class="tip-text" id="tip-mimasaka">岡山県津山市にある大学です。</span></span>の社会福祉学科の授業で交流会が開かれ、約30人の学生が参加しました。家庭留学を経験した学生や、仕事と子育てを両立する家庭の話を聞き、その後、自分の将来について考え、グループで意見を交わしたそうです。<sup class="nb-ref" id="r4"><a href="#s4" aria-label="参考資料4">4</a></sup></p>
 <p>この授業を受けた学生全員が家庭を訪問したわけではありません。また、授業によって家事や育児への意識がどの程度変わったのかも分かりません。それでも、大学の授業をきっかけに、家庭留学という取り組みや多様な生活のあり方を知ることができるのは、私の疑問に対する一つの答えになると思います。</p>
 <p><strong>家族のあり方に一つの正解を求めるのではなく、さまざまな暮らし方を知った上で、自分が望む生き方を選べることが大切です。</strong> その選択肢を広げるためにも、よその家庭の当たり前に触れられる機会が増えていってほしいですね。</p>
@@ -90,6 +52,3 @@ tags:
 </ol></details>
 
 </div>
-<script>
-(function(){function show(hash){if(!/^#[sr][0-9]+$/.test(hash))return;const node=document.getElementById(hash.slice(1));if(node){for(let a=node.parentElement;a;a=a.parentElement){if(a.tagName==='DETAILS')a.open=true}}}document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a)show(a.getAttribute('href'))});window.addEventListener('hashchange',()=>show(location.hash));show(location.hash);})();
-</script>

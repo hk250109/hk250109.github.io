@@ -137,7 +137,11 @@
       color: #505050;
     }
 
-    /* 上部ヘッダー：ブログ名のみ */
+    .nb-skip {position:absolute;top:-10rem;left:1rem;background:white;color:#185a96;padding:.75rem;z-index:1100}
+    .nb-skip:focus {top:1rem}
+    .article-main {overflow-wrap:anywhere}
+    .article-main :focus-visible {outline:2px solid #784185;outline-offset:3px}
+    /* 上部ヘッダー */
     header.site-header {
       position: static !important;
       display: block !important;
@@ -568,11 +572,15 @@
     });
   </script>
 <link rel="stylesheet" href="{{ '/assets/css/nb-reader.css' | relative_url }}">
+{% if page.layout == 'post' or page.url == '/beethoven/' %}
+<link rel="stylesheet" href="{{ '/assets/css/nb-post.css' | relative_url }}">
+{% endif %}
 {% if page.url == '/series/' %}<link rel="stylesheet" href="{{ '/assets/css/nb-collections.css' | relative_url }}">{% endif %}
 <script defer src="{{ '/assets/js/nb-reader.js' | relative_url }}"></script>
 </head>
 
 <body>
+  <a class="nb-skip" href="#nb-main">本文へ移動</a>
 
   {% if nb_path == '/' %}{% assign nb_site_heading = 'h1' %}{% else %}{% assign nb_site_heading = 'p' %}{% endif %}
 <header class="site-header nb-reader-header">
@@ -590,7 +598,7 @@
 </header>
 
   <!-- 記事本文 -->
-  <main class="article-main{% if nb_path == '/' or page.url == '/archive/' or page.url == '/series/' %} nb-wide{% endif %}">
+  <main id="nb-main" tabindex="-1" class="article-main{% if nb_path == '/' or page.url == '/archive/' or page.url == '/series/' %} nb-wide{% endif %}">
     <section>
       {{ content }}
     </section>
@@ -652,7 +660,7 @@
     </div>
   </footer>
 
-{% if page.layout == 'post' %}{% include nb-semantic-colors.html %}{% endif %}
+{% if page.layout == 'post' or page.url == '/beethoven/' %}{% include nb-semantic-colors.html %}{% endif %}
 {% if page.layout == 'post' or page.url == '/beethoven/' %}{% include nb-dates-places.html %}{% endif %}
 </body>
 </html>

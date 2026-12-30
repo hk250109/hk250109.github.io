@@ -34,7 +34,7 @@ description: "クラシック音楽やビールを入り口に、作品を聴い
     <a class="nb-more" href="{{ '/archive/' | relative_url }}">すべての記事を見る <span>{{ site.posts.size }}本 →</span></a>
   </section>
   <aside class="nb-sidebar">
-  {% assign nb_first = site.posts | where: "nb_episode", 1 | first %}
+  {% assign nb_first = site.posts | where: "url", "/beethoven/letters/" | first %}
 {% if nb_first %}
   <section class="home-section">
   <div class="home-section-heading"><h2>特集と連載</h2><span>SPECIAL</span></div>
@@ -78,8 +78,8 @@ description: "クラシック音楽やビールを入り口に、作品を聴い
     {% assign nb_when = post.date | date: '%s' | plus: 0 %}
     {% if post.published != false and post.draft != true and nb_when <= nb_now %}
       {% unless post.redirect_to or post.path contains '_drafts/' %}
-        {% assign nb_path = post.url | relative_url %}
-        {% assign nb_pool = nb_pool | push: nb_path %}
+        {% assign nb_random_path = post.url | relative_url %}
+        {% assign nb_pool = nb_pool | push: nb_random_path %}
       {% endunless %}
     {% endif %}
   {% endfor %}

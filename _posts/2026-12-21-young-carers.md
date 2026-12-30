@@ -18,7 +18,7 @@ sources:
 
 こんにちは、<strong class="nb-person">さかた</strong>です！
 
-大学の授業で、毎日新聞取材班の『**ヤングケアラー　介護する子どもたち**』という本を読みました。{% include nb-note.html n=1 %}
+大学の授業で、毎日新聞取材班の『<strong class="nb-work">ヤングケアラー　介護する子どもたち</strong>』という本を読みました。{% include nb-note.html n=1 %}
 
 家族の介護や身の回りの世話の負担が重くなりすぎている子どもや若者を、**ヤングケアラー**といいます。{% include nb-note.html n=2 %}
 

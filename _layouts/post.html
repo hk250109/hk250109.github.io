@@ -3,27 +3,26 @@ layout: default
 ---
 
 <article class="post">
-  
-  <div class="post-header-box" style="margin-bottom: 40px;">
-    
-    <h1 class="post-title" style="margin-top: 0; margin-bottom: 15px;">{% include nb-heading.html entry=page %}</h1>
-    
-    <div class="post-meta" style="display: flex; align-items: center; justify-content: flex-start; color: #606060;">
-      
+
+  <div class="post-header-box">
+
+    <h1 class="post-title">{% include nb-reader-title.html entry=page %}</h1>
+
+    <div class="post-meta">
+
       {% assign post_icon = page.image | default: '/images/icon.jpg' %}
 
-<a href="{{ '/' | relative_url }}" aria-label="ホームに戻る" title="ホームに戻る" style="display: block; flex: 0 0 50px; margin-right: 15px; line-height: 0; cursor: pointer;">
-        <img src="{{ post_icon | relative_url }}" alt="ホームに戻る"
-             style="display: block; width: 50px; height: 50px; border-radius: 50%; object-fit: cover; border: 2px solid #eee;">
+      <a class="post-home" href="{{ '/' | relative_url }}" aria-label="ホームに戻る" title="ホームに戻る">
+        <img src="{{ post_icon | relative_url }}" alt="" width="50" height="50">
       </a>
 
-      <time datetime="{{ page.date | date_to_xmlschema }}" style="font-size: 0.9em;">
+      <time datetime="{{ page.date | date_to_xmlschema }}">
         📅 {{ page.date | date: "%Y-%m-%d" }}
       </time>
-      <span class="post-byline" style="margin-left:.8em;font-size:.9em">文：<a href="{{ '/about.html' | relative_url }}" rel="author">{{ site.author | escape }}</a></span>
+      <span class="post-byline">文：<a href="{{ '/about.html' | relative_url }}" rel="author">{{ site.author | escape }}</a></span>
 
     </div>
-    
+
   </div>
 
   {% include nb-cover-info.html entry=page %}
@@ -35,147 +34,50 @@ layout: default
   </figure>
   {% endif %}
   <div class="post-content">
-    
-<style>
-.post-content{max-width:39rem;margin:auto;color:#312c29;line-height:2;overflow-wrap:anywhere}
-.post-content h1,.post-content h2,.post-content blockquote{font-family:Georgia,"Yu Mincho",serif;line-height:1.65}
-.post-content h1{font-size:clamp(1.7rem,5vw,2.25rem);margin:.45em 0 1.25em}
-.post-content h2,.post-content:not(:has(h2)) h3{font-size:1.25rem;margin:2.4em 0 1em}
-.post-content:has(h2) h3,.post-content h4{font-size:1.08rem;line-height:1.65;margin:2em 0 .85em}
-.post-content :is(h2,h3,h4){scroll-margin-top:1.5rem}
-.post-content :is(strong,b){font-weight:700}
-.post-content span[style*="#9b1c31"]{color:#941b32!important;font-weight:700}
-.post-content :is(img,video,audio,svg){max-width:100%}
-.post-content pre{max-width:100%;overflow-x:auto}
-.post-content table{max-width:100%}
-.post-content>table{display:block;overflow-x:auto}
-.post-content:not(:has(h2)) h3{line-height:1.65}
-.post-content img{height:auto}
-.post-content p{margin:1.35em 0}
-.post-content blockquote{margin:2em 0;padding:.3em 0 .3em 1.3em;border-left:2px solid #bfa89c;font-style:normal;color:#463535}
-.post-content .person,.post-content strong.nb-person{color:#941b32;font-weight:bold}
-.post-content small,.post-content summary,.post-content nav{font-size:.86rem;color:#655d59}
-.post-content summary{cursor:pointer}
-.nb-ref{line-height:0}
-.post-content .nb-ref a{color:#71635b;font-size:.78rem;padding:.25em;text-decoration:none}
-.nb-sources{margin:2rem 0 1rem;padding:1rem 0;border-top:1px solid #ded6cf;font-size:.86rem;line-height:1.75;color:#605853}
-.post-content .nb-sources a{color:#65504a;text-decoration:underline;text-underline-offset:3px}
-.nb-sources li{margin:1em 0;scroll-margin-top:3rem}
-.nb-sources li:target{background:#faf4eb}
-.post-content a:focus-visible,.post-content summary:focus-visible{outline:2px solid #90233b}
-/* Shared reading defaults: content-specific figures keep their layout. */
-.post,.post-content,.post-content nav > div {min-inline-size:0}
-.post-content :where(figure) {max-inline-size:100%;margin-inline:0}
-.post-content :where(figcaption) {line-height:1.65;margin-block-start:.45em;font-size:.88rem}
-.post-content :where(td,th) {overflow-wrap:anywhere}
-.post-content :where(details) {min-inline-size:0;max-inline-size:100%}
-.post-content details > summary {color:#57443a!important;cursor:pointer;font-weight:700;line-height:1.65}
-.post-content summary:focus-visible {outline-offset:3px}
-.post-content .term-tip.nb-tip-ready:not(.nb-place):not(.nb-person):not(.nb-date) {color:#176b32}
-.post-content .nb-person {color:#941b32;font-weight:700}
-.post-content .term-tip .tip-text .nb-person {color:#ffacb9!important}
-.post-content .term-tip .tip-text .nb-place {color:#e2bcff!important;background:none!important}
-.post-content .term-tip .tip-text .nb-date {color:#ffdf78!important;background:none!important}
-@media (max-width:600px) {
-  .post-content :where(table) {max-inline-size:100%;white-space:normal}
-  .post-header-box .post-meta {flex-wrap:wrap;gap:.3rem 0}
-}
-/* Expanded disclosures: show the full extent of a note, down to the last line.
-   The panel properties override older per-article rules; closed folds are untouched. */
-.post-content details[open] {
-  --nb-fold-surface: #f8f3ea;
-  --nb-fold-edge: #b5a38e;
-  --nb-fold-accent: #87634f;
-  --nb-fold-rule: #d8cbbb;
-  box-sizing: border-box;
-  min-inline-size: 0;
-  max-inline-size: 100%;
-  color: #312c29;
-  background-color: var(--nb-fold-surface) !important;
-  border: 1px solid var(--nb-fold-edge) !important;
-  border-inline-start: 3px solid var(--nb-fold-accent) !important;
-  border-radius: .4rem;
-  padding: .45em clamp(.65rem, 2.2vw, 1.05rem) .65em !important;
-}
-.post-content details[open] > summary {
-  border-block-end: 1px solid var(--nb-fold-rule);
-  padding-block-end: .45em;
-  margin-block-end: .55em;
-}
-.post-content details[open] > :last-child:not(summary) { margin-block-end: 0; }
-.post-content details[open] details[open] { --nb-fold-surface: #fffdf8; }
-@media (forced-colors: active) {
-  .post-content details[open] {
-    --nb-fold-surface: Canvas; --nb-fold-edge: CanvasText;
-    --nb-fold-accent: Highlight; --nb-fold-rule: CanvasText;
-  }
-}
-/* Captions and spacing for author-supplied inline video frames. */
-.post-content figure.nb-embedded-video {
-  box-sizing:border-box;display:block;width:100%;min-width:0;max-width:100%;
-  margin:1.3rem 0;padding:.8rem;border:1px solid #ded5ca;border-radius:8px;
-  background:#faf7f1;color:#312c29;
-}
-.post-content figure.nb-embedded-video>figcaption {
-  display:block;text-align:left;font-size:.95rem;font-weight:700;line-height:1.6;color:#312c29;
-  margin:0 0 .65rem;padding:0;overflow-wrap:anywhere;
-}
-.post-content figure.nb-embedded-video>figcaption strong{font-size:inherit;color:#312c29;font-weight:700}
-.post-content figure.nb-embedded-video>figcaption small{display:block;margin:.22em 0 0;font-size:.82rem;line-height:1.6;color:#655d59;font-weight:400}
-.post-content figure.nb-embedded-video>iframe {
-  display:block;width:100%;min-width:0;max-width:100%;height:auto;aspect-ratio:16/9;
-  margin:0;border:0;background:#ebe5db;
-}
-.post-content .n-choices figure.nb-embedded-video{margin:0;padding:.6rem}
-@media(max-width:420px){.post-content figure.nb-embedded-video{padding:.55rem}}
-@media(forced-colors:active){.post-content figure.nb-embedded-video,.post-content figure.nb-embedded-video>figcaption{color:CanvasText;background:Canvas;border-color:CanvasText}}
-</style>
-     {% if page.nb_media %}{% include nb-media.html %}{% endif %}
-     {{ content }}
-{% assign nb_first = site.posts | where: "nb_episode", 1 | first %}
-{% if nb_first %}
+    {% if page.nb_media %}{% include nb-media.html %}{% endif %}
+    {{ content }}
+    {% assign nb_first = site.posts | where: "url", "/beethoven/letters/" | first %}
+    {% if nb_first %}
 
-    {% if page.title contains '第九' or page.title contains 'ベートーヴェン' or page.tags contains 'ベートーヴェン' %}
-      <p><a href="{{ '/beethoven/' | relative_url }}">特集を読む　ベートーヴェンの愛と喜び →</a></p>
+      {% if page.title contains '第九' or page.title contains 'ベートーヴェン' or page.tags contains 'ベートーヴェン' %}
+        <p><a href="{{ '/beethoven/' | relative_url }}">特集を読む　ベートーヴェンの愛と喜び →</a></p>
+      {% endif %}
+    {% endif %}
+    {% if page.series == "magic-flute" %}
+      {% include magic-flute-footer.html %}
     {% endif %}
 
-  {% endif %}
-  {% if page.series == "magic-flute" %}
-    {% include magic-flute-footer.html %}
-  {% endif %}
+    <nav class="nb-neighbours" aria-label="公開日順に読む">
+      {% if page.previous.url %}
+        <div>
+          <span>← 前の記事</span>
+          <a href="{{ page.previous.url | relative_url }}">
+            {% include nb-reader-title.html entry=page.previous %}
+          </a>
+        </div>
+      {% endif %}
 
-  <nav style="display: flex; justify-content: space-between; gap: 12px; margin-top: 40px; padding-top: 20px; border-top: 1px solid #d0d7de; font-size: 0.9em;">
-  <div style="flex: 1; text-align: left;">
-    {% if page.previous.url %}
-      <span style="display: block; font-size: 0.8em; color: #505050;">← 前の記事</span>
-      <a href="{{ page.previous.url | relative_url }}" style="color: #185a96; font-weight: bold; text-decoration: none;">
-        {% include nb-heading.html entry=page.previous %}
-      </a>
-    {% endif %}
-  </div>
+      {% if page.next.url %}
+        <div class="nb-newer">
+          <span>次の記事 →</span>
+          <a href="{{ page.next.url | relative_url }}">
+            {% include nb-reader-title.html entry=page.next %}
+          </a>
+        </div>
+      {% endif %}
+    </nav>
 
-  <div style="flex: 1; text-align: right;">
-    {% if page.next.url %}
-      <span style="display: block; font-size: 0.8em; color: #505050;">次の記事 →</span>
-      <a href="{{ page.next.url | relative_url }}" style="color: #185a96; font-weight: bold; text-decoration: none;">
-        {% include nb-heading.html entry=page.next %}
-      </a>
-    {% endif %}
-  </div>
-</nav>
-    
   </div>
 
 </article>
+{% include nb-article-links.html %}
 {% if nb_first %}<script defer src="{{ '/assets/people-nb.js' | relative_url }}"></script>{% endif %}
 
-<hr style="margin-top: 50px;">
-
-<div style="margin: 40px 0; text-align: center;">
-  <p style="font-size: 0.8em; color: #606060;">＼ この記事をシェアする ／</p>
+<div class="nb-share">
+  <p>＼ この記事をシェアする ／</p>
   {% capture nb_share %}{% include nb-share.html entry=page %}{% endcapture %}
-  <a href="https://twitter.com/intent/tweet?text={{ nb_share | strip | url_encode }}&amp;url={{ page.url | absolute_url | url_encode }}" target="_blank" rel="nofollow" style="background: #000; color: #fff; padding: 10px 20px; text-decoration: none; border-radius: 5px; font-weight: bold; margin-right: 10px;">𝕏 Post</a>
-  <a href="https://www.facebook.com/sharer/sharer.php?u={{ page.url | absolute_url }}" target="_blank" rel="nofollow" style="background: #3b5998; color: #fff; padding: 10px 20px; text-decoration: none; border-radius: 5px; font-weight: bold;">Facebook</a>
+  <a href="https://twitter.com/intent/tweet?text={{ nb_share | strip | url_encode }}&amp;url={{ page.url | absolute_url | url_encode }}" target="_blank" rel="nofollow noopener" class="nb-share-x">𝕏 Post</a>
+  <a href="https://www.facebook.com/sharer/sharer.php?u={{ page.url | absolute_url | url_encode }}" target="_blank" rel="nofollow noopener" class="nb-share-facebook">Facebook</a>
 </div>
 
 <section class="nb-response" aria-labelledby="nb-response-title">

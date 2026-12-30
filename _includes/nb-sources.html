@@ -6,19 +6,3 @@
 {% endfor %}
 </ol>
 </details>
-<script>
-(()=>{
-const notes=document.getElementById('nb-sources');
-function reveal(){
-const target=document.getElementById(location.hash.slice(1));
-if(target && notes.contains(target) && target!==notes){
- notes.open=true;
- target.focus();
- target.scrollIntoView({block:'center'});
-}
-}
-document.querySelectorAll('.nb-ref a').forEach(a=>a.addEventListener('click',()=>{notes.open=true;}));
-window.addEventListener('hashchange',reveal);
-reveal();
-})();
-</script>
