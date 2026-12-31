@@ -42,7 +42,7 @@ tags: [クリスマス, 暮らし, ケア]
 
 夕飯を作る人も、食器を洗う人も、毎日やっていれば回数は同じです。しかし、片方が1時間、もう片方が10分でしたら、**回数で比べていたときにはわからなかった差が、時間にするとよくわかります。**
 
-せっかくですので、先ほどのケーキでもやってみましょう。
+クリスマスケーキ作りの工程を分けると、次のようになります。
 
 <style>
 .cake23 output span{display:none}.cake23:not(:has(.part0:checked)):not(:has(.part1:checked)):not(:has(.part2:checked)) output .m0{display:inline}.cake23:has(.part0:checked):not(:has(.part1:checked)):not(:has(.part2:checked)) output .m1{display:inline}.cake23:not(:has(.part0:checked)):has(.part1:checked):not(:has(.part2:checked)) output .m2{display:inline}.cake23:has(.part0:checked):has(.part1:checked):not(:has(.part2:checked)) output .m3{display:inline}.cake23:not(:has(.part0:checked)):not(:has(.part1:checked)):has(.part2:checked) output .m4{display:inline}.cake23:has(.part0:checked):not(:has(.part1:checked)):has(.part2:checked) output .m5{display:inline}.cake23:not(:has(.part0:checked)):has(.part1:checked):has(.part2:checked) output .m6{display:inline}.cake23:has(.part0:checked):has(.part1:checked):has(.part2:checked) output .m7{display:inline}.cake23:has(.part0:checked) i:nth-child(1){width:0!important}.cake23:has(.part1:checked) i:nth-child(2){width:0!important}.cake23:has(.part2:checked) i:nth-child(3){width:0!important}
@@ -59,19 +59,16 @@ tags: [クリスマス, 暮らし, ケア]
 <figcaption style="font-size:.86em">時間は仮のものです。家族に代わってもらった分だけ、私の時間が減ります。</figcaption>
 </figure>
 
-
-皆さん、イチゴを飾るところにチェックを入れましたか？
-
-**私、そこが一番やりたかったんですけど笑**
+**私が一番やりたかったのは、イチゴを飾ることでした笑**
 
 イチゴを並べている私の横で、どなたかがボウルや泡立て器を洗ってくださる。これは大変ありがたいです。
 
 しかし、私がボウルを洗っている間に、どなたかがイチゴを全部並べてしまったら、随分と残念です。
 
-**私の負担を15分減らしてくださったことには、いずれも変わりがないんですよね。**
+**私の負担を15分減らしてくださったことには、いずれも変わりがないんです。**
 
 <details markdown="0">
-<summary>コーヒーを淹れる手間も、減らした方がいいのでしょうか。</summary>
+<summary>コーヒーを淹れる手間と満足度の関係</summary>
 <p>普段、自宅でコーヒーメーカーを使っている10世帯の25人に、いつもと違う方法でコーヒーを淹れてもらった研究があります。最初の週はいつもの機械を使い、次の週には自分で手をかけて淹れてもらいました。</p>
 <p>面白いのは、飲み終わってから「どちらがおいしかったか」だけを聞けば済むような研究ではないところです。<strong>コーヒーを淹れている間、本人はどう感じていたのか。</strong> 私がイチゴのところで引っかかったのも、まさにこれでした。</p>
 <p><a href="https://doi.org/10.1007/s00779-020-01452-w">研究を読む（英語・第3節）</a></p>
@@ -79,13 +76,13 @@ tags: [クリスマス, 暮らし, ケア]
 
 ## 来年も食べたい
 
-さて、ここまで書いておいてなんですが、私が少々気になっているのは、イチゴを並べるのが一番楽しかったと、家族の皆が知っていた場合です。
+私が気になっているのは、イチゴを並べるのが一番楽しかったと、家族の皆が知っていた場合です。
 
 来年、私の帰りが遅くなるからと、家族が生地を焼き、クリームまで塗っておいてくれたとします。
 
 冷蔵庫を開けてみると、真っ白なケーキの横に、洗ってへたを取ったイチゴが一皿、置いてあります。
 
-私のために、わざわざそこだけ残しておいてくれたんですよね。
+私のために、わざわざそこだけ残しておいてくれたんです。
 
 これはうれしいです。
 

@@ -25,11 +25,11 @@ music_sources:
 
 こんにちは、<strong class="nb-person">さかた</strong>です！
 
-オペラ『<strong class="nb-work">パルジファル</strong>』の稽古中、ちょっと困ったことが起こりました。
+オペラ『<strong class="nb-work">パルジファル</strong>』の稽古中に、舞台転換の時間が足りないことが分かりました。
 
 **主人公がお堂に着くところで、ちょうど音楽が終わる**はずでした。ところが、オーケストラが演奏を終えても、**舞台の上はまだ森の中**です。
 
-## お堂の方から来てもらいましょう。
+## 舞台の転換に必要な音楽
 
 1882年、{% include tip.html word="<span class='nb-place'>バイロイト</span>" desc="ドイツ南部、バイエルン州の北部にある町。ワーグナーが自作を上演するために建てた祝祭劇場があります。" color="#702599" %}で、作曲家の<strong class="nb-person">ワーグナー</strong>が『<strong class="nb-work">パルジファル</strong>』の初演を準備していたときのことです。
 
@@ -49,7 +49,7 @@ music_sources:
 ところが、この布が長すぎました。
 
 <figure style="border-radius:14px;padding:1em;background:#f9f3e7;color:#402d26;margin:1em 0">
-<div style="text-align:center">幕の後ろで、景色を送ってみてください</div>
+<div style="text-align:center">背景を動かす仕組み</div>
 <div tabindex="0" role="region" aria-label="横にスクロールして森からお堂へ。場面転換を示す模式図" style="overflow-x:auto;border:solid #74303b;border-width:6px 13px;margin:1em auto;max-width:330px">
 <svg viewBox="0 0 800 156" style="width:800px;min-width:800px;height:156px;display:block;max-width:none" aria-hidden="true"><rect width="800" height="156" fill="#fbe5b1"/><circle cx="437" cy="46" r="29" fill="#e4a64c"/><path fill="#adb8a1" d="M0 102L200 25 360 90 550 28 780 97V156H0Z"/><path fill="#597764" d="M0 94Q260 124 486 89T800 95V156H0Z"/><path transform="translate(12 12)" fill="#244539" d="M0 0l-25 65h12l-20 27h29v14h8V92h28L13 65h12Z"/><path transform="translate(50 11)" fill="#244539" d="M0 0l-25 65h12l-20 27h29v14h8V92h28L13 65h12Z"/><path transform="translate(83 5)" fill="#244539" d="M0 0l-25 65h12l-20 27h29v14h8V92h28L13 65h12Z"/><path transform="translate(112 34)" fill="#244539" d="M0 0l-25 65h12l-20 27h29v14h8V92h28L13 65h12Z"/><path transform="translate(160 4)" fill="#244539" d="M0 0l-25 65h12l-20 27h29v14h8V92h28L13 65h12Z"/><path transform="translate(192 36)" fill="#244539" d="M0 0l-25 65h12l-20 27h29v14h8V92h28L13 65h12Z"/><path transform="translate(257 23)" fill="#244539" d="M0 0l-25 65h12l-20 27h29v14h8V92h28L13 65h12Z"/><path transform="translate(302 29)" fill="#244539" d="M0 0l-25 65h12l-20 27h29v14h8V92h28L13 65h12Z"/><path transform="translate(372 21)" fill="#244539" d="M0 0l-25 65h12l-20 27h29v14h8V92h28L13 65h12Z"/><path transform="translate(541 34)" fill="#244539" d="M0 0l-25 65h12l-20 27h29v14h8V92h28L13 65h12Z"/><path transform="translate(578 32)" fill="#244539" d="M0 0l-25 65h12l-20 27h29v14h8V92h28L13 65h12Z"/><path transform="translate(773 32)" fill="#244539" d="M0 0l-25 65h12l-20 27h29v14h8V92h28L13 65h12Z"/><path fill="#f6ddaf" stroke="#795c44" stroke-width="3" d="M613 115V53L676 11 739 53V115ZM611 54H742M635 56V115M717 56V115"/><path d="M660 115V88a16 16 0 0 1 32 0V115" fill="#594034"/><g fill="white" font-size="14"><text x="25" y="146">森から出発　→</text><text x="403" y="146">ここで音楽が終わる…</text><text x="650" y="146">お堂に到着</text></g></svg></div>
 <figcaption>横にスワイプ、または枠を選んで右矢印キーで進めます。位置関係は説明用のイメージです。</figcaption></figure>
@@ -60,38 +60,36 @@ music_sources:
 
 そうです。あの『<strong class="nb-work">ヘンゼルとグレーテル</strong>』の作曲家です。
 
-## 弟子の、そのまた弟子は？
+## フンパーディンクの弟子
 
 <strong class="nb-person">フンパーディンク</strong>は、よく<strong class="nb-person">ワーグナー</strong>の弟子と紹介されます。こうして実際に劇場で、先生の曲が舞台にかかるまでをすぐそばで見ていたわけですね。
 
 ところで、今度は<strong class="nb-person">フンパーディンク</strong>が、ある人に作曲を教えています。
 
-<details markdown="0"><summary>生徒の名前は、ジークフリート。お父さんは誰でしょうか。</summary>
+<details markdown="0"><summary>ジークフリートの父親</summary>
 <p><strong class="nb-person">リヒャルト・ワーグナー</strong>です。</p>
-<p>『<strong class="nb-work">ジークフリート</strong>』というオペラを書いた人が、息子にも<strong class="nb-person">ジークフリート</strong>と名付けたんですよね。こちらの<strong class="nb-person">ジークフリート・ワーグナー</strong>も作曲家になりました。</p>
+<p>『<strong class="nb-work">ジークフリート</strong>』というオペラを書いた人が、息子にも<strong class="nb-person">ジークフリート</strong>と名付けたんです。こちらの<strong class="nb-person">ジークフリート・ワーグナー</strong>も作曲家になりました。</p>
 </details>
 
-## このお祈り、いつ覚えたのでしょうか。
+## 前奏曲と『夕べの祈り』
 
 では、<strong class="nb-person">フンパーディンク</strong>がオペラを書くにあたって、先生の<strong class="nb-person">ワーグナー</strong>から何を学んだのか。私は、『<strong class="nb-work">ヘンゼルとグレーテル</strong>』の、お祈りの場面がわかりやすいと思います。
 
 森で道に迷った兄妹は、とうとう森の中で一晩を過ごすことになります。眠くなった二人は、寝る前にひざまずいて、手を合わせます。
 
-そこで二人が歌うのが『<strong class="nb-work">夕べの祈り</strong>』です。まずは、**二人が歌い出す、最初のひと節だけ**覚えておいてください。
+そこで二人が歌うのが『<strong class="nb-work">夕べの祈り</strong>』です。**歌い出しの旋律は、前奏曲にも使われています。**
 
 <figure class="nb-embedded-video" markdown="0"><figcaption><strong>第2幕｜眠る前の兄妹の歌を聴く</strong><small>46分30秒から</small></figcaption><iframe width="560" height="315" src="https://www.youtube.com/embed/902hi8J4aTo?si=Qim3iX8z6UsSlC7u&amp;start=2790" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></figure>
 
-では、オペラの冒頭まで戻ってみましょう。まだ、ヘンゼルもグレーテルも舞台に出てきていません。
+まだ、ヘンゼルもグレーテルも舞台に出てきていません。
 
-**最初にホルンが吹くところに、先ほどの二人の歌を重ねてみてください。**
+**前奏曲の冒頭でホルンが吹くのは、兄妹の歌と同じ旋律です。**
 
 <figure class="nb-embedded-video" markdown="0"><figcaption><strong>前奏曲｜ホルンに合わせて口ずさんでみる</strong><small>冒頭から</small></figcaption><iframe width="560" height="315" src="https://www.youtube.com/embed/902hi8J4aTo?si=FuY_BQ0LunGJICMy" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></figure>
 
-いかがでしょうか。歌えましたか。
+**二人が寝る前に歌うお祈りで、このオペラは始まっていた**んです。
 
-**二人が寝る前に歌うお祈りで、このオペラは始まっていた**んですよね。
-
-ところで、今、私は皆さんに、聴く順番を逆にしていただきました。
+劇場では前奏曲のほうを先に聴くことになります。
 
 劇場で最初から観ていたら、ホルンを聴いたところで、これから子供たちが森で道に迷って、寝る前にお祈りをするんだな、などとわかる方は、まずいらっしゃらないと思います笑
 
@@ -101,9 +99,9 @@ music_sources:
 
 **今日初めてこの家の子供たちに会った私たちまで、二人のいつものお祈りを、もう知っている。**
 
-私は、ここがとても好きなんですよね。
+私は、ここがとても好きなんです。
 
-<details markdown="0"><summary>二人が眠ってしまったら、お祈りの歌はどうなるのでしょうか。</summary>
+<details markdown="0"><summary>兄妹が眠ったあとの『夕べの祈り』</summary>
 <p>二人は、お祈りの中で、眠っている間、14人の天使が自分たちを囲んでくれる、と歌っていました。</p>
 <figure class="nb-embedded-video" markdown="0"><figcaption><strong>夢のパントマイムを聴く</strong><small>49分01秒から</small></figcaption><iframe width="560" height="315" src="https://www.youtube.com/embed/902hi8J4aTo?si=JhBf85Z-MXXSvqKI&amp;start=2941" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></figure>
 <p>二人の歌を今度はオーケストラが引き継ぎます。舞台には、本当に14人の天使が降りてくるんです。</p>

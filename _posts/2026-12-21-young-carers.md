@@ -28,11 +28,9 @@ sources:
 
 就職活動という言葉が出てきたところで、少し気になったことがあります。
 
-皆さん、履歴書を書いたことはありますか？
-
 <figure style="margin:1.6em auto;max-width:26em;color:#382f29"><div style="padding:1em;background:#fffdf7;border:1px solid #bdb3a3;box-shadow:2px 3px 0 #e5dfd5"><div style="text-align:center;letter-spacing:.45em;font-weight:bold;margin-bottom:.8em">履歴書</div><div style="border:1px solid #968a7b"><div style="text-align:center;padding:.3em;letter-spacing:.4em;border-bottom:1px solid #968a7b">学歴</div><div style="padding:.5em .7em;border-bottom:1px dotted #aa9e8c">〇〇高等学校　入学</div><div style="padding:.5em .7em">〇〇高等学校　中途退学</div></div></div><figcaption style="font-size:.82em;line-height:1.6;margin-top:.65em">学歴欄の記入例です。ご本人の履歴書ではありません。</figcaption></figure>
 
-高校を辞めたことは、学歴の欄に書きますよね。
+高校を辞めたことは学歴欄に書きます。
 
 では、**おばあちゃんの介護をしていたことは、どこに書けばいいのでしょうか。**
 
@@ -42,7 +40,7 @@ sources:
 
 **祖母の介護のために、高校を辞めた。**
 
-たったこれだけの文章のうち、**学歴欄に残るのは、後半の「高校を辞めた」だけ**なんですよね。
+たったこれだけの文章のうち、**学歴欄に残るのは、後半の「高校を辞めた」だけ**なんです。
 
 彼の就職活動がうまくいかなかった理由まではわかりません。しかし、私はこのことが、どうにも引っかかりました。
 
@@ -106,7 +104,7 @@ sources:
 
 仮に、コーチに事情を話したことがきっかけで、先生との面談を来週に延ばしてもらえたとします。
 
-しかし、お迎えが毎日あるのであれば、**来週に延期したところで、来週もお迎えがある**んですよね。
+しかし、お迎えが毎日あるのであれば、**来週に延期したところで、来週もお迎えがある**んです。
 
 その子がコーチになら話せたことを、学校の先生や、初めて会う市役所の職員に、一から話し直すのも、随分と大変なことだと思います。
 
@@ -128,7 +126,7 @@ sources:
 
 しかし、例えば、彼が働きたいと思った会社の求人票に、**応募資格は「高卒以上」**と書いてあったらどうでしょうか。
 
-履歴書のどこに書けばいいのかと考えていましたが、**そもそも、その履歴書を出す機会すらないかもしれない**んですよね。
+履歴書のどこに書けばいいのかと考えていましたが、**そもそも、その履歴書を出す機会すらないかもしれない**んです。
 
 おばあちゃんの介護をしていたのは、23歳までです。
 
