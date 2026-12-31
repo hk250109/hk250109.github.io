@@ -1,0 +1,177 @@
+---
+layout: post
+title: ビール瓶に茶色が多い理由
+description: 茶色や緑色の瓶に同じビールを詰めて光を当てた実験から、ビールの香りが変わる仕組みをたどります。
+excerpt: 茶色や緑色の瓶に同じビールを詰めて光を当てた実験から、ビールの香りが変わる仕組みをたどります。
+date: 2027-02-06 17:00:00 +0900
+published: true
+permalink: /beer/brown-bottles/
+categories:
+- エッセイ
+tags:
+- ビール
+magazines:
+- beer
+---
+<style>
+#nb-feb-seven :is(*){box-sizing:border-box}
+#nb-feb-seven :is(small,nav,figure,summary,footer){font:15px/1.8 system-ui,sans-serif}
+#nb-feb-seven :is(small,b){color:#891c35;font-weight:bold}
+#nb-feb-seven :is(h1,h2){font-size:clamp(24px,5vw,32px);line-height:1.52;margin:10px 0 28px;text-wrap:pretty}
+#nb-feb-seven :is(h3){font-size:21px;margin:2em 0 .8em}
+#nb-feb-seven :is(p){margin:1.15em 0}
+#nb-feb-seven :is(a){color:#663348;text-underline-offset:4px}
+#nb-feb-seven :is(nav a,details a){padding:10px 0;border-bottom:1px solid #decfc1;display:block;text-decoration:none}
+#nb-feb-seven :is(a:hover){text-decoration:underline}
+#nb-feb-seven :is(nav a){display:flex;gap:14px}
+#nb-feb-seven :is(figure,details){margin:28px 0;background:#f4eee4;border-radius:10px;padding:18px}
+#nb-feb-seven :is(summary){cursor:pointer;font-weight:bold}
+#nb-feb-seven :is(button,select){font:inherit;background:white;color:#672739;padding:7px 11px;border:1px solid #c4af9e;border-radius:7px;cursor:pointer;margin:4px 2px}
+#nb-feb-seven :is(output){display:block;margin-top:10px}
+#nb-feb-seven :is(input){width:100%;accent-color:#80203d}
+#nb-feb-seven :is(mark){background:linear-gradient(transparent 64%,#ffe189 0);color:inherit}
+#nb-feb-seven :is(mark.loc){background:linear-gradient(transparent 64%,#e4d3ff 0)}
+#nb-feb-seven :is(.bar){display:block;height:10px;border-radius:2px;margin-bottom:8px}
+#nb-feb-seven :is(.row){display:flex;justify-content:space-between}
+#nb-feb-seven :is(.chairs){display:grid;grid-template-columns:repeat(4,1fr);gap:4px;padding:22px 0 10px}
+#nb-feb-seven :is(.chairs span){padding:14px 1px;font-size:14px;background:#dfd4c3;text-align:center;border-radius:8px}
+#nb-feb-seven :is(.chairs .v){background:#7c2842;color:white}
+#nb-feb-seven :is(.chairs .w){background:#425483;color:white}
+#nb-feb-seven :is(footer){margin-top:28px}
+#nb-feb-seven :is(footer a){display:block;padding:9px 0}
+ @media(max-width:420px){#nb-feb-seven :is(figure,details){padding:12px}
+}@media print{}#nb-feb-seven :is(.tip){font:inherit;color:inherit;background:none;border:0;border-bottom:1px dotted;padding:0;margin:0}
+#nb-feb-seven :is(header){padding:28px 0 0}
+#nb-feb-seven :is(figure){padding:12px}
+#nb-feb-seven :is(figcaption){text-align:center;margin-top:10px;font-size:14px}
+#nb-feb-seven :is(.chem){font:inherit;padding:14px}
+#nb-feb-seven :is(.chem summary){font-weight:bold;color:#73223c;padding:4px}
+#nb-feb-seven :is(.chem h3){font-size:19px}
+#nb-feb-seven :is(.path){background:#fffdf9;padding:14px 9px;border-radius:8px;font:15px/1.7 system-ui}
+#nb-feb-seven :is(.formula,.down){text-align:center}
+#nb-feb-seven :is(.formula){font:600 clamp(16px,5.1vw,23px)/2 system-ui;white-space:nowrap}
+#nb-feb-seven :is(.down){font-size:14px;margin-top:10px}
+#nb-feb-seven :is(.lost){color:#942635}
+#nb-feb-seven :is(.gain){color:#264f94}
+#nb-feb-seven :is(.cut){border-bottom:2px dotted #942635}
+#nb-feb-seven :is(.formula em){color:#942635}
+#nb-feb-seven :is(.path p){margin:12px 0 4px}
+#nb-feb-seven :is(fieldset){min-inline-size:0;margin:24px 0;padding:16px;border:1px solid #c8b69e;border-radius:10px;text-align:center;font:16px/1.8 system-ui;background:#f7f2ea}
+#nb-feb-seven :is(legend){font-weight:bold}
+#nb-feb-seven :is(fieldset input){width:1px;height:1px;opacity:0;position:absolute}
+#nb-feb-seven :is(label){cursor:pointer;display:inline-block;padding:9px 15px;background:white;border:1px solid #78253b}
+#nb-feb-seven :is(input:checked+label){background:#78253b;color:white}
+#nb-feb-seven :is(input:focus-visible+label){outline:3px solid #184fac}
+#nb-feb-seven :is(.single,.both){display:none}
+#nb-feb-seven :is(#cup:checked~.single,#equal:checked~.both){display:block}
+#nb-feb-seven :is(details a){display:inline;text-decoration:underline;border:0;padding:0}
+#nb-feb-seven :is(details li){margin:12px 0}
+#nb-feb-seven :is(ul){padding-left:18px}
+#nb-feb-seven :is(.where){font-size:15px;color:#59475e}
+#nb-feb-seven :is(h1){margin-top:16px}
+#nb-feb-seven :is(fieldset input){width:1px}
+#nb-feb-seven :is(.beerlab){font:15px/1.75 system-ui,sans-serif;margin:1.7em 0;padding:16px;background:#f5f0e6;border-radius:8px;color:#302c27}
+#nb-feb-seven :is(.beerlab figcaption){text-align:left;font-size:14px;margin:12px 0 0}
+#nb-feb-seven :is(.beerlab .meter){display:grid;grid-template-columns:5.7em 1fr 2.5em;align-items:center;gap:7px;margin:9px 0}
+#nb-feb-seven :is(.meter span){background:#e5ded2}
+#nb-feb-seven :is(.meter i){display:block;height:13px}
+#nb-feb-seven :is(.meter strong){text-align:right;font-variant-numeric:tabular-nums}
+#nb-feb-seven :is(.chem .paper){background:#fff;color:#242424;padding:12px 5px;margin:18px 0;text-align:center;border:1px solid #ddd5c8;font:15px/1.6 system-ui}
+#nb-feb-seven :is(.paper svg){display:block;width:100%;max-width:390px;margin:10px auto}
+#nb-feb-seven :is(.paper .step){color:#663245;padding:5px;font-size:14px}
+#nb-feb-seven :is(.paper .step:before){content:'↓';display:block;font-size:23px}
+#nb-feb-seven :is(.paper p){font:14px/1.65 system-ui;text-align:left;padding:6px 10px;margin:4px}
+#nb-feb-seven :is(.beerlab table){width:100%;border-collapse:collapse;font:inherit}
+#nb-feb-seven :is(.beerlab td,.beerlab th){border:0;border-bottom:1px solid #d7cbb9;padding:7px 2px;text-align:right}
+#nb-feb-seven :is(.beerlab :is(td,th):first-child){text-align:left}
+#nb-feb-seven :is(details.chem p){font-size:16px;line-height:1.95}
+#nb-feb-seven :is(summary){cursor:pointer}
+#nb-feb-seven :is(.live,.plan .near){display:none}
+#nb-feb-seven :is(.ready .live){display:block}
+#nb-feb-seven :is(.ready .backup){display:none}
+#nb-feb-seven :is(.plan){padding:8px 0;margin:12px 0;border:none;background:none;min-width:0}
+#nb-feb-seven :is(.plan label){margin:3px;padding:8px 12px;border-radius:6px}
+#nb-feb-seven :is(#across:checked~.chairs .w){order:1}
+#nb-feb-seven :is(#together:checked~.apart){display:none}
+#nb-feb-seven :is(#together:checked~.near){display:block}
+#nb-feb-seven :is(.plan .chairs){grid-template-columns:repeat(4,minmax(0,1fr));align-items:stretch}
+#nb-feb-seven :is(.plan .chairs span){display:grid;align-content:center;justify-items:center;line-height:1.5}
+#nb-feb-seven :is(.live label,.live select,audio){width:100%;min-width:0;max-width:100%;margin:4px 0}
+#nb-feb-seven :is(.live label){padding:8px}
+#nb-feb-seven :is(.live select){font-size:16px;padding:6px 2px}
+#nb-feb-seven :is(#mic){height:40px;margin:0}
+#nb-feb-seven :is(#level,#note,#uni){padding:8px;background:#fff;border-radius:6px}
+
+@media(max-width:540px){#nb-feb-seven :is(.plan .chairs span){writing-mode:vertical-rl;display:flex;align-items:center;justify-content:center;min-height:142px;font-size:16px}
+#nb-feb-seven :is(.chairs br){display:none}
+#nb-feb-seven :is(.plan .chairs .v,.plan .chairs .w){flex-direction:column}
+#nb-feb-seven :is(.live button){display:block;margin:6px auto;width:100%}
+}
+#nb-feb-seven{min-width:0;overflow-wrap:anywhere}#nb-feb-seven [hidden]{display:none!important}</style>
+<div id="nb-feb-seven">
+<p>以前、チェコで飲んだビールの味が忘れられず、日本に帰ってから酒屋の「やまや」で見つけた<a href="https://hk250109.github.io/日記/2026/12/20/diary17.html">ブドヴァル</a>をご紹介しました。</p>
+<p>あのときは麦の甘みと旨みについて書きましたが、今回はビールを飲み終えたあとに残る瓶の話です。</p>
+<p>ビール瓶に茶色いものが多いのは、光が当たるとビールの風味が変わってしまうからだといわれます。しかし、輸入ビールの売り場では、緑色の瓶もよく見かけます。</p>
+<p><strong>茶色の瓶と緑色の瓶では、光からビールを守る効果にどれくらいの差があるのでしょうか。</strong></p>
+<h3>光に当たるとビールのにおいが変わる理由</h3>
+<p>ビールに日が当たると、スカンクのにおいにたとえられる独特のにおいが生じることがあります。これを<strong>日光臭</strong>といいます。</p>
+<p>日光臭が生じるきっかけの一つは、ビールに含まれる<strong>ビタミンB₂が青い光を吸収すること</strong>です。</p>
+<p>ビールの苦味の多くは、ホップを麦汁と一緒に煮るときにできるイソα酸という成分に由来します。青い光を吸収したビタミンB₂は、このイソα酸の分解を引き起こします。</p>
+<p>一方、ビールに含まれるアミノ酸の中には、硫黄を含むものがあります。光が当たると、こうしたアミノ酸からも硫黄を含む小さな断片が生じます。これがイソα酸の分解でできた断片と結びつくと、日光臭の主な原因物質ができます。</p>
+<p>青い光は、私たちの目にも見える光です。紫外線を遮っても、青い光が瓶を通り抜ければ、この反応は起こり得ます。</p>
+<details class="chem"><summary>苦味成分の一つ、イソフムロンから日光臭の原因物質ができるまで</summary>
+<p>日光臭の主な原因物質は、3-メチル-2-ブテン-1-チオール（MBT）です。MBTの炭素原子5個がホップの苦味成分のどこに由来するのかを、イソフムロンを例に示します。</p>
+<h3>イソフムロンの三つの側鎖</h3>
+<p>分子を線で描く「骨格式」では、線の端や折れ曲がる点、分岐点に元素記号がなければ、そこに炭素原子があります。炭素に結合する水素は省略します。中央の五角形は炭素原子5個が輪になった五員環です。そこから伸びる鎖状の部分を側鎖と呼びます。</p>
+<div class="paper"><strong>イソフムロン</strong><svg viewBox="0 0 360 282" role="img" aria-label="イソフムロンの構造。左上と右上の側鎖は環に残り、左下の側鎖が外れる。"><g fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2.3"><path d="M180 58L217 85L203 128H157L143 85Z M211 88L200 122 M143 85L109 65L75 85L41 65L7 85 M75 79L43 60 M41 65V26 M217 85L251 65L285 85L319 65L353 85 M319 65V26 M248 67V36 M254 67V36 M177 60V30 M183 60V30"/><path d="M203 128L222 154"/><path d="M157 128H124"/><path stroke="#922442" stroke-width="3" d="M157 128L145 168L165 203H205L225 238H265 M225 238L204 274 M210 201L228 232 M146 165H115 M146 171H115"/><path stroke-dasharray="4 3" d="M132 142L168 153"/></g><g font-size="19" font-family="Arial,sans-serif" text-anchor="middle" fill="currentColor"><text x="180" y="25">O</text><text x="251" y="31">O</text><text x="236" y="171">OH</text><text x="105" y="134">HO</text><text x="103" y="174" fill="#922442">O</text></g></svg><p>左上は3-メチルブタ-2-エニル基、右上は3-メチルブタノイル基。左下の赤い部分が4-メチルペンタ-3-エノイル基です。破線は後の段階で切れる結合を示します。</p>
+</div>
+<p>上の図は、<a href="https://pubchem.ncbi.nlm.nih.gov/compound/58473839">イソフムロン</a>の中性形を示したものです。立体配置は省略し、以下では可視光による反応経路の一つを示します。</p>
+<h3>電子移動と側鎖の切断</h3>
+<p>リボフラビンはビタミンB₂の別名です。目に見える光を吸収したリボフラビンの一部は、通常よりエネルギーの高い状態の一つである「励起三重項」になります。この状態のリボフラビンが、負の電荷をもつイソフムロンから電子を一つ受け取ります。続いて水素原子の移動を経て、下図のように酸素上に不対電子をもつラジカルが生じると考えられています。点「•」は対になっていない電子を表します。</p>
+<div class="paper"><strong>切断直前の酸素ラジカル</strong><svg viewBox="0 0 360 282" role="img" aria-label="切断直前の酸素ラジカル。酸素に不対電子がある。"><g fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2.3"><path d="M180 58L217 85L203 128H157L143 85Z M211 88L200 122 M143 85L109 65L75 85L41 65L7 85 M75 79L43 60 M41 65V26 M217 85L251 65L285 85L319 65L353 85 M319 65V26 M248 67V36 M254 67V36 M177 60V30 M183 60V30"/><path d="M203 128L222 154"/><path d="M157 128H124"/><path stroke="#922442" stroke-width="3" d="M157 128L145 168L165 203H205L225 238H265 M225 238L204 274 M210 201L228 232 M146 165H115 M146 171H115"/><path stroke-dasharray="4 3" d="M132 142L168 153"/></g><g font-size="19" font-family="Arial,sans-serif" text-anchor="middle" fill="currentColor"><text x="180" y="25">O</text><text x="251" y="31">O</text><text x="236" y="171">OH</text><text x="105" y="134">•O</text><text x="103" y="174" fill="#922442">O</text></g></svg><div class="step">α開裂（破線の位置で炭素間の結合が切断）</div><strong>デヒドロフムリン酸</strong><svg viewBox="0 0 360 183" role="img" aria-label="切断後のデヒドロフムリン酸。五員環に左右の側鎖が残る。"><g fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2.3"><path d="M180 58L217 85L203 128H157L143 85Z M211 88L200 122 M143 85L109 65L75 85L41 65L7 85 M75 79L43 60 M41 65V26 M217 85L251 65L285 85L319 65L353 85 M319 65V26 M248 67V36 M254 67V36 M177 60V30 M183 60V30"/><path d="M203 128L222 154"/><path d="M154 128L144 160 M160 129L150 162"/></g><g font-size="19" font-family="Arial,sans-serif" text-anchor="middle" fill="currentColor"><text x="180" y="25">O</text><text x="251" y="31">O</text><text x="236" y="171">OH</text><text x="144" y="178">O</text></g></svg><div>＋</div><strong>アシルラジカル（炭素6個）</strong><svg viewBox="0 0 340 84" role="img" aria-label="炭素6個のアシルラジカル"><g fill="none" stroke="#922442" stroke-width="2.5" stroke-linejoin="round"><path d="M118 50L160 26L202 50L244 26 M160 33L196 54 M202 50V82"/><path d="M118 50L76 26 M74 23L45 40 M79 28L49 45"/></g><g font-size="22" text-anchor="middle" fill="#922442"><text x="35" y="57">O</text><circle cx="76" cy="16" r="3.1"/></g></svg></div>
+<p>左下の側鎖が外れると、五員環の左下では炭素と酸素の二重結合ができます。<strong>左上と右上の側鎖は、どちらも五員環に結合したままデヒドロフムリン酸に残ります。</strong></p>
+<h3>一酸化炭素の脱離と硫黄の結合</h3>
+<p>切り離されたアシルラジカルから一酸化炭素（CO）が抜けると、炭素が一つ減り、炭素5個のラジカルが残ります。</p>
+<div class="paper"><strong>アシルラジカル</strong><svg viewBox="0 0 340 84" role="img" aria-label="炭素6個のアシルラジカル"><g fill="none" stroke="#922442" stroke-width="2.5" stroke-linejoin="round"><path d="M118 50L160 26L202 50L244 26 M160 33L196 54 M202 50V82"/><path d="M118 50L76 26 M74 23L45 40 M79 28L49 45"/></g><g font-size="22" text-anchor="middle" fill="#922442"><text x="35" y="57">O</text><circle cx="76" cy="16" r="3.1"/></g></svg><div class="step">− CO</div><strong>3-メチルブタ-2-エニルラジカル</strong><svg viewBox="0 0 340 84" role="img" aria-label="炭素5個のプレニルラジカル"><g fill="none" stroke="#922442" stroke-width="2.5" stroke-linejoin="round"><path d="M118 50L160 26L202 50L244 26 M160 33L196 54 M202 50V82"/></g><g font-size="22" text-anchor="middle" fill="#922442"><circle cx="111" cy="54" r="3.1"/></g></svg><div class="step">＋ •SH</div><strong>3-メチル-2-ブテン-1-チオール（MBT）</strong><svg viewBox="0 0 340 84" role="img" aria-label="3-メチル-2-ブテン-1-チオール"><g fill="none" stroke="#922442" stroke-width="2.5" stroke-linejoin="round"><path d="M118 50L160 26L202 50L244 26 M160 33L196 54 M202 50V82"/><path stroke="#244b89" d="M118 50L81 29"/></g><g font-size="22" text-anchor="middle" fill="#922442"><text x="64" y="31" fill="#244b89">HS</text></g></svg></div>
+<p>システインなど、硫黄を含むアミノ酸が関わる別の光反応では、硫黄原子と水素原子が一つずつ結びついたラジカル（•SH）が生じます。この•SHと炭素5個のラジカルが結合すると、炭素と硫黄の間に結合ができ、MBTが生成します。</p>
+<p>反応図は<a href="https://www.cibd.org.uk/media/vapk1bes/j-2050-0416-2011-tb00471-x.pdf#page=6">ホップの総説の図2</a>に基づき、MBTに至る経路を抜き出して作図しました。<a href="https://pubmed.ncbi.nlm.nih.gov/15740029/">電子移動の研究</a>と<a href="https://pubmed.ncbi.nlm.nih.gov/17019476/">含硫アミノ酸の研究</a>では、寿命の短いラジカルを別の化合物で捕捉して分析しています。</p>
+</details>
+<h3>ビール瓶を通り抜ける光の測定</h3>
+<p>そこで、瓶の色による違いを調べる手がかりになるのが、<strong>ビタミンB₂が吸収しやすい光を、ガラスがどれだけ遮るか</strong>です。</p>
+<p><a href="https://kvasnyprumysl.eu/index.php/kp/article/download/277/260#page=1">2022年に発表された研究</a>では、まず、色の違うガラスに光を当てて、通り抜ける光の量を測りました。次に、同じビールを色の違う瓶に詰め、ガラスの測定結果から予想したとおりにビールの変化に差が出るかを調べました。</p>
+<p>研究チームは、チェコの複数の醸造所で使われている500 mLのビール瓶を集めました。緑色が5種類、茶色が3種類です。ラベルをはがして洗い、瓶から3 cm四方のガラス片を切り出しました。比較のため、無色と青色の瓶も用意しました。</p>
+<p>ガラス片に光を当て、反対側に通り抜けた光の量を、分光光度計という機械で測ります。この機械を使うと、光の色ごとに、当てた光の何％がガラスを通り抜けたかが分かります。</p>
+<h3>茶色の瓶と緑の瓶で、青い光の通り方はどう違うか</h3>
+<p>光の色は、光の波の山から次の山までの長さで区別できます。この長さを「波長」といいます。ビタミンB₂が特によく吸収する青い光の波長は、約450ナノメートルです。<a href="https://kvasnyprumysl.eu/index.php/kp/article/download/277/260#page=5">この波長での測定結果</a>には、茶色と緑色の違いに加え、同じ緑色の瓶どうしでも大きな差がありました。</p>
+<p>薄い緑の瓶には、当たった青い光の<strong>約45％</strong>を通すものがありました。これに対し、濃い緑の瓶では<strong>10％未満</strong>。茶色の瓶では<strong>多くても約5％</strong>でした。</p>
+<p>研究チームによると、同じ緑色でも濃淡があるのは、主にガラスの厚さや、色をつけるために加えた物質の濃度が違うためです。例えば同じ材質でも、ガラスが厚くなると光がガラスの中を進む距離が長くなり、その分だけ多くの光が吸収されます。</p>
+<p>ただし、ビタミンB₂は青い光のほかに、紫外線の一部も吸収します。青い光をよく遮る瓶でも、紫外線を多く通せば、その分だけビタミンB₂は光を吸収します。</p>
+<h3>ビタミンB₂が吸収しやすい光をどれだけ通すか</h3><p>例えば、同じ量の青い光と赤い光が瓶を通り抜けたとします。ビタミンB₂は青い光をよく吸収しますが、赤い光はほとんど吸収しません。そこで研究チームは、青い光のようにビタミンB₂が吸収しやすい光ほど重みをつけ、波長ごとの測定結果を一つの数値にまとめました。</p>
+<p>この数値を、論文では<strong>PRFI（Packaging Riboflavin Index）</strong>と呼んでいます。RiboflavinはビタミンB₂のことです。</p>
+<p>ビタミンB₂が吸収する光をすべて通すと100、すべて遮ると0です。<strong>PRFIが小さいほど、日光臭の発生に関わる光をよく遮ります。</strong></p>
+<figure class="beerlab"><strong>ガラス瓶の色とPRFI</strong><br>光をすべて通す場合を100とした計算値<div class="meter">無色 GC<span><i style="background:#797777;width:82.6%"></i></span><strong>82.6</strong></div><div class="meter">青 GB<span><i style="background:#3c5985;width:69.7%"></i></span><strong>69.7</strong></div><div class="meter">緑 GG1<span><i style="background:#446747;width:57.5%"></i></span><strong>57.5</strong></div><div class="meter">緑 GG3<span><i style="background:#446747;width:45.1%"></i></span><strong>45.1</strong></div><div class="meter">緑 GG5<span><i style="background:#446747;width:18.1%"></i></span><strong>18.1</strong></div><div class="meter">茶 GB1<span><i style="background:#8a4a26;width:3.6%"></i></span><strong>3.6</strong></div><div class="meter">茶 GB3<span><i style="background:#8a4a26;width:1.0%"></i></span><strong>1.0</strong></div><figcaption>図1　論文の表1に数値が掲載されたガラス瓶7種類。英数字は瓶の識別記号です。緑5種類、茶3種類のうち、表に数値があるのは緑3種類、茶2種類です。</figcaption></figure>
+<p>例えば、青い瓶は69.7で、無色の瓶は82.6です。見た目にははっきり色がついていても、青い瓶はビタミンB₂が吸収しやすい光をかなり通します。緑の瓶は18.1から57.5まで幅があり、茶色の瓶は表に載った2種類とも4を下回りました。</p>
+<details><summary>図1の計算方法と、450ナノメートルでの測定値との違い</summary><p>図1のPRFIは、各波長での光の透過率を、ビタミンB₂の吸収の強さに応じて重みづけした平均値です。300〜780ナノメートルの範囲で、波長ごとのガラスの透過率にリボフラビンの吸光係数を掛けて積分し、吸光係数だけを積分した値で割って100倍しています。</p>
+<p>450ナノメートル付近の透過率は、特定の色の光が通る割合です。PRFIは複数の波長をまとめて評価するので、数値は一致しません。計算には照明の種類や明るさ、照射時間は含まれません。<a href="https://kvasnyprumysl.eu/index.php/kp/article/download/277/260#page=3">原論文の式1</a></p>
+</details>
+<h3>同じビールを詰め、白いLEDの光を当てる</h3>
+<p>次に研究チームは、<strong>PRFIが小さい瓶ほど、中のビールの変化も遅くなるか</strong>を調べました。</p>
+<p>使ったのは、研究用の醸造所で造ったアルコール分5％のピルスナーです。種類の違う市販のビールをそのまま比べると、ホップの苦味成分やビタミンB₂の量も銘柄ごとに違うため、瓶の影響が分かりにくくなります。</p>
+<p>無色、青、緑、茶色の瓶に同じビールを詰め、白いLED電球を中心に、同じ距離に並べました。さらに、瓶の表面に当たる光の強さが同じになるよう、照度計で確かめています。</p>
+<p>光を当てると、ビタミンB₂自身も少しずつ分解されます。すると、ビールが吸収する青い光の量が減っていきます。研究チームは一定時間ごとに瓶を測定器に移し、<strong>ビールが青い光を吸収する量が、どのくらいの速さで減るか</strong>を調べました。</p>
+<p>今度は、<strong>無色の瓶に入れたビールが変化する速さを100</strong>として比べます。例えば50なら、無色の瓶の半分の速さで変化したことになります。</p>
+<figure class="beerlab"><strong>ビールの変化の速さ</strong><table><thead><tr><th>瓶の種類</th><th>無色の瓶を100とした値</th></tr></thead><tbody><tr><td>無色 GC</td><td>100</td></tr><tr><td>青 GB</td><td>約83</td></tr><tr><td>緑 GG3</td><td>約47</td></tr><tr><td>茶 GB1</td><td>測定誤差より小さい</td></tr></tbody></table><figcaption>表1　<a href="https://kvasnyprumysl.eu/index.php/kp/article/download/277/260#page=6">原論文の表2と本文3.4節</a>から作成。ビールが青い光を吸収する度合いの、照射開始直後の変化を比較しました。</figcaption></figure>
+<p><strong>青い瓶では、ビールの変化の速さは無色の瓶の約8割でした。</strong></p>
+<p>緑の瓶（GG3）のPRFIは45.1、無色の瓶は82.6です。無色の瓶を基準に計算し直すと、緑の瓶は約55％（45.1÷82.6）です。一方、中のビールが変化した速さは無色の瓶の約47％でした。<strong>ガラス片からの予測と、実際のビールの変化は、どちらも無色の瓶のおよそ半分でした。</strong></p>
+<p>GG3は図1に載った緑の瓶3種類のうち、PRFIが中間の瓶です。ほかの緑の瓶に同じビールを詰めたときの変化の速さは、今回の試験では測っていません。</p>
+<p><strong>茶色の瓶では、変化が測定誤差より小さく、速さを計算できませんでした。</strong>変化がまったくなかったかどうかは、この実験では分かりません。</p>
+<details><summary>ビールの測定条件と表1の計算方法</summary><p>光源は色温度6,500 K、全光束1,500 lmの白色LEDです。ガラスの透過率を比べた450ナノメートル付近とは別に、ビールの測定には波長466ナノメートルの光を使いました。試料が光を吸収する度合いを表す数値を「吸光度」といいます。</p>
+<p>光を当て始めた直後の吸光度の低下速度を、論文ではLSFSと呼んでいます。測定値は、無色60.6、青50.1、緑28.6（各±1.0、単位は10⁻⁵／分）。表1ではそれぞれを60.6で割り、100倍して四捨五入しました。茶色のガラス瓶GB1は原論文の表2には数値がなく、本文に測定限界についての記述があります。</p>
+<p>同論文には透明な瓶にペットボトルの切片を重ねた試験もあります。ここではガラス瓶同士の結果だけを載せました。</p>
+</details>
+<h3>瓶の色とビールの保存</h3>
+<p>この研究で測ったのはビールの成分の変化です。緑の瓶の数値が約半分でも、日光臭の強さが半分になるとはいえません。人が飲んでにおいに気づくまでの時間も、今回の結果だけでは決まりません。</p>
+<p>一方、茶色の瓶に入ったビールの変化が測れないほど小さかった理由は、最初のガラス片の実験から分かります。<strong>茶色のガラスは、日光臭が生じるきっかけになる光を、ビールに届く前にほとんど遮っていました。</strong></p>
+<p>ただし、これだけの差がついたのは、どの瓶にも同じ強さの光を当てた場合です。箱に入ったままの緑の瓶と、日当たりのよい窓際に置かれた茶色の瓶では、そもそも瓶に当たる光の量が違います。自宅で瓶ビールを保管する際には、瓶の色にかかわらず、光を避けるのが確実です。</p>
+<details><summary>参考資料を読む</summary><ul><li><a href="https://kvasnyprumysl.eu/index.php/kp/article/download/277/260#page=5">ビール瓶の光の透過率と照射実験（図2・表1・表2）</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/15740029/">苦味成分の光分解</a></li><li><a href="https://www.cibd.org.uk/media/vapk1bes/j-2050-0416-2011-tb00471-x.pdf#page=6">ホップの総説｜光による分解の反応図</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/17019476/">硫黄を含むアミノ酸と日光臭の研究</a></li></ul></details>{% for related in site.posts %}{% if related.url == "/beer/cologne-water-price/" %}<p><a href="{{ related.url | relative_url }}">あわせて読む　{{ related.title }}</a></p>{% endif %}{% endfor %}
+</div>

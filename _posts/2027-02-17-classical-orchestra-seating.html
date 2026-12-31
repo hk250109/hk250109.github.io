@@ -1,0 +1,130 @@
+---
+layout: post
+title: オーケストラの舞台配置と第2バイオリンの位置
+description: 第2バイオリンが座る位置と、チャイコフスキーの交響曲第6番『悲愴』で二つのパートが奏でる旋律の関係をたどります。
+excerpt: 第2バイオリンが座る位置と、チャイコフスキーの交響曲第6番『悲愴』で二つのパートが奏でる旋律の関係をたどります。
+date: 2027-02-17 17:00:00 +0900
+published: true
+permalink: /classical/orchestra-seating/
+categories:
+- クラシック音楽
+tags:
+- バイオリン
+magazines:
+- classical
+---
+<style>
+#nb-feb-seven :is(*){box-sizing:border-box}
+#nb-feb-seven :is(small,nav,figure,summary,footer){font:15px/1.8 system-ui,sans-serif}
+#nb-feb-seven :is(small,b){color:#891c35;font-weight:bold}
+#nb-feb-seven :is(h1,h2){font-size:clamp(24px,5vw,32px);line-height:1.52;margin:10px 0 28px;text-wrap:pretty}
+#nb-feb-seven :is(h3){font-size:21px;margin:2em 0 .8em}
+#nb-feb-seven :is(p){margin:1.15em 0}
+#nb-feb-seven :is(a){color:#663348;text-underline-offset:4px}
+#nb-feb-seven :is(nav a,details a){padding:10px 0;border-bottom:1px solid #decfc1;display:block;text-decoration:none}
+#nb-feb-seven :is(a:hover){text-decoration:underline}
+#nb-feb-seven :is(nav a){display:flex;gap:14px}
+#nb-feb-seven :is(figure,details){margin:28px 0;background:#f4eee4;border-radius:10px;padding:18px}
+#nb-feb-seven :is(summary){cursor:pointer;font-weight:bold}
+#nb-feb-seven :is(button,select){font:inherit;background:white;color:#672739;padding:7px 11px;border:1px solid #c4af9e;border-radius:7px;cursor:pointer;margin:4px 2px}
+#nb-feb-seven :is(output){display:block;margin-top:10px}
+#nb-feb-seven :is(input){width:100%;accent-color:#80203d}
+#nb-feb-seven :is(mark){background:linear-gradient(transparent 64%,#ffe189 0);color:inherit}
+#nb-feb-seven :is(mark.loc){background:linear-gradient(transparent 64%,#e4d3ff 0)}
+#nb-feb-seven :is(.bar){display:block;height:10px;border-radius:2px;margin-bottom:8px}
+#nb-feb-seven :is(.row){display:flex;justify-content:space-between}
+#nb-feb-seven :is(.chairs){display:grid;grid-template-columns:repeat(4,1fr);gap:4px;padding:22px 0 10px}
+#nb-feb-seven :is(.chairs span){padding:14px 1px;font-size:14px;background:#dfd4c3;text-align:center;border-radius:8px}
+#nb-feb-seven :is(.chairs .v){background:#7c2842;color:white}
+#nb-feb-seven :is(.chairs .w){background:#425483;color:white}
+#nb-feb-seven :is(footer){margin-top:28px}
+#nb-feb-seven :is(footer a){display:block;padding:9px 0}
+ @media(max-width:420px){#nb-feb-seven :is(figure,details){padding:12px}
+}@media print{}#nb-feb-seven :is(.tip){font:inherit;color:inherit;background:none;border:0;border-bottom:1px dotted;padding:0;margin:0}
+#nb-feb-seven :is(header){padding:28px 0 0}
+#nb-feb-seven :is(figure){padding:12px}
+#nb-feb-seven :is(figcaption){text-align:center;margin-top:10px;font-size:14px}
+#nb-feb-seven :is(.chem){font:inherit;padding:14px}
+#nb-feb-seven :is(.chem summary){font-weight:bold;color:#73223c;padding:4px}
+#nb-feb-seven :is(.chem h3){font-size:19px}
+#nb-feb-seven :is(.path){background:#fffdf9;padding:14px 9px;border-radius:8px;font:15px/1.7 system-ui}
+#nb-feb-seven :is(.formula,.down){text-align:center}
+#nb-feb-seven :is(.formula){font:600 clamp(16px,5.1vw,23px)/2 system-ui;white-space:nowrap}
+#nb-feb-seven :is(.down){font-size:14px;margin-top:10px}
+#nb-feb-seven :is(.lost){color:#942635}
+#nb-feb-seven :is(.gain){color:#264f94}
+#nb-feb-seven :is(.cut){border-bottom:2px dotted #942635}
+#nb-feb-seven :is(.formula em){color:#942635}
+#nb-feb-seven :is(.path p){margin:12px 0 4px}
+#nb-feb-seven :is(fieldset){min-inline-size:0;margin:24px 0;padding:16px;border:1px solid #c8b69e;border-radius:10px;text-align:center;font:16px/1.8 system-ui;background:#f7f2ea}
+#nb-feb-seven :is(legend){font-weight:bold}
+#nb-feb-seven :is(fieldset input){width:1px;height:1px;opacity:0;position:absolute}
+#nb-feb-seven :is(label){cursor:pointer;display:inline-block;padding:9px 15px;background:white;border:1px solid #78253b}
+#nb-feb-seven :is(input:checked+label){background:#78253b;color:white}
+#nb-feb-seven :is(input:focus-visible+label){outline:3px solid #184fac}
+#nb-feb-seven :is(.single,.both){display:none}
+#nb-feb-seven :is(#cup:checked~.single,#equal:checked~.both){display:block}
+#nb-feb-seven :is(details a){display:inline;text-decoration:underline;border:0;padding:0}
+#nb-feb-seven :is(details li){margin:12px 0}
+#nb-feb-seven :is(ul){padding-left:18px}
+#nb-feb-seven :is(.where){font-size:15px;color:#59475e}
+#nb-feb-seven :is(h1){margin-top:16px}
+#nb-feb-seven :is(fieldset input){width:1px}
+#nb-feb-seven :is(.beerlab){font:15px/1.75 system-ui,sans-serif;margin:1.7em 0;padding:16px;background:#f5f0e6;border-radius:8px;color:#302c27}
+#nb-feb-seven :is(.beerlab figcaption){text-align:left;font-size:14px;margin:12px 0 0}
+#nb-feb-seven :is(.beerlab .meter){display:grid;grid-template-columns:5.7em 1fr 2.5em;align-items:center;gap:7px;margin:9px 0}
+#nb-feb-seven :is(.meter span){background:#e5ded2}
+#nb-feb-seven :is(.meter i){display:block;height:13px}
+#nb-feb-seven :is(.meter strong){text-align:right;font-variant-numeric:tabular-nums}
+#nb-feb-seven :is(.chem .paper){background:#fff;color:#242424;padding:12px 5px;margin:18px 0;text-align:center;border:1px solid #ddd5c8;font:15px/1.6 system-ui}
+#nb-feb-seven :is(.paper svg){display:block;width:100%;max-width:390px;margin:10px auto}
+#nb-feb-seven :is(.paper .step){color:#663245;padding:5px;font-size:14px}
+#nb-feb-seven :is(.paper .step:before){content:'↓';display:block;font-size:23px}
+#nb-feb-seven :is(.paper p){font:14px/1.65 system-ui;text-align:left;padding:6px 10px;margin:4px}
+#nb-feb-seven :is(.beerlab table){width:100%;border-collapse:collapse;font:inherit}
+#nb-feb-seven :is(.beerlab td,.beerlab th){border:0;border-bottom:1px solid #d7cbb9;padding:7px 2px;text-align:right}
+#nb-feb-seven :is(.beerlab :is(td,th):first-child){text-align:left}
+#nb-feb-seven :is(details.chem p){font-size:16px;line-height:1.95}
+#nb-feb-seven :is(summary){cursor:pointer}
+#nb-feb-seven :is(.live,.plan .near){display:none}
+#nb-feb-seven :is(.ready .live){display:block}
+#nb-feb-seven :is(.ready .backup){display:none}
+#nb-feb-seven :is(.plan){padding:8px 0;margin:12px 0;border:none;background:none;min-width:0}
+#nb-feb-seven :is(.plan label){margin:3px;padding:8px 12px;border-radius:6px}
+#nb-feb-seven :is(#across:checked~.chairs .w){order:1}
+#nb-feb-seven :is(#together:checked~.apart){display:none}
+#nb-feb-seven :is(#together:checked~.near){display:block}
+#nb-feb-seven :is(.plan .chairs){grid-template-columns:repeat(4,minmax(0,1fr));align-items:stretch}
+#nb-feb-seven :is(.plan .chairs span){display:grid;align-content:center;justify-items:center;line-height:1.5}
+#nb-feb-seven :is(.live label,.live select,audio){width:100%;min-width:0;max-width:100%;margin:4px 0}
+#nb-feb-seven :is(.live label){padding:8px}
+#nb-feb-seven :is(.live select){font-size:16px;padding:6px 2px}
+#nb-feb-seven :is(#mic){height:40px;margin:0}
+#nb-feb-seven :is(#level,#note,#uni){padding:8px;background:#fff;border-radius:6px}
+
+@media(max-width:540px){#nb-feb-seven :is(.plan .chairs span){writing-mode:vertical-rl;display:flex;align-items:center;justify-content:center;min-height:142px;font-size:16px}
+#nb-feb-seven :is(.chairs br){display:none}
+#nb-feb-seven :is(.plan .chairs .v,.plan .chairs .w){flex-direction:column}
+#nb-feb-seven :is(.live button){display:block;margin:6px auto;width:100%}
+}
+#nb-feb-seven{min-width:0;overflow-wrap:anywhere}#nb-feb-seven [hidden]{display:none!important}</style>
+<div id="nb-feb-seven">
+<p>客席から見て左端に座る第1バイオリンに対して、<strong>第2バイオリンはその隣に座る場合と、舞台の右端に座る場合があります。</strong></p>
+<h3>交響曲第6番『悲愴』の第4楽章</h3><p>二つのバイオリンの位置が聞こえ方に関わる曲の一つが、<b>チャイコフスキー</b>の交響曲第6番『<strong>悲愴</strong>』です。</p>
+<p>ゆっくりと、一つの旋律が下りてきます。ここで第1バイオリンの楽譜だけを見ると、不思議なことに、聞こえてくる通りの旋律が書いてありません。第2バイオリンを見ても、やっぱりありません。</p>
+<p><a href="https://qso.com.au/uploads/QSO-Learning-Resource-Breathtaking-Tchaikovsky-1-.pdf#page=16">二つのパートを上下に並べる</a>と、どちらも音を出しているのですが、上の音を弾いているのが、第1、第2、第1、第2と入れ替わっているのです。</p>
+<figure><b>客席から見た弦楽器の並び</b><fieldset class="plan"><legend>第2バイオリンの位置</legend><input type=radio name=layout id=across checked><label for=across>右端</label><input type=radio name=layout id=together><label for=together>第1の隣</label>
+<div class=chairs><span class=v>第1<br>バイオリン</span><span class=w>第2<br>バイオリン</span><span>チェロ</span><span>ビオラ</span></div>
+<div>指揮者<br>↓　客席　↓</div>
+<div class=apart>二組のバイオリンが舞台の両端にいます。</div><div class=near>二組が左に並び、ビオラが右端に移ります。</div></fieldset>弦楽器のうち4パートを抜き出した配置例。</figure><p>第1が上を弾いているとき、第2は休んで待っているわけでもありません。下の音を弾いて、次の瞬間には相手を追い越します。<strong>客席で聞こえる一本の旋律と、舞台で一人ひとりが弾いている旋律は違います。</strong> </p>
+<p>両端に座れば、上の音を受け持つ場所も舞台の端から端へ移ります。しかし、必ず左右に飛び回って聞こえるかというと、そこは別の話です。二つの組がよく似た音色で同時に鳴り、ホールの響きも重なります。</p>
+<h3>バイオリンの配置の変遷</h3><p><a href="https://www.sso.org.sg/bravissimo/seats-and-sounds-orchestral-seating-and-the-symphony-of-sounds">シンガポール交響楽団の解説</a>によると、二つのバイオリンを左右に分ける配置は、すでに<mark>18世紀</mark>から<mark>19世紀</mark>にかけて使われていました。二組を左側にまとめる座り方が広まるのは、ずっと後の<mark>1920年代</mark>ごろです。</p>
+<p>どちらにするかは、曲目や指揮者の好みも踏まえて楽団が決めます。しかも、第2を左へ移せば、そこにいたチェロやビオラの居場所も考え直さなければなりません。</p>
+<p>例えば、第1と第2を左にまとめ、中央にチェロ、右端にビオラを置く配置もあります。</p>
+<h3>公開収録の客席とテレビで聴いた演奏</h3>
+<p>以前、音楽番組の公開収録で、オーケストラの奏者がバラバラに座って演奏するのを聴いたことがあります。</p>
+<p>ここまでの配置の話は、第2バイオリンの奏者が、まとまって舞台の左に座るか、右に座るかという話でした。このときは、<strong>同じパートの人たちまでバラバラに座っていて、いろいろな楽器の奏者がごちゃ混ぜになっていました。</strong></p>
+<p>客席で聴いたときは、どうも高まりきらないというか、音圧が伝わってこないというか。<strong>どこか高揚感に欠ける感じがしたんですよね。</strong></p>
+<p>しかし、<strong>後日、オンエアで聴いてみたら、これが意外とよかったんです。</strong> 同じ演奏なのに、こうも印象が違うのが不思議でした。</p>
+<details><summary>参考資料を読む</summary><a href="https://qso.com.au/uploads/QSO-Learning-Resource-Breathtaking-Tchaikovsky-1-.pdf#page=16">クイーンズランド交響楽団｜第4楽章の譜例</a><a href="https://www.sso.org.sg/bravissimo/seats-and-sounds-orchestral-seating-and-the-symphony-of-sounds">シンガポール交響楽団｜舞台配置の変遷</a></details>{% for related in site.posts %}{% if related.url == "/classical/orchestra-recording/" %}<p><a href="{{ related.url | relative_url }}">あわせて読む　{{ related.title }}</a></p>{% endif %}{% endfor %}
+</div>
