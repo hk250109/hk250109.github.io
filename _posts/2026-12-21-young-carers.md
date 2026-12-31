@@ -18,7 +18,7 @@ sources:
 
 こんにちは、<strong class="nb-person">さかた</strong>です！
 
-大学の授業で、毎日新聞取材班の『<strong class="nb-work">ヤングケアラー　介護する子どもたち</strong>』という本を読みました。{% include nb-note.html n=1 %}
+大学の授業で、毎日新聞取材班の『<a href="https://link.amazon/B036lMcRE" rel="sponsored nofollow"><strong class="nb-work">ヤングケアラー　介護する子どもたち</strong></a>』という本を読みました。{% include nb-note.html n=1 %}<small>（リンクは広告）</small>
 
 家族の介護や身の回りの世話の負担が重くなりすぎている子どもや若者を、**ヤングケアラー**といいます。{% include nb-note.html n=2 %}
 
@@ -133,3 +133,5 @@ sources:
 **介護のために高校を辞めたことが、彼の仕事の選択肢を狭めるとしたら、それは何歳まで続くのでしょうか。**
 
 {% include nb-sources.html %}
+
+<p class="nb-affiliate-disclosure"><small>※ 本記事にはアフィリエイトリンクが含まれています。Amazonのアソシエイトとして、ネーベンブッフは適格販売により収入を得ています。</small></p>

@@ -95,6 +95,7 @@ tags: [年の瀬のクラシック, オペラ, ヘンゼルとグレーテル]
 <summary>原作の童話とオペラの違い</summary>
 <p>童話では、親が子供たちを森に置き去りにします。しかし、オペラのお母さんは、子供たちに帰ってきてもらわないと困ります。イチゴを持って帰ってくるはずですから。</p>
 <p>後から帰ってきたお父さんに、あの森には子供をお菓子にしてしまう魔女がいるんだぞ、と聞かされて、<strong>両親はそろって二人を捜しに出かけます。</strong></p>
+<p class="nb-affiliate-related">童話の方を絵本で読みたい方へ：<a href="https://link.amazon/B074iMP8y" rel="sponsored nofollow">『ヘンゼルとグレーテル』（絵本・グリム童話1）</a><small>（広告）</small>。</p>
 </details>
 
 ## 第2幕｜グレーテルが歌うなぞなぞ
@@ -283,3 +284,5 @@ tags: [年の瀬のクラシック, オペラ, ヘンゼルとグレーテル]
 <li><a href="https://www.yamaha.com/ja/about/experience/innovation-road/information/2022/00030/">ヤマハによるCM曲の紹介</a> ／ <a href="https://www.worldfolksong.com/songbook/germany/mannlein-steht-walde.html">『<strong class="nb-work">池の雨</strong>』とドイツの童謡</a> ／ <a href="https://www.singkinderlieder.de/fileadmin/Noten_PDF_mit_Grafik/009-Sing-Kinderlieder-Ein-Maennlein-steht-im-Walde-Noten.pdf">童謡の楽譜（PDF）</a></li>
 </ul>
 </details>
+
+<p class="nb-affiliate-disclosure"><small>※ 本記事にはアフィリエイトリンクが含まれています。Amazonのアソシエイトとして、ネーベンブッフは適格販売により収入を得ています。</small></p>
