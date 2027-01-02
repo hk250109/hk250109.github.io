@@ -95,7 +95,7 @@ description: "クラシック音楽やビールを入り口に、作品を聴い
   <section class="home-section" aria-labelledby="random-read-title">
     <h2 class="random-heading">
       <a id="random-read" class="random-read" href="{{ '/archive/' | relative_url }}" data-posts="{{ nb_pool | jsonify | escape }}">
-        <span><span class="random-read-title" id="random-read-title" lang="en">You will like…</span><span class="random-read-note" id="random-read-note">記事一覧から、次の一本を。</span></span>
+        <span><span class="random-read-title" id="random-read-title" lang="en">You will like…</span><span class="random-read-note" id="random-read-note">一覧から次に読む記事を選ぶ</span></span>
         <span class="random-read-arrow" aria-hidden="true">→</span>
       </a>
     </h2>
